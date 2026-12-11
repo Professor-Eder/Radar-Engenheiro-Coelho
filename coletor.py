@@ -1,182 +1,153 @@
-import json
-import re
-from datetime import datetime
-from urllib.parse import urljoin
-from bs4 import BeautifulSoup
-from playwright.sync_api import sync_playwright
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Radar Engenheiro Coelho — Dados Oficiais da Câmara</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f8fafc;
+      --border: #e2e8f0;
+      --text: #0f172a;
+      --muted: #475569;
+      --red: #dc2626;
+      --red-soft: #fef2f2;
+      --blue: #1d4ed8;
+      --blue-soft: #eff6ff;
+      --green: #15803d;
+      --green-soft: #f0fdf4;
+      --amber: #b45309;
+      --amber-soft: #fffbeb;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.55; padding-bottom: 64px; }
+    .container { max-width: 920px; margin: 0 auto; padding: 0 18px; }
 
-BASE_URL = "https://camaraengenheirocoelho.sp.gov.br"
-PARTIDOS_REGEX = r"\b(MDB|PL|PP|PSD|PSDB|PT|PODEMOS|Podemos|Republicanos|REPUBLICANOS|PMB|UNIÃO|União|PDT|PSB|PV|CIDADANIA|SOLIDARIEDADE|AVANTE|PRD)\b"
+    header { border-bottom: 2px solid var(--text); padding: 28px 0 22px; margin-bottom: 28px; }
+    .logo { font-size: 26px; font-weight: 900; letter-spacing: -0.8px; text-transform: uppercase; display: flex; align-items: center; gap: 8px; }
+    .logo-icon { color: var(--red); font-weight: 900; }
+    .lead { font-size: 16px; color: var(--muted); margin-top: 8px; max-width: 680px; }
+    .meta-bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 14px; font-size: 13px; color: var(--muted); }
+    .pill-live { background: var(--green-soft); color: var(--green); font-weight: 700; padding: 3px 10px; border-radius: 999px; border: 1px solid #bbf7d0; }
 
-def classificar_proposta(texto: str) -> str:
-    t = texto.lower()
-    if "indicação" in t or "indicacao" in t:
-        return "Pedidos de melhoria"
-    if "requerimento" in t:
-        return "Perguntas e cobranças"
-    if "moção" in t or "mocao" in t:
-        return "Homenagens"
-    if any(p in t for p in ["projeto de lei", "projeto de decreto", "projeto de resolução", "emenda", "plc", "subemenda", "veto"]):
-        return "Propostas de lei"
-    return "Outros"
+    h2 { font-size: 20px; font-weight: 800; margin: 36px 0 6px; letter-spacing: -0.3px; }
+    .sec-desc { font-size: 14px; color: var(--muted); margin-bottom: 16px; }
 
-def extrair_vereadores(html: str, page_url: str):
-    soup = BeautifulSoup(html, "html.parser")
-    vereadores = []
-    vistos = set()
+    .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 12px; }
+    .stat-card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+    .stat-num { font-size: 30px; font-weight: 900; color: var(--text); line-height: 1.1; }
+    .stat-card.highlight .stat-num { color: var(--red); }
+    .stat-label { font-size: 13px; font-weight: 700; color: var(--muted); margin-top: 6px; }
 
-    for tag in soup.find_all(["div", "article", "li", "a"]):
-        linhas = [l.strip() for l in tag.get_text("\n", strip=True).split("\n") if l.strip()]
-        if 2 <= len(linhas) <= 5:
-            for i in range(len(linhas) - 1):
-                nome, partido_cand = linhas[i], linhas[i + 1]
-                if re.fullmatch(PARTIDOS_REGEX, partido_cand, re.IGNORECASE) and 4 <= len(nome) <= 60:
-                    if nome in vistos or any(p in nome.lower() for p in ["legislatura", "outros", "comissões", "exercício", "mesa"]):
-                        continue
-                    vistos.add(nome)
+    .regra-box { background: var(--surface); border-left: 4px solid var(--text); padding: 14px 16px; font-size: 13px; color: var(--muted); margin-top: 14px; border-radius: 0 8px 8px 0; }
 
-                    link = tag if tag.name == "a" else tag.find("a", href=True)
-                    if not link:
-                        link = tag.find_parent("a", href=True)
-                    href = urljoin(BASE_URL, link["href"]) if link and link.get("href") else page_url
+    /* Problemas que não somem */
+    .recorrentes-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 12px; }
+    .rec-card { background: var(--red-soft); border: 1px solid #fecaca; border-radius: 10px; padding: 14px; }
+    .rec-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
+    .rec-local { font-weight: 800; font-size: 15px; color: var(--text); }
+    .rec-count { background: var(--red); color: #fff; font-size: 12px; font-weight: 800; padding: 2px 8px; border-radius: 999px; }
+    .rec-dates { font-size: 12px; color: var(--muted); }
+    .rec-btn { margin-top: 8px; background: none; border: none; color: var(--red); font-weight: 700; font-size: 13px; cursor: pointer; text-decoration: underline; padding: 0; }
 
-                    img = tag.find("img") or (tag.parent.find("img") if tag.parent else None)
-                    foto = urljoin(BASE_URL, img["src"]) if img and img.get("src") else ""
+    /* Vereadores */
+    .ver-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(155px, 1fr)); gap: 12px; }
+    .ver-card { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 14px 10px; text-align: center; text-decoration: none; color: inherit; transition: 0.15s; }
+    .ver-card:hover { border-color: var(--text); background: var(--surface); }
+    .ver-foto { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 2px solid var(--border); margin-bottom: 8px; background: var(--surface); }
+    .ver-nome { font-size: 14px; font-weight: 700; line-height: 1.25; }
+    .ver-partido { font-size: 12px; font-weight: 800; color: var(--blue); margin-top: 4px; }
+    .ver-link-tag { display: inline-block; font-size: 11px; color: var(--muted); margin-top: 6px; text-decoration: underline; }
 
-                    vereadores.append({
-                        "nome": nome,
-                        "partido": partido_cand.upper(),
-                        "foto": foto,
-                        "url": href,
-                    })
-    return vereadores
+    /* Busca e Propostas */
+    .search-panel { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px; margin-bottom: 16px; }
+    input[type="text"] { width: 100%; padding: 12px 14px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 15px; background: #fff; color: var(--text); }
+    input[type="text"]:focus { outline: 2px solid var(--text); border-color: var(--text); }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+    .filter-btn { background: #fff; border: 1px solid var(--border); color: var(--text); padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; cursor: pointer; }
+    .filter-btn.active { background: var(--text); color: #fff; border-color: var(--text); }
 
-def extrair_propostas(html: str, page_url: str, vistos: set):
-    soup = BeautifulSoup(html, "html.parser")
-    novas = []
+    .prop-list { display: flex; flex-direction: column; gap: 12px; }
+    .prop-card { border: 1px solid var(--border); border-radius: 10px; padding: 16px; background: #fff; }
+    .prop-header { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
+    .tag { font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 6px; }
+    .tag-melhoria { background: var(--amber-soft); color: var(--amber); }
+    .tag-cobranca { background: var(--red-soft); color: var(--red); }
+    .tag-lei { background: var(--blue-soft); color: var(--blue); }
+    .tag-homenagem { background: #f3e8ff; color: #7e22ce; }
+    .tag-outros { background: var(--surface); color: var(--muted); }
+    .prop-date { font-size: 12px; color: var(--muted); font-weight: 600; }
+    .prop-desc { font-size: 14px; color: var(--text); margin-bottom: 10px; }
+    .prop-footer { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 13px; }
+    .prop-autor { color: var(--muted); font-weight: 600; }
+    .fonte-link { color: var(--blue); font-weight: 700; text-decoration: none; }
+    .fonte-link:hover { text-decoration: underline; }
 
-    for bloco in soup.find_all(["div", "article", "li", "tr"]):
-        texto = " ".join(bloco.get_text(" ", strip=True).split())
-        if len(texto) < 35 or len(texto) > 1600:
-            continue
-        if not any(k in texto.lower() for k in ["indicação", "requerimento", "moção", "projeto de lei", "projeto de decreto", "projeto de resolução", "emenda", "plc"]):
-            continue
+    footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); }
+    footer ul { margin: 10px 0 16px 18px; display: flex; flex-direction: column; gap: 6px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="logo"><span class="logo-icon">((•))</span> RADAR ENGENHEIRO COELHO</div>
+      <p class="lead">O que os vereadores de Engenheiro Coelho (SP) realmente pedem, cobram e propõem — organizado em linguagem simples, só com dados oficiais.</p>
+      <div class="meta-bar">
+        <span class="pill-live" id="atualizado">Carregando dados oficiais...</span>
+        <a class="fonte-link" href="https://camaraengenheirocoelho.sp.gov.br" target="_blank" rel="noopener">Fonte oficial: Câmara Municipal ↗</a>
+      </div>
+    </div>
+  </header>
 
-        data_match = re.search(r"\b(\d{2}/\d{2}/\d{4})\b", texto)
-        if not data_match:
-            continue
+  <main class="container">
+    <h2>1. Trabalho vs. Homenagem</h2>
+    <p class="sec-desc">Câmara tem muito tipo de documento. Aqui separamos o que é pedido de melhoria nos bairros, cobrança, proposta de lei e homenagem.</p>
+    <div class="stats-grid" id="stats"></div>
+    <div class="regra-box">
+      <strong>Como classificamos:</strong> Indicações de manutenção, asfalto, iluminação e limpeza entram em <em>Pedidos de melhoria</em>; Requerimentos de fiscalização entram em <em>Perguntas e cobranças</em>; Projetos de Lei/Decreto entram em <em>Propostas de lei</em>; Moções e títulos entram em <em>Homenagens</em>.
+    </div>
 
-        if len(re.findall(r"\b\d{2}/\d{2}/\d{4}\b", texto)) > 2:
-            continue
+    <h2>2. Problemas que não somem (Pedidos repetidos por rua ou bairro)</h2>
+    <p class="sec-desc">Cruzamos os pedidos para mostrar quando o mesmo endereço volta várias vezes nas solicitações dos vereadores.</p>
+    <div class="recorrentes-list" id="recorrentes"></div>
+    <div class="regra-box">
+      <strong>Nota importante:</strong> Pedido repetido na Câmara não prova por si só que a Prefeitura ignorou o local — pode indicar demanda contínua, nova etapa de obra ou pedidos simultâneos de vereadores diferentes.
+    </div>
 
-        chave = texto[:140]
-        if chave in vistos:
-            continue
-        vistos.add(chave)
+    <h2>3. Vereadores em exercício</h2>
+    <p class="sec-desc">Mesma régua para todos, de todos os partidos. Clique no nome para abrir a ficha oficial na Câmara.</p>
+    <div class="ver-grid" id="vereadores"></div>
 
-        autor_match = re.search(r"Autoria:\s*(.*?)(?=Situação:|$)", texto)
-        autor = autor_match.group(1).strip() if autor_match else ""
+    <h2>4. Busca por bairro, rua, vereador ou tema</h2>
+    <p class="sec-desc">Digite o nome da sua rua ou bairro para ver tudo o que já foi pedido para lá e por quem.</p>
+    <div class="search-panel">
+      <input type="text" id="busca" placeholder="Ex: Rua..., Jardim..., asfalto, iluminação, saúde..." />
+      <div class="filters" id="filtros"></div>
+    </div>
+    <div class="prop-list" id="propostas"></div>
 
-        link = bloco.find("a", href=True)
-        href = urljoin(BASE_URL, link["href"]) if link and link.get("href") else page_url
+    <footer>
+      <strong>Compromissos de transparência deste painel:</strong>
+      <ul>
+        <li><strong>Só dado oficial:</strong> Nenhuma informação vem de print, boato ou reportagem — tudo é coletado automaticamente do portal público da Câmara.</li>
+        <li><strong>Sem nota nem opinião:</strong> Este site não dá nota nem classifica vereador como "bom" ou "ruim"; apenas exibe os registros oficiais com link para a fonte.</li>
+        <li><strong>Porta aberta para correção:</strong> Encontrou algum número divergente ou erro de classificação? <a class="fonte-link" href="https://github.com" target="_blank" rel="noopener">Avise por aqui para corrigirmos rápido ↗</a>.</li>
+      </ul>
+    </footer>
+  </main>
 
-        novas.append({
-            "titulo": texto[:160],
-            "descricao": texto,
-            "autor": autor,
-            "categoria": classificar_proposta(texto),
-            "data": data_match.group(1),
-            "url": href,
-        })
-    return novas
+  <script>
+    let todasPropostas = [];
+    let categoriaAtiva = "Todas";
 
-def avancar_pagina(page, pagina_atual: int) -> bool:
-    # Rola até o rodapé para revelar a paginação
-    page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
-    page.wait_for_timeout(1000)
-
-    # Tenta clicar pelo número exato da próxima página (ex: "2", "3"...) ou botão "Próxima"
-    proxima = str(pagina_atual + 1)
-    seletores = [
-        f".pagination a:text-is('{proxima}')",
-        f".pagination button:text-is('{proxima}')",
-        f"a.page-link:text-is('{proxima}')",
-        "a.page-link:has-text('Próxim')",
-        "a.page-link:has-text('›')",
-        "a.page-link:has-text('»')",
-        "button:has-text('Próxim')",
-        "button:has-text('Carregar mais')",
-    ]
-
-    for sel in seletores:
-        locator = page.locator(sel).first
-        if locator.count() > 0 and locator.is_visible():
-            try:
-                locator.click(timeout=5000)
-                page.wait_for_load_state("networkidle", timeout=15000)
-                page.wait_for_timeout(2000)
-                return True
-            except Exception:
-                continue
-    return False
-
-def main():
-    vereadores = []
-    propostas = []
-    vistos = set()
-
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        context = browser.new_context(
-            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/122.0.0.0 Safari/537.36",
-            locale="pt-BR"
-        )
-        page = context.new_page()
-
-        # 1. Coleta Vereadores
-        url_ver = f"{BASE_URL}/camara/membros/exercicio/0"
-        page.goto(url_ver, wait_until="networkidle", timeout=60000)
-        page.wait_for_timeout(3000)
-        vereadores = extrair_vereadores(page.content(), url_ver)
-
-        # 2. Coleta todas as páginas de Tramitações (até 25 páginas = ~600 itens)
-        url_tram = f"{BASE_URL}/tramitacoes"
-        page.goto(url_tram, wait_until="networkidle", timeout=60000)
-        page.wait_for_timeout(3000)
-
-        for pagina in range(1, 25):
-            novas = extrair_propostas(page.content(), page.url, vistos)
-            propostas.extend(novas)
-            print(f"Página {pagina}: +{len(novas)} propostas (Total acumulado: {len(propostas)})")
-            if not novas:
-                break
-            if not avancar_pagina(page, pagina):
-                break
-
-        browser.close()
-
-    resumo_categorias = {}
-    for item in propostas:
-        cat = item["categoria"]
-        resumo_categorias[cat] = resumo_categorias.get(cat, 0) + 1
-
-    saida = {
-        "municipio": "Engenheiro Coelho - SP",
-        "fonte": BASE_URL,
-        "atualizado_em": datetime.now().strftime("%d/%m/%Y %H:%M"),
-        "totais": {
-            "vereadores": len(vereadores),
-            "propostas": len(propostas),
-            "por_categoria": resumo_categorias,
-        },
-        "vereadores": vereadores,
-        "propostas": propostas,
+    function classeTag(cat) {
+      if (cat === "Pedidos de melhoria") return "tag-melhoria";
+      if (cat === "Perguntas e cobranças") return "tag-cobranca";
+      if (cat === "Propostas de lei") return "tag-lei";
+      if (cat === "Homenagens") return "tag-homenagem";
+      return "tag-outros";
     }
 
-    with open("dados.json", "w", encoding="utf-8") as f:
-        json.dump(saida, f, ensure_ascii=False, indent=2)
-
-    print(f"Coleta finalizada: {len(vereadores)} vereadores e {len(propostas)} propostas.")
-
-if __name__ == "__main__":
-    main()
+    function detectarLocaisRepetidos(propostas) {
+      const mapa = {};
