@@ -1,15 +1,15 @@
 {
   "municipio": "Engenheiro Coelho - SP",
   "fonte": "https://camaraengenheirocoelho.sp.gov.br",
-  "atualizado_em": "11/12/2026 14:17",
+  "atualizado_em": "11/12/2026 14:23",
   "totais": {
     "vereadores": 11,
-    "propostas": 27,
+    "propostas": 24,
     "por_categoria": {
       "Propostas de lei": 16,
       "Homenagens": 5,
       "Perguntas e cobranças": 1,
-      "Pedidos de melhoria": 5
+      "Pedidos de melhoria": 2
     }
   },
   "vereadores": [
@@ -272,30 +272,6 @@
       "categoria": "Propostas de lei",
       "data": "11/11/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13797/0"
-    },
-    {
-      "titulo": "Você está aqui: Página Inicial > Matérias em Tramitação > 17ª Página Matérias em Tramitação 15/01/2025 15:01 INDICAÇÃO N.º 1/2025 \"INDICA A REALIZAÇÃO DE SERVIÇ",
-      "descricao": "Você está aqui: Página Inicial > Matérias em Tramitação > 17ª Página Matérias em Tramitação 15/01/2025 15:01 INDICAÇÃO N.º 1/2025 \"INDICA A REALIZAÇÃO DE SERVIÇO DE RECAPEAMENTO ASFÁLTICO NA RUA PEDRO FORNER\" Autoria: Domingos Franco de Oliveira Neto Situação: 06/03/2025 09:11 - Encaminhada via Ofício (OF. PC. N.º 5/2025) « 11 12 13 14 15 16 17 » 400 - 425 de 401 Banco de Ideias Legislativas Sugestões - Orçamento 2027 Matérias em Tramitação Pautas TV Câmara Diário Oficial Licitações WebMail Acesso Contratos Servidor E-Sic Resultados das Sessões Concursos Publicos Perguntas Frequentes Cotações em andamento Plano Anual de Contratações 2026 Assembléia Legislativa do Estado de São Paulo Governo Federal Portal da Câmara Federal Portal do Governo do Estado de São Paulo Prefeitura Municipal Tribunal de Contas do Estado Tribunal de Justiça de São Paulo Telefones Atendimento Horário de Atendimento: De segunda a sexta-feira Das 09:00 às 12:00 E das 13:00 às 17:00 Horário das Sessões: Toda segunda e última segunda-feira do mês A partir das 19:00 Telefone: (19) 3857-9505",
-      "autor": "Domingos Franco de Oliveira Neto",
-      "categoria": "Pedidos de melhoria",
-      "data": "15/01/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/"
-    },
-    {
-      "titulo": "Matérias em Tramitação 15/01/2025 15:01 INDICAÇÃO N.º 1/2025 \"INDICA A REALIZAÇÃO DE SERVIÇO DE RECAPEAMENTO ASFÁLTICO NA RUA PEDRO FORNER\" Autoria: Domingos Fr",
-      "descricao": "Matérias em Tramitação 15/01/2025 15:01 INDICAÇÃO N.º 1/2025 \"INDICA A REALIZAÇÃO DE SERVIÇO DE RECAPEAMENTO ASFÁLTICO NA RUA PEDRO FORNER\" Autoria: Domingos Franco de Oliveira Neto Situação: 06/03/2025 09:11 - Encaminhada via Ofício (OF. PC. N.º 5/2025) « 11 12 13 14 15 16 17 » 400 - 425 de 401 Banco de Ideias Legislativas Sugestões - Orçamento 2027 Matérias em Tramitação Pautas TV Câmara Diário Oficial Licitações WebMail Acesso Contratos Servidor E-Sic Resultados das Sessões Concursos Publicos Perguntas Frequentes Cotações em andamento Plano Anual de Contratações 2026 Assembléia Legislativa do Estado de São Paulo Governo Federal Portal da Câmara Federal Portal do Governo do Estado de São Paulo Prefeitura Municipal Tribunal de Contas do Estado Tribunal de Justiça de São Paulo Telefones Atendimento Horário de Atendimento: De segunda a sexta-feira Das 09:00 às 12:00 E das 13:00 às 17:00 Horário das Sessões: Toda segunda e última segunda-feira do mês A partir das 19:00 Telefone: (19) 3857-9505",
-      "autor": "Domingos Franco de Oliveira Neto",
-      "categoria": "Pedidos de melhoria",
-      "data": "15/01/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/17/12542/0"
-    },
-    {
-      "titulo": "15/01/2025 15:01 INDICAÇÃO N.º 1/2025",
-      "descricao": "15/01/2025 15:01 INDICAÇÃO N.º 1/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "15/01/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/17/12542/0"
     }
   ]
 }
