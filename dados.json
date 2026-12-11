@@ -1,12 +1,277 @@
 {
   "municipio": "Engenheiro Coelho - SP",
-  "fonte": "https://www.camaraengenheirocoelho.sp.gov.br",
-  "atualizado_em": "11/12/2026 13:25",
+  "fonte": "https://camaraengenheirocoelho.sp.gov.br",
+  "atualizado_em": "11/12/2026 13:41",
   "totais": {
-    "vereadores": 0,
-    "propostas": 0,
-    "por_categoria": {}
+    "vereadores": 11,
+    "propostas": 24,
+    "por_categoria": {
+      "Propostas de lei": 16,
+      "Homenagens": 5,
+      "Perguntas e cobranças": 1,
+      "Pedidos de melhoria": 2
+    }
   },
-  "vereadores": [],
-  "propostas": []
+  "vereadores": [
+    {
+      "nome": "Antônio Carlos Dias Pereira",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021748091735850889f52230_thumb.jpg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/59"
+    },
+    {
+      "nome": "Bruna Campos",
+      "partido": "PL",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501141314541736871294f3b870_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/60"
+    },
+    {
+      "nome": "Cirlei Martim",
+      "partido": "PODEMOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/12/202512121212271765552347903580_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/65"
+    },
+    {
+      "nome": "Dedell Ferreira",
+      "partido": "PP",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2026/02/2026021016191617707511565b5e20_thumb.JPG",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/66"
+    },
+    {
+      "nome": "Djenilson Romão dos Santos",
+      "partido": "PMB",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021749541735850994c58a00_thumb.jpg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/62"
+    },
+    {
+      "nome": "Domingos Franco de Oliveira Neto",
+      "partido": "MDB",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2021/07/20210702132617162524317789e470_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/13"
+    },
+    {
+      "nome": "Fernando Alves Martins",
+      "partido": "MDB",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021750161735851016573070_thumb.jpg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/63"
+    },
+    {
+      "nome": "Guilherme Machado",
+      "partido": "PMB",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021749341735850974437170_thumb.jpg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/61"
+    },
+    {
+      "nome": "Salvador Figueredo de Souza",
+      "partido": "PP",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2021/07/202107021318131625242693e1a750_thumb.jpg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/43"
+    },
+    {
+      "nome": "Toninho Caxeta",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/06/2025063016381117513122911ff580_thumb.jpg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/64"
+    },
+    {
+      "nome": "Washington Wagner Lopes",
+      "partido": "PODEMOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2021/07/202107021328141625243294992060_thumb.jpg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/49"
+    }
+  ],
+  "propostas": [
+    {
+      "titulo": "10/12/2026 10:23 PROJETO DE LEI N.º 69/2026",
+      "descricao": "10/12/2026 10:23 PROJETO DE LEI N.º 69/2026",
+      "autor": "",
+      "categoria": "Propostas de lei",
+      "data": "10/12/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13872/0"
+    },
+    {
+      "titulo": "07/12/2026 17:59 EMENDA IMPOSITIVA N.º 11/2026",
+      "descricao": "07/12/2026 17:59 EMENDA IMPOSITIVA N.º 11/2026",
+      "autor": "",
+      "categoria": "Propostas de lei",
+      "data": "07/12/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13869/0"
+    },
+    {
+      "titulo": "07/12/2026 16:57 EMENDA IMPOSITIVA N.º 10/2026",
+      "descricao": "07/12/2026 16:57 EMENDA IMPOSITIVA N.º 10/2026",
+      "autor": "",
+      "categoria": "Propostas de lei",
+      "data": "07/12/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13868/0"
+    },
+    {
+      "titulo": "07/12/2026 16:53 EMENDA IMPOSITIVA N.º 9/2026",
+      "descricao": "07/12/2026 16:53 EMENDA IMPOSITIVA N.º 9/2026",
+      "autor": "",
+      "categoria": "Propostas de lei",
+      "data": "07/12/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13867/0"
+    },
+    {
+      "titulo": "07/12/2026 16:50 EMENDA IMPOSITIVA N.º 8/2026",
+      "descricao": "07/12/2026 16:50 EMENDA IMPOSITIVA N.º 8/2026",
+      "autor": "",
+      "categoria": "Propostas de lei",
+      "data": "07/12/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13866/0"
+    },
+    {
+      "titulo": "07/12/2026 16:42 EMENDA IMPOSITIVA N.º 7/2026",
+      "descricao": "07/12/2026 16:42 EMENDA IMPOSITIVA N.º 7/2026",
+      "autor": "",
+      "categoria": "Propostas de lei",
+      "data": "07/12/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13865/0"
+    },
+    {
+      "titulo": "07/12/2026 16:41 EMENDA IMPOSITIVA N.º 6/2026",
+      "descricao": "07/12/2026 16:41 EMENDA IMPOSITIVA N.º 6/2026",
+      "autor": "",
+      "categoria": "Propostas de lei",
+      "data": "07/12/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13864/0"
+    },
+    {
+      "titulo": "07/12/2026 16:39 EMENDA IMPOSITIVA N.º 5/2026",
+      "descricao": "07/12/2026 16:39 EMENDA IMPOSITIVA N.º 5/2026",
+      "autor": "",
+      "categoria": "Propostas de lei",
+      "data": "07/12/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13863/0"
+    },
+    {
+      "titulo": "07/12/2026 16:38 EMENDA IMPOSITIVA N.º 4/2026",
+      "descricao": "07/12/2026 16:38 EMENDA IMPOSITIVA N.º 4/2026",
+      "autor": "",
+      "categoria": "Propostas de lei",
+      "data": "07/12/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13862/0"
+    },
+    {
+      "titulo": "07/12/2026 16:35 EMENDA IMPOSITIVA N.º 3/2026",
+      "descricao": "07/12/2026 16:35 EMENDA IMPOSITIVA N.º 3/2026",
+      "autor": "",
+      "categoria": "Propostas de lei",
+      "data": "07/12/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13861/0"
+    },
+    {
+      "titulo": "07/12/2026 16:30 EMENDA IMPOSITIVA N.º 1/2026",
+      "descricao": "07/12/2026 16:30 EMENDA IMPOSITIVA N.º 1/2026",
+      "autor": "",
+      "categoria": "Propostas de lei",
+      "data": "07/12/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13860/0"
+    },
+    {
+      "titulo": "07/12/2026 11:25 EMENDA IMPOSITIVA N.º 2/2026",
+      "descricao": "07/12/2026 11:25 EMENDA IMPOSITIVA N.º 2/2026",
+      "autor": "",
+      "categoria": "Propostas de lei",
+      "data": "07/12/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13857/0"
+    },
+    {
+      "titulo": "MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AOS PASTORES DIRCEU VICELI E ELIZABETE VICELI, PELO RELEVANTE SERVIÇO PRESTADO À COMUNICAÇÃO COMUNITÁRA DE ENGENHEIRO COELHO ",
+      "descricao": "MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AOS PASTORES DIRCEU VICELI E ELIZABETE VICELI, PELO RELEVANTE SERVIÇO PRESTADO À COMUNICAÇÃO COMUNITÁRA DE ENGENHEIRO COELHO (Rádio FourMix FM 87,9) Autoria: Domingos Franco de Oliveira Neto Situação: 04/12/2026 15:34 - Apresentada (Redação Original)",
+      "autor": "Domingos Franco de Oliveira Neto",
+      "categoria": "Homenagens",
+      "data": "04/12/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13856/0"
+    },
+    {
+      "titulo": "MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AOS PASTORES DIRCEU VICELI E ELIZABETE VICELI, PELOS 30 ANOS DE MINISTÉRIO Autoria: Domingos Franco de Oliveira Neto Situação",
+      "descricao": "MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AOS PASTORES DIRCEU VICELI E ELIZABETE VICELI, PELOS 30 ANOS DE MINISTÉRIO Autoria: Domingos Franco de Oliveira Neto Situação: 04/12/2026 15:30 - Apresentada (Redação Original)",
+      "autor": "Domingos Franco de Oliveira Neto",
+      "categoria": "Homenagens",
+      "data": "04/12/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13855/0"
+    },
+    {
+      "titulo": "03/12/2026 15:58 REQUERIMENTO N.º 8/2026",
+      "descricao": "03/12/2026 15:58 REQUERIMENTO N.º 8/2026",
+      "autor": "",
+      "categoria": "Perguntas e cobranças",
+      "data": "03/12/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13854/0"
+    },
+    {
+      "titulo": "03/12/2026 14:23 INDICAÇÃO N.º 52/2026",
+      "descricao": "03/12/2026 14:23 INDICAÇÃO N.º 52/2026",
+      "autor": "",
+      "categoria": "Pedidos de melhoria",
+      "data": "03/12/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13853/0"
+    },
+    {
+      "titulo": "27/11/2026 16:17 PROJETO DE DECRETO LEGISLATIVO N.º 6/2026",
+      "descricao": "27/11/2026 16:17 PROJETO DE DECRETO LEGISLATIVO N.º 6/2026",
+      "autor": "",
+      "categoria": "Propostas de lei",
+      "data": "27/11/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13845/0"
+    },
+    {
+      "titulo": "Moção de aplausos ao Sr. Wallace Junio da Silveira Barbosa, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Un",
+      "descricao": "Moção de aplausos ao Sr. Wallace Junio da Silveira Barbosa, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Universitária. Autoria: Bruna Campos Situação: 27/11/2026 16:15 - Apresentada (Redação Original)",
+      "autor": "Bruna Campos",
+      "categoria": "Homenagens",
+      "data": "27/11/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13844/0"
+    },
+    {
+      "titulo": "Moção de aplausos à Sra. Tainá Santos Lima, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Universitária. Aut",
+      "descricao": "Moção de aplausos à Sra. Tainá Santos Lima, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Universitária. Autoria: Bruna Campos Situação: 27/11/2026 16:14 - Apresentada (Redação Original)",
+      "autor": "Bruna Campos",
+      "categoria": "Homenagens",
+      "data": "27/11/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13843/0"
+    },
+    {
+      "titulo": "Moção de aplausos ao Sr. Gabriel Oliveira Santos, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Universitári",
+      "descricao": "Moção de aplausos ao Sr. Gabriel Oliveira Santos, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Universitária. Autoria: Bruna Campos Situação: 27/11/2026 16:12 - Apresentada (Redação Original)",
+      "autor": "Bruna Campos",
+      "categoria": "Homenagens",
+      "data": "27/11/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13842/0"
+    },
+    {
+      "titulo": "27/11/2026 09:33 INDICAÇÃO N.º 51/2026",
+      "descricao": "27/11/2026 09:33 INDICAÇÃO N.º 51/2026",
+      "autor": "",
+      "categoria": "Pedidos de melhoria",
+      "data": "27/11/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13840/0"
+    },
+    {
+      "titulo": "19/11/2026 15:03 PROJETO DE LEI N.º 68/2026",
+      "descricao": "19/11/2026 15:03 PROJETO DE LEI N.º 68/2026",
+      "autor": "",
+      "categoria": "Propostas de lei",
+      "data": "19/11/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13837/0"
+    },
+    {
+      "titulo": "13/11/2026 16:47 PROJETO DE LEI COMPLEMENTAR N.º 11/2026",
+      "descricao": "13/11/2026 16:47 PROJETO DE LEI COMPLEMENTAR N.º 11/2026",
+      "autor": "",
+      "categoria": "Propostas de lei",
+      "data": "13/11/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13803/0"
+    },
+    {
+      "titulo": "11/11/2026 14:44 PROJETO DE LEI N.º 67/2026",
+      "descricao": "11/11/2026 14:44 PROJETO DE LEI N.º 67/2026",
+      "autor": "",
+      "categoria": "Propostas de lei",
+      "data": "11/11/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13797/0"
+    }
+  ]
 }
