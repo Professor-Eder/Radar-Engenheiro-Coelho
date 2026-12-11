@@ -3,151 +3,135 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Radar Engenheiro Coelho — Dados Oficiais da Câmara</title>
+  <title>Radar Engenheiro Coelho</title>
   <style>
-    :root {
-      --bg: #ffffff;
-      --surface: #f8fafc;
-      --border: #e2e8f0;
-      --text: #0f172a;
-      --muted: #475569;
-      --red: #dc2626;
-      --red-soft: #fef2f2;
-      --blue: #1d4ed8;
-      --blue-soft: #eff6ff;
-      --green: #15803d;
-      --green-soft: #f0fdf4;
-      --amber: #b45309;
-      --amber-soft: #fffbeb;
-    }
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
-    body { background: var(--bg); color: var(--text); line-height: 1.55; padding-bottom: 64px; }
-    .container { max-width: 920px; margin: 0 auto; padding: 0 18px; }
-
-    header { border-bottom: 2px solid var(--text); padding: 28px 0 22px; margin-bottom: 28px; }
-    .logo { font-size: 26px; font-weight: 900; letter-spacing: -0.8px; text-transform: uppercase; display: flex; align-items: center; gap: 8px; }
-    .logo-icon { color: var(--red); font-weight: 900; }
-    .lead { font-size: 16px; color: var(--muted); margin-top: 8px; max-width: 680px; }
-    .meta-bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-top: 14px; font-size: 13px; color: var(--muted); }
-    .pill-live { background: var(--green-soft); color: var(--green); font-weight: 700; padding: 3px 10px; border-radius: 999px; border: 1px solid #bbf7d0; }
-
-    h2 { font-size: 20px; font-weight: 800; margin: 36px 0 6px; letter-spacing: -0.3px; }
-    .sec-desc { font-size: 14px; color: var(--muted); margin-bottom: 16px; }
-
-    .stats-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 12px; }
-    .stat-card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
-    .stat-num { font-size: 30px; font-weight: 900; color: var(--text); line-height: 1.1; }
-    .stat-card.highlight .stat-num { color: var(--red); }
-    .stat-label { font-size: 13px; font-weight: 700; color: var(--muted); margin-top: 6px; }
-
-    .regra-box { background: var(--surface); border-left: 4px solid var(--text); padding: 14px 16px; font-size: 13px; color: var(--muted); margin-top: 14px; border-radius: 0 8px 8px 0; }
-
-    /* Problemas que não somem */
-    .recorrentes-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 12px; }
-    .rec-card { background: var(--red-soft); border: 1px solid #fecaca; border-radius: 10px; padding: 14px; }
-    .rec-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 6px; }
-    .rec-local { font-weight: 800; font-size: 15px; color: var(--text); }
-    .rec-count { background: var(--red); color: #fff; font-size: 12px; font-weight: 800; padding: 2px 8px; border-radius: 999px; }
-    .rec-dates { font-size: 12px; color: var(--muted); }
-    .rec-btn { margin-top: 8px; background: none; border: none; color: var(--red); font-weight: 700; font-size: 13px; cursor: pointer; text-decoration: underline; padding: 0; }
-
-    /* Vereadores */
-    .ver-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(155px, 1fr)); gap: 12px; }
-    .ver-card { background: var(--bg); border: 1px solid var(--border); border-radius: 10px; padding: 14px 10px; text-align: center; text-decoration: none; color: inherit; transition: 0.15s; }
-    .ver-card:hover { border-color: var(--text); background: var(--surface); }
-    .ver-foto { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 2px solid var(--border); margin-bottom: 8px; background: var(--surface); }
-    .ver-nome { font-size: 14px; font-weight: 700; line-height: 1.25; }
-    .ver-partido { font-size: 12px; font-weight: 800; color: var(--blue); margin-top: 4px; }
-    .ver-link-tag { display: inline-block; font-size: 11px; color: var(--muted); margin-top: 6px; text-decoration: underline; }
-
-    /* Busca e Propostas */
-    .search-panel { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px; margin-bottom: 16px; }
-    input[type="text"] { width: 100%; padding: 12px 14px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 15px; background: #fff; color: var(--text); }
-    input[type="text"]:focus { outline: 2px solid var(--text); border-color: var(--text); }
-    .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
-    .filter-btn { background: #fff; border: 1px solid var(--border); color: var(--text); padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; cursor: pointer; }
-    .filter-btn.active { background: var(--text); color: #fff; border-color: var(--text); }
-
-    .prop-list { display: flex; flex-direction: column; gap: 12px; }
-    .prop-card { border: 1px solid var(--border); border-radius: 10px; padding: 16px; background: #fff; }
-    .prop-header { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 8px; }
-    .tag { font-size: 12px; font-weight: 700; padding: 3px 9px; border-radius: 6px; }
-    .tag-melhoria { background: var(--amber-soft); color: var(--amber); }
-    .tag-cobranca { background: var(--red-soft); color: var(--red); }
-    .tag-lei { background: var(--blue-soft); color: var(--blue); }
-    .tag-homenagem { background: #f3e8ff; color: #7e22ce; }
-    .tag-outros { background: var(--surface); color: var(--muted); }
-    .prop-date { font-size: 12px; color: var(--muted); font-weight: 600; }
-    .prop-desc { font-size: 14px; color: var(--text); margin-bottom: 10px; }
-    .prop-footer { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 13px; }
-    .prop-autor { color: var(--muted); font-weight: 600; }
-    .fonte-link { color: var(--blue); font-weight: 700; text-decoration: none; }
-    .fonte-link:hover { text-decoration: underline; }
-
-    footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border); font-size: 13px; color: var(--muted); }
-    footer ul { margin: 10px 0 16px 18px; display: flex; flex-direction: column; gap: 6px; }
+    :root { --bg: #ffffff; --surface: #f8fafc; --border: #e2e8f0; --text: #0f172a; --muted: #475569; --red: #dc2626; --blue: #1d4ed8; }
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, sans-serif; }
+    body { background: var(--bg); color: var(--text); line-height: 1.55; padding-bottom: 60px; }
+    .wrap { max-width: 900px; margin: 0 auto; padding: 0 16px; }
+    header { border-bottom: 2px solid var(--text); padding: 24px 0; margin-bottom: 24px; }
+    .brand { font-size: 24px; font-weight: 900; text-transform: uppercase; }
+    .brand span { color: var(--red); }
+    .sub { color: var(--muted); font-size: 15px; margin-top: 6px; }
+    .status { display: inline-block; margin-top: 12px; font-size: 13px; font-weight: 700; color: #15803d; background: #f0fdf4; padding: 4px 10px; border-radius: 999px; }
+    h2 { font-size: 19px; font-weight: 800; margin: 32px 0 6px; }
+    .desc { font-size: 14px; color: var(--muted); margin-bottom: 14px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px; }
+    .num { font-size: 28px; font-weight: 900; }
+    .num.red { color: var(--red); }
+    .lbl { font-size: 13px; font-weight: 700; color: var(--muted); margin-top: 4px; }
+    .ver-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
+    .ver { border: 1px solid var(--border); border-radius: 10px; padding: 12px; text-align: center; text-decoration: none; color: inherit; }
+    .ver img { width: 60px; height: 60px; border-radius: 50%; object-fit: cover; margin-bottom: 8px; }
+    .ver-n { font-size: 14px; font-weight: 700; }
+    .ver-p { font-size: 12px; font-weight: 800; color: var(--blue); margin-top: 4px; }
+    .box { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 14px; margin-bottom: 14px; }
+    input { width: 100%; padding: 12px; border: 1px solid #cbd5e1; border-radius: 8px; font-size: 15px; }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .tab { background: #fff; border: 1px solid var(--border); padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 600; cursor: pointer; }
+    .tab.on { background: var(--text); color: #fff; }
+    .item { border: 1px solid var(--border); border-radius: 10px; padding: 14px; margin-bottom: 10px; }
+    .item-top { display: flex; justify-content: space-between; font-size: 12px; color: var(--muted); font-weight: 700; margin-bottom: 6px; }
+    .item p { font-size: 14px; margin-bottom: 8px; }
+    .lnk { color: var(--blue); font-size: 13px; font-weight: 700; text-decoration: none; }
   </style>
 </head>
 <body>
   <header>
-    <div class="container">
-      <div class="logo"><span class="logo-icon">((•))</span> RADAR ENGENHEIRO COELHO</div>
-      <p class="lead">O que os vereadores de Engenheiro Coelho (SP) realmente pedem, cobram e propõem — organizado em linguagem simples, só com dados oficiais.</p>
-      <div class="meta-bar">
-        <span class="pill-live" id="atualizado">Carregando dados oficiais...</span>
-        <a class="fonte-link" href="https://camaraengenheirocoelho.sp.gov.br" target="_blank" rel="noopener">Fonte oficial: Câmara Municipal ↗</a>
-      </div>
+    <div class="wrap">
+      <div class="brand"><span>((•))</span> Radar Engenheiro Coelho</div>
+      <p class="sub">Dados oficiais da Câmara Municipal organizados em linguagem simples.</p>
+      <div class="status" id="st">Carregando dados oficiais...</div>
     </div>
   </header>
-
-  <main class="container">
+  <main class="wrap">
     <h2>1. Trabalho vs. Homenagem</h2>
-    <p class="sec-desc">Câmara tem muito tipo de documento. Aqui separamos o que é pedido de melhoria nos bairros, cobrança, proposta de lei e homenagem.</p>
-    <div class="stats-grid" id="stats"></div>
-    <div class="regra-box">
-      <strong>Como classificamos:</strong> Indicações de manutenção, asfalto, iluminação e limpeza entram em <em>Pedidos de melhoria</em>; Requerimentos de fiscalização entram em <em>Perguntas e cobranças</em>; Projetos de Lei/Decreto entram em <em>Propostas de lei</em>; Moções e títulos entram em <em>Homenagens</em>.
-    </div>
-
-    <h2>2. Problemas que não somem (Pedidos repetidos por rua ou bairro)</h2>
-    <p class="sec-desc">Cruzamos os pedidos para mostrar quando o mesmo endereço volta várias vezes nas solicitações dos vereadores.</p>
-    <div class="recorrentes-list" id="recorrentes"></div>
-    <div class="regra-box">
-      <strong>Nota importante:</strong> Pedido repetido na Câmara não prova por si só que a Prefeitura ignorou o local — pode indicar demanda contínua, nova etapa de obra ou pedidos simultâneos de vereadores diferentes.
-    </div>
-
+    <p class="desc">Separação automática entre pedidos nos bairros, cobranças, leis e homenagens.</p>
+    <div class="grid" id="kpis"></div>
+    <h2>2. Problemas que não somem</h2>
+    <p class="desc">Ruas e bairros que aparecem em 2 ou mais pedidos dos vereadores.</p>
+    <div class="grid" id="rep"></div>
     <h2>3. Vereadores em exercício</h2>
-    <p class="sec-desc">Mesma régua para todos, de todos os partidos. Clique no nome para abrir a ficha oficial na Câmara.</p>
-    <div class="ver-grid" id="vereadores"></div>
-
-    <h2>4. Busca por bairro, rua, vereador ou tema</h2>
-    <p class="sec-desc">Digite o nome da sua rua ou bairro para ver tudo o que já foi pedido para lá e por quem.</p>
-    <div class="search-panel">
-      <input type="text" id="busca" placeholder="Ex: Rua..., Jardim..., asfalto, iluminação, saúde..." />
-      <div class="filters" id="filtros"></div>
+    <p class="desc">Toque no nome para abrir a ficha oficial na Câmara.</p>
+    <div class="ver-grid" id="vers"></div>
+    <h2>4. Busca por rua, bairro ou vereador</h2>
+    <div class="box">
+      <input type="text" id="q" placeholder="Digite rua, bairro, tema ou vereador..." />
+      <div class="tabs" id="tabs"></div>
     </div>
-    <div class="prop-list" id="propostas"></div>
-
-    <footer>
-      <strong>Compromissos de transparência deste painel:</strong>
-      <ul>
-        <li><strong>Só dado oficial:</strong> Nenhuma informação vem de print, boato ou reportagem — tudo é coletado automaticamente do portal público da Câmara.</li>
-        <li><strong>Sem nota nem opinião:</strong> Este site não dá nota nem classifica vereador como "bom" ou "ruim"; apenas exibe os registros oficiais com link para a fonte.</li>
-        <li><strong>Porta aberta para correção:</strong> Encontrou algum número divergente ou erro de classificação? <a class="fonte-link" href="https://github.com" target="_blank" rel="noopener">Avise por aqui para corrigirmos rápido ↗</a>.</li>
-      </ul>
-    </footer>
+    <div id="lista"></div>
   </main>
-
   <script>
-    let todasPropostas = [];
-    let categoriaAtiva = "Todas";
-
-    function classeTag(cat) {
-      if (cat === "Pedidos de melhoria") return "tag-melhoria";
-      if (cat === "Perguntas e cobranças") return "tag-cobranca";
-      if (cat === "Propostas de lei") return "tag-lei";
-      if (cat === "Homenagens") return "tag-homenagem";
-      return "tag-outros";
+    var itens = [];
+    var catAtual = "Todas";
+    function desenhar() {
+      var termo = document.getElementById("q").value.toLowerCase().trim();
+      var filtrados = itens.filter(function(p) {
+        var okCat = catAtual === "Todas" || p.categoria === catAtual;
+        var okTxt = !termo || ((p.descricao || "") + " " + (p.autor || "")).toLowerCase().indexOf(termo) !== -1;
+        return okCat && okTxt;
+      });
+      var box = document.getElementById("lista");
+      if (!filtrados.length) {
+        box.innerHTML = "<div class='box'>Nenhuma proposta encontrada.</div>";
+        return;
+      }
+      box.innerHTML = filtrados.map(function(p) {
+        return "<div class='item'><div class='item-top'><span>" + p.categoria + "</span><span>" + (p.data || "") + "</span></div><p>" + p.descricao + "</p><a class='lnk' href='" + p.url + "' target='_blank'>Conferir na fonte oficial ↗</a></div>";
+      }).join("");
     }
-
-    function detectarLocaisRepetidos(propostas) {
-      const mapa = {};
+    fetch("./dados.json?v=" + Date.now())
+      .then(function(r) { return r.json(); })
+      .then(function(d) {
+        document.getElementById("st").textContent = "Atualizado em " + d.atualizado_em;
+        var c = d.totais.por_categoria || {};
+        var kpis = [
+          { n: d.totais.propostas || 0, l: "Propostas analisadas", r: true },
+          { n: c["Pedidos de melhoria"] || 0, l: "Pedidos de melhoria" },
+          { n: c["Perguntas e cobranças"] || 0, l: "Perguntas e cobranças" },
+          { n: c["Propostas de lei"] || 0, l: "Propostas de lei" },
+          { n: c["Homenagens"] || 0, l: "Homenagens" },
+          { n: d.totais.vereadores || 0, l: "Vereadores ativos" }
+        ];
+        document.getElementById("kpis").innerHTML = kpis.map(function(k) {
+          return "<div class='card'><div class='num " + (k.r ? "red" : "") + "'>" + k.n + "</div><div class='lbl'>" + k.l + "</div></div>";
+        }).join("");
+        itens = d.propostas || [];
+        var mapa = {};
+        var rx = /\b(Rua|Avenida|Av\.|Jardim|Jd\.|Parque|Vila|Bairro)\s+[A-ZÁÉÍÓÚÂÊÔÃÕÇ][a-zà-úA-ZÁÉÍÓÚÂÊÔÃÕÇ0-9\s]{3,30}/g;
+        itens.forEach(function(p) {
+          var m = (p.descricao || "").match(rx) || [];
+          var unicos = {};
+          m.forEach(function(x) { unicos[x.split(/[,.;-]/)[0].trim()] = true; });
+          Object.keys(unicos).forEach(function(loc) { mapa[loc] = (mapa[loc] || 0) + 1; });
+        });
+        var rep = Object.keys(mapa).filter(function(k) { return mapa[k] >= 2; }).slice(0, 6);
+        document.getElementById("rep").innerHTML = rep.length
+          ? rep.map(function(k) { return "<div class='card'><div class='num red'>" + mapa[k] + "x</div><div class='lbl'>" + k + "</div></div>"; }).join("")
+          : "<div class='box'>Nenhum endereço repetido detectado nesta amostra.</div>";
+        document.getElementById("vers").innerHTML = (d.vereadores || []).map(function(v) {
+          var foto = v.foto || ("https://ui-avatars.com" + encodeURIComponent(v.nome));
+          return "<a class='ver' href='" + v.url + "' target='_blank'><img src='" + foto + "'><div class='ver-n'>" + v.nome + "</div><div class='ver-p'>" + v.partido + "</div></a>";
+        }).join("");
+        var cats = ["Todas", "Pedidos de melhoria", "Perguntas e cobranças", "Propostas de lei", "Homenagens", "Outros"];
+        document.getElementById("tabs").innerHTML = cats.map(function(cat) {
+          return "<button class='tab " + (cat === "Todas" ? "on" : "") + "' data-c='" + cat + "'>" + cat + "</button>";
+        }).join("");
+        document.querySelectorAll(".tab").forEach(function(b) {
+          b.onclick = function() {
+            document.querySelectorAll(".tab").forEach(function(x) { x.classList.remove("on"); });
+            b.classList.add("on");
+            catAtual = b.getAttribute("data-c");
+            desenhar();
+          };
+        });
+        document.getElementById("q").oninput = desenhar;
+        desenhar();
+      })
+      .catch(function(err) {
+        document.getElementById("st").textContent = "Erro: " + err.message;
+      });
+  </script>
+</body>
+</html>
