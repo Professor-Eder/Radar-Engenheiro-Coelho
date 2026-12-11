@@ -1,15 +1,16 @@
 {
   "municipio": "Engenheiro Coelho - SP",
-  "fonte": "https://camaraengenheirocoelho.sp.gov.br",
-  "atualizado_em": "11/12/2026 16:11",
+  "fonte": "https://www.camaraengenheirocoelho.sp.gov.br",
+  "atualizado_em": "11/12/2026 16:16",
   "totais": {
     "vereadores": 11,
-    "propostas": 29,
+    "propostas": 30,
     "por_categoria": {
-      "Propostas de lei": 19,
-      "Homenagens": 5,
-      "Perguntas e cobranças": 3,
-      "Pedidos de melhoria": 2
+      "Propostas de lei": 16,
+      "Homenagens": 10,
+      "Perguntas e cobranças": 1,
+      "Pedidos de melhoria": 2,
+      "Outros": 1
     }
   },
   "vereadores": [
@@ -178,12 +179,28 @@
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13857/0"
     },
     {
+      "titulo": "04/12/2026 15:34 MOÇÃO N.º 20/2026",
+      "descricao": "04/12/2026 15:34 MOÇÃO N.º 20/2026",
+      "autor": "",
+      "categoria": "Homenagens",
+      "data": "04/12/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13856/0"
+    },
+    {
       "titulo": "MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AOS PASTORES DIRCEU VICELI E ELIZABETE VICELI, PELO RELEVANTE SERVIÇO PRESTADO À COMUNICAÇÃO COMUNITÁRA DE ENGENHEIRO COELHO ",
       "descricao": "MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AOS PASTORES DIRCEU VICELI E ELIZABETE VICELI, PELO RELEVANTE SERVIÇO PRESTADO À COMUNICAÇÃO COMUNITÁRA DE ENGENHEIRO COELHO (Rádio FourMix FM 87,9) Autoria: Domingos Franco de Oliveira Neto Situação: 04/12/2026 15:34 - Apresentada (Redação Original)",
       "autor": "Domingos Franco de Oliveira Neto",
       "categoria": "Homenagens",
       "data": "04/12/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13856/0"
+    },
+    {
+      "titulo": "04/12/2026 15:30 MOÇÃO N.º 19/2026",
+      "descricao": "04/12/2026 15:30 MOÇÃO N.º 19/2026",
+      "autor": "",
+      "categoria": "Homenagens",
+      "data": "04/12/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13855/0"
     },
     {
       "titulo": "MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AOS PASTORES DIRCEU VICELI E ELIZABETE VICELI, PELOS 30 ANOS DE MINISTÉRIO Autoria: Domingos Franco de Oliveira Neto Situação",
@@ -218,6 +235,14 @@
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13845/0"
     },
     {
+      "titulo": "27/11/2026 16:15 MOÇÃO N.º 18/2026",
+      "descricao": "27/11/2026 16:15 MOÇÃO N.º 18/2026",
+      "autor": "",
+      "categoria": "Homenagens",
+      "data": "27/11/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13844/0"
+    },
+    {
       "titulo": "Moção de aplausos ao Sr. Wallace Junio da Silveira Barbosa, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Un",
       "descricao": "Moção de aplausos ao Sr. Wallace Junio da Silveira Barbosa, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Universitária. Autoria: Bruna Campos Situação: 27/11/2026 16:15 - Apresentada (Redação Original)",
       "autor": "Bruna Campos",
@@ -226,12 +251,28 @@
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13844/0"
     },
     {
+      "titulo": "27/11/2026 16:14 MOÇÃO N.º 17/2026",
+      "descricao": "27/11/2026 16:14 MOÇÃO N.º 17/2026",
+      "autor": "",
+      "categoria": "Homenagens",
+      "data": "27/11/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13843/0"
+    },
+    {
       "titulo": "Moção de aplausos à Sra. Tainá Santos Lima, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Universitária. Aut",
       "descricao": "Moção de aplausos à Sra. Tainá Santos Lima, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Universitária. Autoria: Bruna Campos Situação: 27/11/2026 16:14 - Apresentada (Redação Original)",
       "autor": "Bruna Campos",
       "categoria": "Homenagens",
       "data": "27/11/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13843/0"
+    },
+    {
+      "titulo": "27/11/2026 16:12 MOÇÃO N.º 16/2026",
+      "descricao": "27/11/2026 16:12 MOÇÃO N.º 16/2026",
+      "autor": "",
+      "categoria": "Homenagens",
+      "data": "27/11/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13842/0"
     },
     {
       "titulo": "Moção de aplausos ao Sr. Gabriel Oliveira Santos, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Universitári",
@@ -258,6 +299,14 @@
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13837/0"
     },
     {
+      "titulo": "19/11/2026 13:09 COMUNICAÇÃO INTERNA N.º 18/2026",
+      "descricao": "19/11/2026 13:09 COMUNICAÇÃO INTERNA N.º 18/2026",
+      "autor": "",
+      "categoria": "Outros",
+      "data": "19/11/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13836/0"
+    },
+    {
       "titulo": "13/11/2026 16:47 PROJETO DE LEI COMPLEMENTAR N.º 11/2026",
       "descricao": "13/11/2026 16:47 PROJETO DE LEI COMPLEMENTAR N.º 11/2026",
       "autor": "",
@@ -272,46 +321,6 @@
       "categoria": "Propostas de lei",
       "data": "11/11/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13797/0"
-    },
-    {
-      "titulo": "PL Bruna Campos Biografia, Atividades e Mandatos Publicações e Notícias Processo Legislativo Todos os Anos 9ª Legislatura - Ano de 2026 9ª Legislatura - Ano de ",
-      "descricao": "PL Bruna Campos Biografia, Atividades e Mandatos Publicações e Notícias Processo Legislativo Todos os Anos 9ª Legislatura - Ano de 2026 9ª Legislatura - Ano de 2025 Presenças nas Sessões Votações nas Sessões Atividades Legislativas 073 - Indicações 012 - Moções 002 - Projetos de Decreto Legislativo 001 - Projetos de Emenda à Lei Orgânica 008 - Projetos de Lei Cargos Cargos Em 04/03/2026, ocupou o cargo de Secretária na Comissão de Orçamento, Finanças, Contabilidade, Obras e Serviços Públicos (COFCOSP) Em 11/03/2025, ocupou o cargo de Secretária na Comissão de Orçamento, Finanças, Contabilidade, Obras e Serviços Públicos (COFCOSP) Nome Completo: Bruna de Campos Marques Souza Nome Político: Bruna Campos Partido: PL Banco de Ideias Legislativas Sugestões - Orçamento 2027 Matérias em Tramitação Pautas TV Câmara Diário Oficial Licitações WebMail Acesso Contratos Servidor E-Sic Resultados das Sessões Concursos Publicos Perguntas Frequentes Cotações em andamento Plano Anual de Contratações 2026 Assembléia Legislativa do Estado de São Paulo Governo Federal Portal da Câmara Federal Portal do Governo do Estado de São Paulo Prefeitura Municipal Tribunal de Contas do Estado Tribunal de Justiça de São Paulo Telefones Atendimento Horário de Atendimento: De segunda a sexta-feira Das 09:00 às 12:00 E das 13:00 às 17:00 Horário das Sessões: Toda segunda e última segunda-feira do mês A partir das 19:00 Telefone: (19) 3857-9505",
-      "autor": "Bruna Campos",
-      "categoria": "Propostas de lei",
-      "data": "04/03/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/60"
-    },
-    {
-      "titulo": "Processo Legislativo Todos os Anos 9ª Legislatura - Ano de 2026 9ª Legislatura - Ano de 2025 Presenças nas Sessões Votações nas Sessões Atividades Legislativas ",
-      "descricao": "Processo Legislativo Todos os Anos 9ª Legislatura - Ano de 2026 9ª Legislatura - Ano de 2025 Presenças nas Sessões Votações nas Sessões Atividades Legislativas 073 - Indicações 012 - Moções 002 - Projetos de Decreto Legislativo 001 - Projetos de Emenda à Lei Orgânica 008 - Projetos de Lei Cargos Cargos Em 04/03/2026, ocupou o cargo de Secretária na Comissão de Orçamento, Finanças, Contabilidade, Obras e Serviços Públicos (COFCOSP) Em 11/03/2025, ocupou o cargo de Secretária na Comissão de Orçamento, Finanças, Contabilidade, Obras e Serviços Públicos (COFCOSP) Nome Completo: Bruna de Campos Marques Souza Nome Político: Bruna Campos Partido: PL",
-      "autor": "Bruna Campos",
-      "categoria": "Propostas de lei",
-      "data": "04/03/2026",
-      "url": "javascript:;"
-    },
-    {
-      "titulo": "Podemos Cirlei Martim Biografia, Atividades e Mandatos Publicações e Notícias Processo Legislativo Todos os Anos 9ª Legislatura - Ano de 2026 9ª Legislatura - A",
-      "descricao": "Podemos Cirlei Martim Biografia, Atividades e Mandatos Publicações e Notícias Processo Legislativo Todos os Anos 9ª Legislatura - Ano de 2026 9ª Legislatura - Ano de 2025 Presenças nas Sessões Atividades Legislativas 007 - Indicações 004 - Moções 008 - Projetos de Lei 001 - Projetos de Resolução 019 - Requerimentos Cargos Cargos Em 04/03/2026, ocupou o cargo de Secretária na Comissão de Planejamento, Atividades Privadas, Transportes, Meio Ambiente, Saúde, Ocupação e Parcelamento do Solo (CPAP) Nome Completo: Cirlei Martim Nome Político: Dra Cirlei Partido: Podemos Banco de Ideias Legislativas Sugestões - Orçamento 2027 Matérias em Tramitação Pautas TV Câmara Diário Oficial Licitações WebMail Acesso Contratos Servidor E-Sic Resultados das Sessões Concursos Publicos Perguntas Frequentes Cotações em andamento Plano Anual de Contratações 2026 Assembléia Legislativa do Estado de São Paulo Governo Federal Portal da Câmara Federal Portal do Governo do Estado de São Paulo Prefeitura Municipal Tribunal de Contas do Estado Tribunal de Justiça de São Paulo Telefones Atendimento Horário de Atendimento: De segunda a sexta-feira Das 09:00 às 12:00 E das 13:00 às 17:00 Horário das Sessões: Toda segunda e última segunda-feira do mês A partir das 19:00 Telefone: (19) 3857-9505",
-      "autor": "Cirlei Martim",
-      "categoria": "Perguntas e cobranças",
-      "data": "04/03/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/65"
-    },
-    {
-      "titulo": "Processo Legislativo Todos os Anos 9ª Legislatura - Ano de 2026 9ª Legislatura - Ano de 2025 Presenças nas Sessões Atividades Legislativas 007 - Indicações 004 ",
-      "descricao": "Processo Legislativo Todos os Anos 9ª Legislatura - Ano de 2026 9ª Legislatura - Ano de 2025 Presenças nas Sessões Atividades Legislativas 007 - Indicações 004 - Moções 008 - Projetos de Lei 001 - Projetos de Resolução 019 - Requerimentos Cargos Cargos Em 04/03/2026, ocupou o cargo de Secretária na Comissão de Planejamento, Atividades Privadas, Transportes, Meio Ambiente, Saúde, Ocupação e Parcelamento do Solo (CPAP) Nome Completo: Cirlei Martim Nome Político: Dra Cirlei Partido: Podemos",
-      "autor": "Cirlei Martim",
-      "categoria": "Perguntas e cobranças",
-      "data": "04/03/2026",
-      "url": "javascript:;"
-    },
-    {
-      "titulo": "PMB Guilherme Machado Biografia, Atividades e Mandatos Publicações e Notícias Processo Legislativo Todos os Anos 9ª Legislatura - Ano de 2026 9ª Legislatura - A",
-      "descricao": "PMB Guilherme Machado Biografia, Atividades e Mandatos Publicações e Notícias Processo Legislativo Todos os Anos 9ª Legislatura - Ano de 2026 9ª Legislatura - Ano de 2025 Presenças nas Sessões Votações nas Sessões Atividades Legislativas 031 - Indicações 007 - Moções 002 - Projetos de Decreto Legislativo 001 - Projetos de Emenda à Lei Orgânica 005 - Projetos de Lei Cargos Cargos Em 01/01/2025, ocupou o cargo de Presidente na Mesa Diretora Em 01/01/2025, ocupou o cargo de Líder de Bancada (PMB) Nome Completo: Guilherme de Oliveira Machado Nome Político: Guilherme Machado Partido: PMB Estado Civil: Casado(a) Grau de Instrução: Ensino Superior Incompleto Banco de Ideias Legislativas Sugestões - Orçamento 2027 Matérias em Tramitação Pautas TV Câmara Diário Oficial Licitações WebMail Acesso Contratos Servidor E-Sic Resultados das Sessões Concursos Publicos Perguntas Frequentes Cotações em andamento Plano Anual de Contratações 2026 Assembléia Legislativa do Estado de São Paulo Governo Federal Portal da Câmara Federal Portal do Governo do Estado de São Paulo Prefeitura Municipal Tribunal de Contas do Estado Tribunal de Justiça de São Paulo Telefones Atendimento Horário de Atendimento: De segunda a sexta-feira Das 09:00 às 12:00 E das 13:00 às 17:00 Horário das Sessões: Toda segunda e última segunda-feira do mês A partir das 19:00 Telefone: (19) 3857-9505",
-      "autor": "Guilherme Machado",
-      "categoria": "Propostas de lei",
-      "data": "01/01/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/61"
     }
   ]
 }
