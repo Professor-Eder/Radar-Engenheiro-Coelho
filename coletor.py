@@ -1,187 +1,201 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Radar Engenheiro Coelho</title>
-  <style>
-    :root {
-      --bg: #ffffff;
-      --surface: #f1f5f9;
-      --border: #94a3b8;
-      --text: #020617;
-      --muted: #334155;
-      --red: #b91c1c;
-      --red-bg: #fef2f2;
-      --blue: #1e40af;
-      --blue-bg: #eff6ff;
-      --amber: #b45309;
-      --amber-bg: #fffbeb;
-      --purple: #6b21a8;
-      --purple-bg: #faf5ff;
-      --green: #15803d;
-      --green-bg: #dcfce7;
+import json
+import re
+from datetime import datetime
+from zoneinfo import ZoneInfo
+from bs4 import BeautifulSoup
+from playwright.sync_api import sync_playwright
+
+BASE_URL = "https://www.camaraengenheirocoelho.sp.gov.br"
+URL_TRAMITACOES = f"{BASE_URL}/tramitacoes"
+URL_VEREADORES = f"{BASE_URL}/camara/membros/legislaturas"
+
+
+def limpar_texto(texto: str) -> str:
+    return re.sub(r"\s+", " ", (texto or "")).strip()
+
+
+def classificar_categoria(titulo: str, descricao: str) -> str:
+    txt = f"{titulo} {descricao}".lower()
+    if any(k in txt for k in ["moção", "mocao", "pesar", "aplauso", "congratula", "homenag", "título de cidad"]):
+        return "Homenagens"
+    if any(k in txt for k in ["requerimento", "pedido de informa", "fiscaliza", "esclarec", "cobran"]):
+        return "Perguntas e cobranças"
+    if any(k in txt for k in ["indicação", "indicacao", "manutenção", "manutencao", "tapa-buraco", "iluminação", "limpeza", "asfalto", "saúde", "escola", "creche", "trânsito"]):
+        return "Pedidos de melhoria"
+    if any(k in txt for k in ["projeto de lei", "plc", "emenda", "decreto legislativo", "resolução", "resolucao"]):
+        return "Propostas de lei"
+    return "Outros"
+
+
+def extrair_vereadores(page) -> list:
+    vereadores = []
+    try:
+        page.goto(URL_VEREADORES, wait_until="networkidle", timeout=60000)
+        page.wait_for_timeout(2000)
+        soup = BeautifulSoup(page.content(), "html.parser")
+
+        vistos = set()
+        for a in soup.find_all("a", href=True):
+            href = a["href"]
+            if "/camara/membros/" not in href or "legislaturas" in href:
+                continue
+
+            card = a.find_parent(["div", "article", "li"]) or a
+            texto_card = limpar_texto(card.get_text(" ", strip=True))
+            if not texto_card or any(x in texto_card.lower() for x in ["afastado", "mandato extinto", "08ª legislatura"]):
+                continue
+
+            nome_el = card.find(["h2", "h3", "h4", "strong", "b"]) or a
+            nome = limpar_texto(nome_el.get_text(" ", strip=True))
+            if not nome or len(nome) < 4 or nome in vistos:
+                continue
+
+            partido = "S/P"
+            m_partido = re.search(
+                r"\b(REPUBLICANOS|PL|PSD|PP|MDB|PT|PSDB|UNIÃO|UNIAO|PODEMOS|PRD|AVANTE|SOLIDARIEDADE|PDT|PSB|CIDADANIA|NOVO|DC|MOBILIZA|AGIR|PMB)\b",
+                texto_card.upper(),
+            )
+            if m_partido:
+                partido = m_partido.group(1)
+
+            foto = ""
+            img = card.find("img")
+            if img and img.get("src"):
+                src = img["src"]
+                foto = src if src.startswith("http") else f"{BASE_URL}{src if src.startswith('/') else '/' + src}"
+
+            link = href if href.startswith("http") else f"{BASE_URL}{href if href.startswith('/') else '/' + href}"
+            vistos.add(nome)
+            vereadores.append({
+                "nome": nome,
+                "partido": partido,
+                "foto": foto,
+                "url": link,
+            })
+    except Exception as e:
+        print(f"Aviso ao coletar vereadores: {e}")
+
+    return vereadores
+
+
+def extrair_proposicoes(page, max_paginas: int = 8) -> list:
+    propostas = []
+    vistos = set()
+
+    try:
+        page.goto(URL_TRAMITACOES, wait_until="networkidle", timeout=60000)
+        page.wait_for_timeout(2000)
+
+        for pagina in range(1, max_paginas + 1):
+            soup = BeautifulSoup(page.content(), "html.parser")
+            blocos = soup.select("article, .card, .list-group-item, tr, .item, .resultado-item")
+            if not blocos:
+                blocos = [a.parent for a in soup.find_all("a", href=True) if "/proposicoes/" in a["href"] or "/tramitacoes/" in a["href"]]
+
+            novos_na_pagina = 0
+            for b in blocos:
+                link_el = b.find("a", href=True)
+                if not link_el:
+                    continue
+
+                href = link_el["href"]
+                if not any(seg in href for seg in ["/proposicoes/", "/tramitacoes/"]):
+                    continue
+
+                url = href if href.startswith("http") else f"{BASE_URL}{href if href.startswith('/') else '/' + href}"
+                if url in vistos:
+                    continue
+
+                texto_bloco = limpar_texto(b.get_text(" ", strip=True))
+                if len(texto_bloco) < 20:
+                    continue
+
+                titulo = limpar_texto(link_el.get_text(" ", strip=True))
+                data_match = re.search(r"\b(\d{2}/\d{2}/\d{4})\b", texto_bloco)
+                data = data_match.group(1) if data_match else ""
+
+                autor = ""
+                autor_match = re.search(r"Autor(?:ia)?:\s*([^|•\n]+?)(?:\s+Situação|\s+Data|\s+\d{2}/\d{2}/\d{4}|$)", texto_bloco, re.I)
+                if autor_match:
+                    autor = limpar_texto(autor_match.group(1)).split(";")[0].strip()
+
+                descricao = texto_bloco
+                if titulo and descricao.startswith(titulo) and len(descricao) > len(titulo) + 15:
+                    descricao = limpar_texto(descricao[len(titulo):])
+                if not descricao:
+                    descricao = titulo
+
+                categoria = classificar_categoria(titulo, descricao)
+                vistos.add(url)
+                propostas.append({
+                    "titulo": titulo,
+                    "categoria": categoria,
+                    "data": data,
+                    "autor": autor,
+                    "descricao": f"{titulo} — {descricao}" if titulo and titulo not in descricao else descricao,
+                    "url": url,
+                })
+                novos_na_pagina += 1
+
+            print(f"Página {pagina}: {novos_na_pagina} propostas coletadas (total: {len(propostas)})")
+            if novos_na_pagina == 0:
+                break
+
+            prox = page.locator("a:has-text('Próxima'), a:has-text('»'), a[rel='next'], button:has-text('Próxima')").first
+            if prox.count() > 0 and prox.is_visible():
+                prox.click()
+                page.wait_for_timeout(2000)
+            else:
+                break
+
+    except Exception as e:
+        print(f"Aviso ao coletar proposições: {e}")
+
+    return propostas
+
+
+def main():
+    agora = datetime.now(ZoneInfo("America/Sao_Paulo")).strftime("%d/%m/%Y às %H:%M")
+
+    with sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        context = browser.new_context(
+            user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
+        )
+        page = context.new_page()
+
+        vereadores = extrair_vereadores(page)
+        propostas = extrair_proposicoes(page, max_paginas=8)
+
+        browser.close()
+
+    por_categoria = {
+        "Pedidos de melhoria": 0,
+        "Perguntas e cobranças": 0,
+        "Propostas de lei": 0,
+        "Homenagens": 0,
+        "Outros": 0,
     }
-    * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
-    body { background: var(--bg); color: var(--text); line-height: 1.5; padding-bottom: 64px; }
-    .wrap { max-width: 920px; margin: 0 auto; padding: 0 16px; }
+    for prop in propostas:
+        cat = prop.get("categoria", "Outros")
+        por_categoria[cat] = por_categoria.get(cat, 0) + 1
 
-    header { border-bottom: 3px solid var(--text); padding: 24px 0 20px; margin-bottom: 24px; background: #fff; }
-    .brand { font-size: 25px; font-weight: 900; text-transform: uppercase; letter-spacing: -0.5px; }
-    .brand span { color: var(--red); }
-    .sub { color: var(--muted); font-size: 15px; margin-top: 6px; font-weight: 500; }
-    .status { display: inline-block; margin-top: 12px; font-size: 13px; font-weight: 800; color: var(--green); background: var(--green-bg); border: 1px solid #86efac; padding: 4px 12px; border-radius: 999px; }
-
-    h2 { font-size: 20px; font-weight: 900; margin: 34px 0 6px; color: var(--text); }
-    .desc { font-size: 14px; color: var(--muted); margin-bottom: 14px; }
-
-    /* KPIs com borda de alto contraste */
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; }
-    .card { background: #fff; border: 2px solid #cbd5e1; border-radius: 10px; padding: 14px; }
-    .card.destaque { border-color: var(--red); background: var(--red-bg); }
-    .num { font-size: 30px; font-weight: 900; color: var(--text); line-height: 1.1; }
-    .num.red { color: var(--red); }
-    .lbl { font-size: 13px; font-weight: 800; color: var(--muted); margin-top: 6px; }
-
-    /* Gráficos de Barras Horizontais (Alto Contraste) */
-    .chart-box { background: #fff; border: 2px solid #cbd5e1; border-radius: 10px; padding: 16px; margin-top: 14px; }
-    .chart-title { font-size: 14px; font-weight: 800; margin-bottom: 12px; text-transform: uppercase; color: var(--muted); }
-    .bar-row { margin-bottom: 12px; }
-    .bar-row:last-child { margin-bottom: 0; }
-    .bar-meta { display: flex; justify-content: space-between; font-size: 13px; font-weight: 800; margin-bottom: 4px; }
-    .bar-track { width: 100%; height: 14px; background: #e2e8f0; border-radius: 999px; overflow: hidden; }
-    .bar-fill { height: 100%; border-radius: 999px; transition: width 0.4s ease; }
-
-    /* Ruas e bairros repetidos */
-    .rep-card { background: var(--red-bg); border: 2px solid #f87171; border-radius: 10px; padding: 14px; cursor: pointer; }
-    .rep-card:hover { background: #fee2e2; }
-    .rep-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
-    .rep-badge { background: var(--red); color: #fff; font-size: 12px; font-weight: 900; padding: 2px 8px; border-radius: 999px; }
-    .rep-name { font-size: 14px; font-weight: 900; color: var(--text); margin-top: 6px; }
-    .rep-hint { font-size: 12px; font-weight: 700; color: var(--red); margin-top: 6px; text-decoration: underline; }
-
-    /* Vereadores */
-    .ver-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
-    .ver { background: #fff; border: 2px solid #cbd5e1; border-radius: 10px; padding: 12px; text-align: center; text-decoration: none; color: inherit; }
-    .ver:hover { border-color: var(--text); background: var(--surface); }
-    .ver img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; border: 2px solid var(--text); margin-bottom: 8px; }
-    .ver-n { font-size: 14px; font-weight: 800; color: var(--text); }
-    .ver-p { display: inline-block; font-size: 11px; font-weight: 900; color: #fff; background: var(--blue); padding: 2px 8px; border-radius: 4px; margin-top: 6px; }
-
-    /* Busca e Lista */
-    .box { background: var(--surface); border: 2px solid #cbd5e1; border-radius: 10px; padding: 14px; margin-bottom: 14px; }
-    input { width: 100%; padding: 12px; border: 2px solid #64748b; border-radius: 8px; font-size: 15px; font-weight: 600; background: #fff; color: var(--text); }
-    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
-    .tab { background: #fff; border: 2px solid #94a3b8; color: var(--text); padding: 6px 12px; border-radius: 999px; font-size: 13px; font-weight: 800; cursor: pointer; }
-    .tab.on { background: var(--text); color: #fff; border-color: var(--text); }
-
-    .item { border: 2px solid #cbd5e1; border-radius: 10px; padding: 14px; margin-bottom: 10px; background: #fff; }
-    .item-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 8px; }
-    .pill { font-size: 12px; font-weight: 800; padding: 3px 9px; border-radius: 6px; }
-    .p-melhoria { background: var(--amber-bg); color: var(--amber); border: 1px solid #fcd34d; }
-    .p-cobranca { background: var(--red-bg); color: var(--red); border: 1px solid #fca5a5; }
-    .p-lei { background: var(--blue-bg); color: var(--blue); border: 1px solid #93c5fd; }
-    .p-homenagem { background: var(--purple-bg); color: var(--purple); border: 1px solid #d8b4fe; }
-    .p-outros { background: var(--surface); color: var(--muted); border: 1px solid #cbd5e1; }
-    .item-date { font-size: 12px; font-weight: 700; color: var(--muted); }
-    .item p { font-size: 14px; color: var(--text); margin-bottom: 10px; }
-    .lnk { color: var(--blue); font-size: 13px; font-weight: 800; text-decoration: underline; }
-  </style>
-</head>
-<body>
-  <header>
-    <div class="wrap">
-      <div class="brand"><span>((•))</span> Radar Engenheiro Coelho</div>
-      <p class="sub">Dados oficiais da Câmara Municipal organizados em linguagem simples.</p>
-      <div class="status" id="st">Carregando dados oficiais...</div>
-    </div>
-  </header>
-
-  <main class="wrap">
-    <h2>1. Trabalho vs. Homenagem</h2>
-    <p class="desc">Proporção entre pedidos nos bairros, cobranças, leis e homenagens na Câmara.</p>
-    <div class="grid" id="kpis"></div>
-    <div class="chart-box" id="chart-cats"></div>
-
-    <h2>2. Problemas que não somem</h2>
-    <p class="desc">Ruas, avenidas e bairros que aparecem em 2 ou mais pedidos dos vereadores (toque para filtrar).</p>
-    <div class="grid" id="rep"></div>
-
-    <h2>3. Vereadores em exercício</h2>
-    <p class="desc">Toque no crachá para abrir a ficha oficial na Câmara Municipal.</p>
-    <div class="ver-grid" id="vers"></div>
-    <div class="chart-box" id="chart-vers"></div>
-
-    <h2>4. Busca por rua, bairro ou vereador</h2>
-    <div class="box">
-      <input type="text" id="q" placeholder="Digite rua, bairro, tema ou vereador..." />
-      <div class="tabs" id="tabs"></div>
-    </div>
-    <div id="lista"></div>
-  </main>
-
-  <script>
-    var itens = [];
-    var catAtual = "Todas";
-
-    function corPill(cat) {
-      if (cat === "Pedidos de melhoria") return "p-melhoria";
-      if (cat === "Perguntas e cobranças") return "p-cobranca";
-      if (cat === "Propostas de lei") return "p-lei";
-      if (cat === "Homenagens") return "p-homenagem";
-      return "p-outros";
+    dados = {
+        "atualizado_em": agora,
+        "totais": {
+            "propostas": len(propostas),
+            "vereadores": len(vereadores),
+            "por_categoria": por_categoria,
+        },
+        "vereadores": vereadores,
+        "propostas": propostas,
     }
 
-    function normalizarLocal(str) {
-      return str
-        .replace(/\s+/g, " ")
-        .replace(/^(RUA|AVENIDA|AV\.?|JARDIM|JD\.?|PARQUE|VILA|BAIRRO|RESIDENCIAL|ESTRADA|PRAÇA|VICINAL)\s+/i, function(m) {
-          var p = m.trim().toUpperCase();
-          if (p.indexOf("AV") === 0) return "Avenida ";
-          if (p.indexOf("JD") === 0) return "Jardim ";
-          return p.charAt(0) + p.slice(1).toLowerCase() + " ";
-        })
-        .split(/[,.;\-\n\)\("]/)[0]
-        .replace(/\b(NO|NA|DO|DA|DOS|DAS|EM|COM|PARA|PROXIMO|PRÓXIMO|ENTRE)\b.*$/i, "")
-        .trim();
-    }
+    with open("dados.json", "w", encoding="utf-8") as f:
+        json.dump(dados, f, ensure_ascii=False, indent=2)
 
-    function filtrarLocal(nome) {
-      var input = document.getElementById("q");
-      input.value = nome;
-      desenhar();
-      input.scrollIntoView({ behavior: "smooth", block: "center" });
-    }
+    print(f"Concluído: {len(propostas)} propostas e {len(vereadores)} vereadores salvos em dados.json.")
 
-    function desenhar() {
-      var termo = document.getElementById("q").value.toLowerCase().trim();
-      var filtrados = itens.filter(function(p) {
-        var okCat = catAtual === "Todas" || p.categoria === catAtual;
-        var okTxt = !termo || ((p.descricao || "") + " " + (p.autor || "")).toLowerCase().indexOf(termo) !== -1;
-        return okCat && okTxt;
-      });
-      var box = document.getElementById("lista");
-      if (!filtrados.length) {
-        box.innerHTML = "<div class='box'>Nenhuma proposta encontrada para esta busca.</div>";
-        return;
-      }
-      box.innerHTML = filtrados.slice(0, 120).map(function(p) {
-        return "<div class='item'><div class='item-top'><span class='pill " + corPill(p.categoria) + "'>" + p.categoria + "</span><span class='item-date'>" + (p.data || "") + "</span></div><p>" + p.descricao + "</p><a class='lnk' href='" + p.url + "' target='_blank'>Conferir na fonte oficial ↗</a></div>";
-      }).join("");
-    }
 
-    fetch("./dados.json?v=" + Date.now())
-      .then(function(r) { return r.json(); })
-      .then(function(d) {
-        document.getElementById("st").textContent = "Atualizado em " + d.atualizado_em;
-        var total = d.totais.propostas || 1;
-        var c = d.totais.por_categoria || {};
-
-        var kpis = [
-          { n: d.totais.propostas || 0, l: "Propostas analisadas", r: true },
-          { n: c["Pedidos de melhoria"] || 0, l: "Pedidos de melhoria" },
-          { n: c["Perguntas e cobranças"] || 0, l: "Perguntas e cobranças" },
-          { n: c["Propostas de lei"] || 0, l: "Propostas de lei" },
-          { n: c["Homenagens"] || 0, l: "Homenagens" },
-          { n: d.totais.vereadores || 0, l: "Vereadores ativos" }
-        ];
+if __name__ == "__main__":
+    main()
