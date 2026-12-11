@@ -20,8 +20,10 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Instalar dependencias
-        run: pip install requests beautifulsoup4
+      - name: Instalar dependencias e navegador
+        run: |
+          pip install playwright beautifulsoup4
+          playwright install chromium
 
       - name: Rodar coletor
         run: python coletor.py
