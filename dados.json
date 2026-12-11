@@ -1,3733 +1,581 @@
 {
-  "municipio": "Engenheiro Coelho - SP",
-  "fonte": "https://www.camaraengenheirocoelho.sp.gov.br",
-  "atualizado_em": "11/12/2026 16:24",
+  "atualizado_em": "11/12/2026 às 13:55",
   "totais": {
-    "vereadores": 11,
-    "propostas": 456,
+    "propostas": 27,
+    "vereadores": 58,
     "por_categoria": {
-      "Propostas de lei": 119,
-      "Homenagens": 77,
-      "Perguntas e cobranças": 25,
-      "Pedidos de melhoria": 224,
-      "Outros": 11
+      "Pedidos de melhoria": 3,
+      "Perguntas e cobranças": 1,
+      "Propostas de lei": 16,
+      "Homenagens": 5,
+      "Outros": 2
     }
   },
   "vereadores": [
     {
-      "nome": "Antônio Carlos Dias Pereira",
+      "nome": "Antônio Carlos Dias Pereira Republicanos",
       "partido": "REPUBLICANOS",
       "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021748091735850889f52230_thumb.jpg",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/59"
     },
     {
-      "nome": "Bruna Campos",
-      "partido": "PL",
-      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501141314541736871294f3b870_thumb.jpeg",
+      "nome": "Bruna Campos PL",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021748091735850889f52230_thumb.jpg",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/60"
     },
     {
-      "nome": "Cirlei Martim",
-      "partido": "PODEMOS",
-      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/12/202512121212271765552347903580_thumb.jpeg",
+      "nome": "Cirlei Martim Podemos",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021748091735850889f52230_thumb.jpg",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/65"
     },
     {
-      "nome": "Dedell Ferreira",
-      "partido": "PP",
-      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2026/02/2026021016191617707511565b5e20_thumb.JPG",
+      "nome": "Dedell Ferreira PP",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021748091735850889f52230_thumb.jpg",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/66"
     },
     {
-      "nome": "Djenilson Romão dos Santos",
-      "partido": "PMB",
-      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021749541735850994c58a00_thumb.jpg",
+      "nome": "Djenilson Romão dos Santos PMB",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021748091735850889f52230_thumb.jpg",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/62"
     },
     {
-      "nome": "Domingos Franco de Oliveira Neto",
-      "partido": "MDB",
-      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2021/07/20210702132617162524317789e470_thumb.jpeg",
+      "nome": "Domingos Franco de Oliveira Neto MDB",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021748091735850889f52230_thumb.jpg",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/13"
     },
     {
-      "nome": "Fernando Alves Martins",
-      "partido": "MDB",
-      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021750161735851016573070_thumb.jpg",
+      "nome": "Fernando Alves Martins MDB",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021748091735850889f52230_thumb.jpg",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/63"
     },
     {
-      "nome": "Guilherme Machado",
-      "partido": "PMB",
-      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021749341735850974437170_thumb.jpg",
+      "nome": "Guilherme Machado PMB",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021748091735850889f52230_thumb.jpg",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/61"
     },
     {
-      "nome": "Salvador Figueredo de Souza",
-      "partido": "PP",
-      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2021/07/202107021318131625242693e1a750_thumb.jpg",
+      "nome": "Salvador Figueredo de Souza PP",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021748091735850889f52230_thumb.jpg",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/43"
     },
     {
-      "nome": "Toninho Caxeta",
+      "nome": "Toninho Caxeta Republicanos",
       "partido": "REPUBLICANOS",
-      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/06/2025063016381117513122911ff580_thumb.jpg",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021748091735850889f52230_thumb.jpg",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/64"
     },
     {
-      "nome": "Washington Wagner Lopes",
-      "partido": "PODEMOS",
-      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2021/07/202107021328141625243294992060_thumb.jpg",
+      "nome": "Washington Wagner Lopes PODEMOS",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021748091735850889f52230_thumb.jpg",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/49"
+    },
+    {
+      "nome": "Comissões",
+      "partido": "S/P",
+      "foto": "",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/comissoes/0/2025"
+    },
+    {
+      "nome": "Adauri Donizete da Silva Republicanos",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/50"
+    },
+    {
+      "nome": "Cristiano Wagner Gomes PSD",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/10"
+    },
+    {
+      "nome": "Flávia Guimarães Lima PL",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/18"
+    },
+    {
+      "nome": "Francisco Simão Ribeiro Mendes PP",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/19"
+    },
+    {
+      "nome": "José Jorge dos Santos PODEMOS",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/29"
+    },
+    {
+      "nome": "Marlon Aparecido Pereira PSD",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/38"
+    },
+    {
+      "nome": "Paulo Cesar Scholl PSDB",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/51"
+    },
+    {
+      "nome": "Sidney Barbosa Meris PSB",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/45"
+    },
+    {
+      "nome": "Gabriel Kenji Takaishi de Melo PV",
+      "partido": "MDB",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2021/07/20210702132617162524317789e470_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/20"
+    },
+    {
+      "nome": "João Batista Nunes Machado PV",
+      "partido": "MDB",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2021/07/20210702132617162524317789e470_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/25"
+    },
+    {
+      "nome": "José Cardoso do Santos PSD",
+      "partido": "MDB",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2021/07/20210702132617162524317789e470_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/26"
+    },
+    {
+      "nome": "José Carlos Barbosa PROS",
+      "partido": "MDB",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2021/07/20210702132617162524317789e470_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/27"
+    },
+    {
+      "nome": "Mário Aparecido Barbosa de Oliveira PDT",
+      "partido": "MDB",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2021/07/20210702132617162524317789e470_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/37"
+    },
+    {
+      "nome": "Milton Rogério de Oliveira Soares PRB",
+      "partido": "MDB",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2021/07/20210702132617162524317789e470_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/39"
+    },
+    {
+      "nome": "Renan Manhabusqui Pacifico PMDB",
+      "partido": "MDB",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2021/07/20210702132617162524317789e470_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/54"
+    },
+    {
+      "nome": "Walter Aparecido Barbosa de Oliveira PSD",
+      "partido": "MDB",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2021/07/20210702132617162524317789e470_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/48"
+    },
+    {
+      "nome": "Adezio Dias Barboza PMDB",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/1"
+    },
+    {
+      "nome": "Ismael Antonio Pedroso de Oliveira PMDB",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/22"
+    },
+    {
+      "nome": "Jackson de Abreu Germanowicz PV",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/23"
+    },
+    {
+      "nome": "José Duque da Rocha PDT",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/28"
+    },
+    {
+      "nome": "Paulo Tadeu Mendes PMDB",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/53"
+    },
+    {
+      "nome": "Tonijeferson Rodrigues PTB",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/52"
+    },
+    {
+      "nome": "Wagner Roney Ferreira PSDB",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/47"
+    },
+    {
+      "nome": "Adilson Augusto de Souza DEM",
+      "partido": "MDB",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/02/202202101615571644520557c81d50_thumb.png",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/2"
+    },
+    {
+      "nome": "Edmilson Ribeiro de Souza PSDB",
+      "partido": "MDB",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/02/202202101615571644520557c81d50_thumb.png",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/14"
+    },
+    {
+      "nome": "Lucimara Welk PSDB",
+      "partido": "MDB",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/02/202202101615571644520557c81d50_thumb.png",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/33"
+    },
+    {
+      "nome": "Cristiane de Oliveira Souza PSDB",
+      "partido": "PSDB",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/02/2022021416395416448675946a5700_thumb.jpg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/9"
+    },
+    {
+      "nome": "Ezio Dias Barbosa -",
+      "partido": "PSDB",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/02/2022021416395416448675946a5700_thumb.jpg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/17"
+    },
+    {
+      "nome": "Gesiel Pereira S/P",
+      "partido": "PSDB",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/02/2022021416395416448675946a5700_thumb.jpg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/21"
+    },
+    {
+      "nome": "Jair Antonio da Cruz -",
+      "partido": "PSDB",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/02/2022021416395416448675946a5700_thumb.jpg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/24"
+    },
+    {
+      "nome": "Jose Reinaldo dos Santos S/P",
+      "partido": "PSDB",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/02/2022021416395416448675946a5700_thumb.jpg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/31"
+    },
+    {
+      "nome": "Cleber Millares DEM",
+      "partido": "PSD",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/02/2022021016003916445196399b8f70_thumb.jpg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/8"
+    },
+    {
+      "nome": "José Francisco Ribeiro Mendes -",
+      "partido": "PSD",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/02/2022021016003916445196399b8f70_thumb.jpg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/55"
+    },
+    {
+      "nome": "Régis Forner -",
+      "partido": "PSD",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/02/2022021016003916445196399b8f70_thumb.jpg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/56"
+    },
+    {
+      "nome": "Benedito Correa da Silva -",
+      "partido": "PSD",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/02/2022021016340516445216459b4e70_thumb.png",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/6"
+    },
+    {
+      "nome": "Edson Aparecido de Lima -",
+      "partido": "PSD",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/02/2022021016340516445216459b4e70_thumb.png",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/15"
+    },
+    {
+      "nome": "Jose Lopes Filho -",
+      "partido": "PSD",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/02/2022021016340516445216459b4e70_thumb.png",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/30"
+    },
+    {
+      "nome": "Juvenal Soares de Oliveira -",
+      "partido": "PSD",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/02/2022021016340516445216459b4e70_thumb.png",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/32"
+    },
+    {
+      "nome": "Pedro Franco de Oliveira PMDB",
+      "partido": "PSD",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/02/2022021016340516445216459b4e70_thumb.png",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/41"
+    },
+    {
+      "nome": "Sandro Luiz Correia de Oliveira -",
+      "partido": "PSD",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/02/2022021016340516445216459b4e70_thumb.png",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/44"
+    },
+    {
+      "nome": "Araldo Grella -",
+      "partido": "S/P",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/02/2022021016293316445213735e6760_thumb.png",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/5"
+    },
+    {
+      "nome": "Cyro Franco de Oliveira -",
+      "partido": "S/P",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/02/2022021016293316445213735e6760_thumb.png",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/11"
+    },
+    {
+      "nome": "Demetrio Rodrigues de Oliveira -",
+      "partido": "S/P",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/02/2022021016293316445213735e6760_thumb.png",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/12"
+    },
+    {
+      "nome": "Mabel Conceição Schenk Rossetti -",
+      "partido": "S/P",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/02/2022021016293316445213735e6760_thumb.png",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/34"
+    },
+    {
+      "nome": "Paulo Cesar Scholl DEM",
+      "partido": "S/P",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/02/2022021016293316445213735e6760_thumb.png",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/51"
+    },
+    {
+      "nome": "Valter Aparecido Koppe -",
+      "partido": "S/P",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/02/2022021016293316445213735e6760_thumb.png",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/46"
     }
   ],
   "propostas": [
     {
-      "titulo": "10/12/2026 10:23 PROJETO DE LEI N.º 69/2026",
-      "descricao": "10/12/2026 10:23 PROJETO DE LEI N.º 69/2026",
-      "autor": "",
+      "titulo": "PROJETO DE LEI N.º 69/2026",
       "categoria": "Propostas de lei",
-      "data": "10/12/2026",
+      "data": "",
+      "autor": "",
+      "descricao": "PROJETO DE LEI N.º 69/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13872/0"
     },
     {
-      "titulo": "07/12/2026 17:59 EMENDA IMPOSITIVA N.º 11/2026",
-      "descricao": "07/12/2026 17:59 EMENDA IMPOSITIVA N.º 11/2026",
-      "autor": "",
+      "titulo": "EMENDA IMPOSITIVA N.º 11/2026",
       "categoria": "Propostas de lei",
-      "data": "07/12/2026",
+      "data": "",
+      "autor": "",
+      "descricao": "EMENDA IMPOSITIVA N.º 11/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13869/0"
     },
     {
-      "titulo": "07/12/2026 16:57 EMENDA IMPOSITIVA N.º 10/2026",
-      "descricao": "07/12/2026 16:57 EMENDA IMPOSITIVA N.º 10/2026",
-      "autor": "",
+      "titulo": "EMENDA IMPOSITIVA N.º 10/2026",
       "categoria": "Propostas de lei",
-      "data": "07/12/2026",
+      "data": "",
+      "autor": "",
+      "descricao": "EMENDA IMPOSITIVA N.º 10/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13868/0"
     },
     {
-      "titulo": "07/12/2026 16:53 EMENDA IMPOSITIVA N.º 9/2026",
-      "descricao": "07/12/2026 16:53 EMENDA IMPOSITIVA N.º 9/2026",
-      "autor": "",
+      "titulo": "EMENDA IMPOSITIVA N.º 9/2026",
       "categoria": "Propostas de lei",
-      "data": "07/12/2026",
+      "data": "",
+      "autor": "",
+      "descricao": "EMENDA IMPOSITIVA N.º 9/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13867/0"
     },
     {
-      "titulo": "07/12/2026 16:50 EMENDA IMPOSITIVA N.º 8/2026",
-      "descricao": "07/12/2026 16:50 EMENDA IMPOSITIVA N.º 8/2026",
-      "autor": "",
+      "titulo": "EMENDA IMPOSITIVA N.º 8/2026",
       "categoria": "Propostas de lei",
-      "data": "07/12/2026",
+      "data": "",
+      "autor": "",
+      "descricao": "EMENDA IMPOSITIVA N.º 8/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13866/0"
     },
     {
-      "titulo": "07/12/2026 16:42 EMENDA IMPOSITIVA N.º 7/2026",
-      "descricao": "07/12/2026 16:42 EMENDA IMPOSITIVA N.º 7/2026",
-      "autor": "",
+      "titulo": "EMENDA IMPOSITIVA N.º 7/2026",
       "categoria": "Propostas de lei",
-      "data": "07/12/2026",
+      "data": "",
+      "autor": "",
+      "descricao": "EMENDA IMPOSITIVA N.º 7/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13865/0"
     },
     {
-      "titulo": "07/12/2026 16:41 EMENDA IMPOSITIVA N.º 6/2026",
-      "descricao": "07/12/2026 16:41 EMENDA IMPOSITIVA N.º 6/2026",
-      "autor": "",
+      "titulo": "EMENDA IMPOSITIVA N.º 6/2026",
       "categoria": "Propostas de lei",
-      "data": "07/12/2026",
+      "data": "",
+      "autor": "",
+      "descricao": "EMENDA IMPOSITIVA N.º 6/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13864/0"
     },
     {
-      "titulo": "07/12/2026 16:39 EMENDA IMPOSITIVA N.º 5/2026",
-      "descricao": "07/12/2026 16:39 EMENDA IMPOSITIVA N.º 5/2026",
-      "autor": "",
+      "titulo": "EMENDA IMPOSITIVA N.º 5/2026",
       "categoria": "Propostas de lei",
-      "data": "07/12/2026",
+      "data": "",
+      "autor": "",
+      "descricao": "EMENDA IMPOSITIVA N.º 5/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13863/0"
     },
     {
-      "titulo": "07/12/2026 16:38 EMENDA IMPOSITIVA N.º 4/2026",
-      "descricao": "07/12/2026 16:38 EMENDA IMPOSITIVA N.º 4/2026",
-      "autor": "",
+      "titulo": "EMENDA IMPOSITIVA N.º 4/2026",
       "categoria": "Propostas de lei",
-      "data": "07/12/2026",
+      "data": "",
+      "autor": "",
+      "descricao": "EMENDA IMPOSITIVA N.º 4/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13862/0"
     },
     {
-      "titulo": "07/12/2026 16:35 EMENDA IMPOSITIVA N.º 3/2026",
-      "descricao": "07/12/2026 16:35 EMENDA IMPOSITIVA N.º 3/2026",
-      "autor": "",
+      "titulo": "EMENDA IMPOSITIVA N.º 3/2026",
       "categoria": "Propostas de lei",
-      "data": "07/12/2026",
+      "data": "",
+      "autor": "",
+      "descricao": "EMENDA IMPOSITIVA N.º 3/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13861/0"
     },
     {
-      "titulo": "07/12/2026 16:30 EMENDA IMPOSITIVA N.º 1/2026",
-      "descricao": "07/12/2026 16:30 EMENDA IMPOSITIVA N.º 1/2026",
-      "autor": "",
+      "titulo": "EMENDA IMPOSITIVA N.º 1/2026",
       "categoria": "Propostas de lei",
-      "data": "07/12/2026",
+      "data": "",
+      "autor": "",
+      "descricao": "EMENDA IMPOSITIVA N.º 1/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13860/0"
     },
     {
-      "titulo": "07/12/2026 11:25 EMENDA IMPOSITIVA N.º 2/2026",
-      "descricao": "07/12/2026 11:25 EMENDA IMPOSITIVA N.º 2/2026",
-      "autor": "",
+      "titulo": "EMENDA IMPOSITIVA N.º 2/2026",
       "categoria": "Propostas de lei",
-      "data": "07/12/2026",
+      "data": "",
+      "autor": "",
+      "descricao": "EMENDA IMPOSITIVA N.º 2/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13857/0"
     },
     {
-      "titulo": "04/12/2026 15:34 MOÇÃO N.º 20/2026",
-      "descricao": "04/12/2026 15:34 MOÇÃO N.º 20/2026",
-      "autor": "",
+      "titulo": "MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AOS PASTORES DIRCEU VICELI E ELIZABETE VICELI, PELO RELEVANTE SERVIÇO PRESTADO À COMUNICAÇÃO COMUNITÁRA DE ENGENHEIRO COELHO (Rádio FourMix FM 87,9)",
       "categoria": "Homenagens",
       "data": "04/12/2026",
+      "autor": "Domingos Franco de Oliveira Neto",
+      "descricao": "MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AOS PASTORES DIRCEU VICELI E ELIZABETE VICELI, PELO RELEVANTE SERVIÇO PRESTADO À COMUNICAÇÃO COMUNITÁRA DE ENGENHEIRO COELHO (Rádio FourMix FM 87,9) — Autoria: Domingos Franco de Oliveira Neto Situação: 04/12/2026 15:34 - Apresentada (Redação Original)",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13856/0"
     },
     {
-      "titulo": "MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AOS PASTORES DIRCEU VICELI E ELIZABETE VICELI, PELO RELEVANTE SERVIÇO PRESTADO À COMUNICAÇÃO COMUNITÁRA DE ENGENHEIRO COELHO ",
-      "descricao": "MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AOS PASTORES DIRCEU VICELI E ELIZABETE VICELI, PELO RELEVANTE SERVIÇO PRESTADO À COMUNICAÇÃO COMUNITÁRA DE ENGENHEIRO COELHO (Rádio FourMix FM 87,9) Autoria: Domingos Franco de Oliveira Neto Situação: 04/12/2026 15:34 - Apresentada (Redação Original)",
+      "titulo": "MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AOS PASTORES DIRCEU VICELI E ELIZABETE VICELI, PELOS 30 ANOS DE MINISTÉRIO",
+      "categoria": "Homenagens",
+      "data": "04/12/2026",
       "autor": "Domingos Franco de Oliveira Neto",
-      "categoria": "Homenagens",
-      "data": "04/12/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13856/0"
-    },
-    {
-      "titulo": "04/12/2026 15:30 MOÇÃO N.º 19/2026",
-      "descricao": "04/12/2026 15:30 MOÇÃO N.º 19/2026",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "04/12/2026",
+      "descricao": "MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AOS PASTORES DIRCEU VICELI E ELIZABETE VICELI, PELOS 30 ANOS DE MINISTÉRIO — Autoria: Domingos Franco de Oliveira Neto Situação: 04/12/2026 15:30 - Apresentada (Redação Original)",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13855/0"
     },
     {
-      "titulo": "MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AOS PASTORES DIRCEU VICELI E ELIZABETE VICELI, PELOS 30 ANOS DE MINISTÉRIO Autoria: Domingos Franco de Oliveira Neto Situação",
-      "descricao": "MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AOS PASTORES DIRCEU VICELI E ELIZABETE VICELI, PELOS 30 ANOS DE MINISTÉRIO Autoria: Domingos Franco de Oliveira Neto Situação: 04/12/2026 15:30 - Apresentada (Redação Original)",
-      "autor": "Domingos Franco de Oliveira Neto",
-      "categoria": "Homenagens",
-      "data": "04/12/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13855/0"
-    },
-    {
-      "titulo": "03/12/2026 15:58 REQUERIMENTO N.º 8/2026",
-      "descricao": "03/12/2026 15:58 REQUERIMENTO N.º 8/2026",
-      "autor": "",
+      "titulo": "REQUERIMENTO N.º 8/2026",
       "categoria": "Perguntas e cobranças",
-      "data": "03/12/2026",
+      "data": "",
+      "autor": "",
+      "descricao": "REQUERIMENTO N.º 8/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13854/0"
     },
     {
-      "titulo": "03/12/2026 14:23 INDICAÇÃO N.º 52/2026",
-      "descricao": "03/12/2026 14:23 INDICAÇÃO N.º 52/2026",
-      "autor": "",
+      "titulo": "INDICAÇÃO N.º 52/2026",
       "categoria": "Pedidos de melhoria",
-      "data": "03/12/2026",
+      "data": "",
+      "autor": "",
+      "descricao": "INDICAÇÃO N.º 52/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13853/0"
     },
     {
-      "titulo": "27/11/2026 16:17 PROJETO DE DECRETO LEGISLATIVO N.º 6/2026",
-      "descricao": "27/11/2026 16:17 PROJETO DE DECRETO LEGISLATIVO N.º 6/2026",
-      "autor": "",
+      "titulo": "PROJETO DE DECRETO LEGISLATIVO N.º 6/2026",
       "categoria": "Propostas de lei",
-      "data": "27/11/2026",
+      "data": "",
+      "autor": "",
+      "descricao": "PROJETO DE DECRETO LEGISLATIVO N.º 6/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13845/0"
     },
     {
-      "titulo": "27/11/2026 16:15 MOÇÃO N.º 18/2026",
-      "descricao": "27/11/2026 16:15 MOÇÃO N.º 18/2026",
-      "autor": "",
+      "titulo": "Moção de aplausos ao Sr. Wallace Junio da Silveira Barbosa, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Universitária.",
       "categoria": "Homenagens",
       "data": "27/11/2026",
+      "autor": "Bruna Campos",
+      "descricao": "Moção de aplausos ao Sr. Wallace Junio da Silveira Barbosa, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Universitária. — Autoria: Bruna Campos Situação: 27/11/2026 16:15 - Apresentada (Redação Original)",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13844/0"
     },
     {
-      "titulo": "Moção de aplausos ao Sr. Wallace Junio da Silveira Barbosa, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Un",
-      "descricao": "Moção de aplausos ao Sr. Wallace Junio da Silveira Barbosa, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Universitária. Autoria: Bruna Campos Situação: 27/11/2026 16:15 - Apresentada (Redação Original)",
+      "titulo": "Moção de aplausos à Sra. Tainá Santos Lima, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Universitária.",
+      "categoria": "Homenagens",
+      "data": "27/11/2026",
       "autor": "Bruna Campos",
-      "categoria": "Homenagens",
-      "data": "27/11/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13844/0"
-    },
-    {
-      "titulo": "27/11/2026 16:14 MOÇÃO N.º 17/2026",
-      "descricao": "27/11/2026 16:14 MOÇÃO N.º 17/2026",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "27/11/2026",
+      "descricao": "Moção de aplausos à Sra. Tainá Santos Lima, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Universitária. — Autoria: Bruna Campos Situação: 27/11/2026 16:14 - Apresentada (Redação Original)",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13843/0"
     },
     {
-      "titulo": "Moção de aplausos à Sra. Tainá Santos Lima, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Universitária. Aut",
-      "descricao": "Moção de aplausos à Sra. Tainá Santos Lima, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Universitária. Autoria: Bruna Campos Situação: 27/11/2026 16:14 - Apresentada (Redação Original)",
+      "titulo": "Moção de aplausos ao Sr. Gabriel Oliveira Santos, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Universitária.",
+      "categoria": "Homenagens",
+      "data": "27/11/2026",
       "autor": "Bruna Campos",
-      "categoria": "Homenagens",
-      "data": "27/11/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13843/0"
-    },
-    {
-      "titulo": "27/11/2026 16:12 MOÇÃO N.º 16/2026",
-      "descricao": "27/11/2026 16:12 MOÇÃO N.º 16/2026",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "27/11/2026",
+      "descricao": "Moção de aplausos ao Sr. Gabriel Oliveira Santos, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Universitária. — Autoria: Bruna Campos Situação: 27/11/2026 16:12 - Apresentada (Redação Original)",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13842/0"
     },
     {
-      "titulo": "Moção de aplausos ao Sr. Gabriel Oliveira Santos, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Universitári",
-      "descricao": "Moção de aplausos ao Sr. Gabriel Oliveira Santos, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Universitária. Autoria: Bruna Campos Situação: 27/11/2026 16:12 - Apresentada (Redação Original)",
-      "autor": "Bruna Campos",
-      "categoria": "Homenagens",
-      "data": "27/11/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13842/0"
-    },
-    {
-      "titulo": "27/11/2026 09:33 INDICAÇÃO N.º 51/2026",
-      "descricao": "27/11/2026 09:33 INDICAÇÃO N.º 51/2026",
-      "autor": "",
+      "titulo": "INDICAÇÃO N.º 51/2026",
       "categoria": "Pedidos de melhoria",
-      "data": "27/11/2026",
+      "data": "",
+      "autor": "",
+      "descricao": "INDICAÇÃO N.º 51/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13840/0"
     },
     {
-      "titulo": "19/11/2026 15:03 PROJETO DE LEI N.º 68/2026",
-      "descricao": "19/11/2026 15:03 PROJETO DE LEI N.º 68/2026",
-      "autor": "",
+      "titulo": "PROJETO DE LEI N.º 68/2026",
       "categoria": "Propostas de lei",
-      "data": "19/11/2026",
+      "data": "",
+      "autor": "",
+      "descricao": "PROJETO DE LEI N.º 68/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13837/0"
     },
     {
-      "titulo": "19/11/2026 13:09 COMUNICAÇÃO INTERNA N.º 18/2026",
-      "descricao": "19/11/2026 13:09 COMUNICAÇÃO INTERNA N.º 18/2026",
-      "autor": "",
+      "titulo": "COMUNICAÇÃO INTERNA N.º 18/2026",
       "categoria": "Outros",
-      "data": "19/11/2026",
+      "data": "",
+      "autor": "",
+      "descricao": "COMUNICAÇÃO INTERNA N.º 18/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13836/0"
     },
     {
-      "titulo": "13/11/2026 16:47 PROJETO DE LEI COMPLEMENTAR N.º 11/2026",
-      "descricao": "13/11/2026 16:47 PROJETO DE LEI COMPLEMENTAR N.º 11/2026",
-      "autor": "",
+      "titulo": "PROJETO DE LEI COMPLEMENTAR N.º 11/2026",
       "categoria": "Propostas de lei",
-      "data": "13/11/2026",
+      "data": "",
+      "autor": "",
+      "descricao": "PROJETO DE LEI COMPLEMENTAR N.º 11/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13803/0"
     },
     {
-      "titulo": "11/11/2026 14:44 PROJETO DE LEI N.º 67/2026",
-      "descricao": "11/11/2026 14:44 PROJETO DE LEI N.º 67/2026",
-      "autor": "",
+      "titulo": "PROJETO DE LEI N.º 67/2026",
       "categoria": "Propostas de lei",
-      "data": "11/11/2026",
+      "data": "",
+      "autor": "",
+      "descricao": "PROJETO DE LEI N.º 67/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13797/0"
     },
     {
-      "titulo": "06/11/2026 17:19 INDICAÇÃO N.º 50/2026",
-      "descricao": "06/11/2026 17:19 INDICAÇÃO N.º 50/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "06/11/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13793/0"
-    },
-    {
-      "titulo": "06/11/2026 15:10 MOÇÃO N.º 15/2026",
-      "descricao": "06/11/2026 15:10 MOÇÃO N.º 15/2026",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "06/11/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13791/0"
-    },
-    {
-      "titulo": "Moção de Congratulações e Aplausos à Equipe de Tênis de Mesa do Centro Universitário Adventista de São Paulo (UNASP) Autoria: Bruna Campos Situação: 06/11/2026 ",
-      "descricao": "Moção de Congratulações e Aplausos à Equipe de Tênis de Mesa do Centro Universitário Adventista de São Paulo (UNASP) Autoria: Bruna Campos Situação: 06/11/2026 15:10 - Apresentada (Redação Original)",
-      "autor": "Bruna Campos",
-      "categoria": "Homenagens",
-      "data": "06/11/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13791/0"
-    },
-    {
-      "titulo": "06/11/2026 15:08 MOÇÃO DE CONGRATULAÇÕES E LOUVOR N.º 14/2026",
-      "descricao": "06/11/2026 15:08 MOÇÃO DE CONGRATULAÇÕES E LOUVOR N.º 14/2026",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "06/11/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13790/0"
-    },
-    {
-      "titulo": "Moção de Congratulações e Louvor ao Professor Erling Walter Quiaper Simeon Autoria: Bruna Campos Situação: 06/11/2026 15:08 - Apresentada (Redação Original)",
-      "descricao": "Moção de Congratulações e Louvor ao Professor Erling Walter Quiaper Simeon Autoria: Bruna Campos Situação: 06/11/2026 15:08 - Apresentada (Redação Original)",
-      "autor": "Bruna Campos",
-      "categoria": "Homenagens",
-      "data": "06/11/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13790/0"
-    },
-    {
-      "titulo": "04/11/2026 15:45 INDICAÇÃO N.º 49/2026",
-      "descricao": "04/11/2026 15:45 INDICAÇÃO N.º 49/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "04/11/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13786/0"
-    },
-    {
-      "titulo": "04/11/2026 10:51 COMUNICAÇÃO N.º 17/2026",
-      "descricao": "04/11/2026 10:51 COMUNICAÇÃO N.º 17/2026",
-      "autor": "",
+      "titulo": "«",
       "categoria": "Outros",
-      "data": "04/11/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13784/0"
-    },
-    {
-      "titulo": "28/10/2026 14:48 PROJETO DE LEI N.º 66/2026",
-      "descricao": "28/10/2026 14:48 PROJETO DE LEI N.º 66/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "28/10/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13780/0"
-    },
-    {
-      "titulo": "\"DISPÕE SOBRE A PEÇA ORÇAMENTÁRIA PARA O EXERCÍCIO FINANCEIRO DE 2027, EM CUMPRIMENTO AO DISPOSTO NO ARTIGO 165 DA CONSTITUIÇÃO FEDERAL, LEEI COMPLEMENTAR NO. 1",
-      "descricao": "\"DISPÕE SOBRE A PEÇA ORÇAMENTÁRIA PARA O EXERCÍCIO FINANCEIRO DE 2027, EM CUMPRIMENTO AO DISPOSTO NO ARTIGO 165 DA CONSTITUIÇÃO FEDERAL, LEEI COMPLEMENTAR NO. 101,DE 04 DE MAIO DE 2000 E LEI 4.320/64.\" MATÉRIA POSSUI 11 EMENDA(S)/SUBSTITUTIVO(S) Autoria: Poder Executivo Situação: 28/10/2026 14:48 - Apresentada (Redação Original)",
-      "autor": "Poder Executivo",
-      "categoria": "Propostas de lei",
-      "data": "28/10/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13780/0"
-    },
-    {
-      "titulo": "23/10/2026 18:05 PROJETO DE LEI N.º 65/2026",
-      "descricao": "23/10/2026 18:05 PROJETO DE LEI N.º 65/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "23/10/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13774/0"
-    },
-    {
-      "titulo": "23/10/2026 17:50 EMENDA MODIFICATIVA N.º 1/2026 ao PLC 06/2026",
-      "descricao": "23/10/2026 17:50 EMENDA MODIFICATIVA N.º 1/2026 ao PLC 06/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "23/10/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13777/0"
-    },
-    {
-      "titulo": "23/10/2026 16:39 EMENDA MODIFICATIVA N.º 02/2026 AO PLC Nº 06/2026",
-      "descricao": "23/10/2026 16:39 EMENDA MODIFICATIVA N.º 02/2026 AO PLC Nº 06/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "23/10/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13773/0"
-    },
-    {
-      "titulo": "23/10/2026 16:37 INDICAÇÃO N.º 48/2026",
-      "descricao": "23/10/2026 16:37 INDICAÇÃO N.º 48/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "23/10/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13772/0"
-    },
-    {
-      "titulo": "23/10/2026 16:33 INDICAÇÃO N.º 47/2026",
-      "descricao": "23/10/2026 16:33 INDICAÇÃO N.º 47/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "23/10/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13771/0"
-    },
-    {
-      "titulo": "23/10/2026 16:30 INDICAÇÃO N.º 46/2026",
-      "descricao": "23/10/2026 16:30 INDICAÇÃO N.º 46/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "23/10/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13770/0"
-    },
-    {
-      "titulo": "23/10/2026 16:10 INDICAÇÃO N.º 45/2026",
-      "descricao": "23/10/2026 16:10 INDICAÇÃO N.º 45/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "23/10/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13769/0"
-    },
-    {
-      "titulo": "23/10/2026 16:07 MOÇÃO DE CONGRATULAÇÕES E LOUVOR N.º 13/2026",
-      "descricao": "23/10/2026 16:07 MOÇÃO DE CONGRATULAÇÕES E LOUVOR N.º 13/2026",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "23/10/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13768/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE CONGRATULAÇÕES E LOUVOR AO RUDINEI CARVALHO\" Autoria: Cirlei Martim; Washington Wagner Lopes Situação: 23/10/2026 16:07 - Apresentada (Redação Origina",
-      "descricao": "\"MOÇÃO DE CONGRATULAÇÕES E LOUVOR AO RUDINEI CARVALHO\" Autoria: Cirlei Martim; Washington Wagner Lopes Situação: 23/10/2026 16:07 - Apresentada (Redação Original)",
-      "autor": "Cirlei Martim; Washington Wagner Lopes",
-      "categoria": "Homenagens",
-      "data": "23/10/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13768/0"
-    },
-    {
-      "titulo": "20/10/2026 16:24 INDICAÇÃO N.º 44/2026",
-      "descricao": "20/10/2026 16:24 INDICAÇÃO N.º 44/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "20/10/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13764/0"
-    },
-    {
-      "titulo": "20/10/2026 14:28 COMUNICAÇÃO INTERNA N.º 15/2026",
-      "descricao": "20/10/2026 14:28 COMUNICAÇÃO INTERNA N.º 15/2026",
-      "autor": "",
-      "categoria": "Outros",
-      "data": "20/10/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13763/0"
-    },
-    {
-      "titulo": "19/10/2026 16:47 REQUERIMENTO N.º 7/2026",
-      "descricao": "19/10/2026 16:47 REQUERIMENTO N.º 7/2026",
-      "autor": "",
-      "categoria": "Perguntas e cobranças",
-      "data": "19/10/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13762/0"
-    },
-    {
-      "titulo": "19/10/2026 16:43 REQUERIMENTO N.º 6/2026",
-      "descricao": "19/10/2026 16:43 REQUERIMENTO N.º 6/2026",
-      "autor": "",
-      "categoria": "Perguntas e cobranças",
-      "data": "19/10/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13761/0"
-    },
-    {
-      "titulo": "16/10/2026 15:41 COMUNICAÇÃO INTERNA N.º 8/2026",
-      "descricao": "16/10/2026 15:41 COMUNICAÇÃO INTERNA N.º 8/2026",
-      "autor": "",
-      "categoria": "Outros",
-      "data": "16/10/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13760/0"
-    },
-    {
-      "titulo": "09/10/2026 16:32 MOÇÃO N.º 12/2026",
-      "descricao": "09/10/2026 16:32 MOÇÃO N.º 12/2026",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "09/10/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13753/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE CONGRATULAÇÕPES E LOUVOR AO MÁRCIO GUILHERME MENDES\" Autoria: Cirlei Martim; Washington Wagner Lopes Situação: 09/10/2026 16:32 - Apresentada (Redação",
-      "descricao": "\"MOÇÃO DE CONGRATULAÇÕPES E LOUVOR AO MÁRCIO GUILHERME MENDES\" Autoria: Cirlei Martim; Washington Wagner Lopes Situação: 09/10/2026 16:32 - Apresentada (Redação Original)",
-      "autor": "Cirlei Martim; Washington Wagner Lopes",
-      "categoria": "Homenagens",
-      "data": "09/10/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13753/0"
-    },
-    {
-      "titulo": "09/10/2026 15:36 PROJETO DE LEI COMPLEMENTAR N.º 10/2026",
-      "descricao": "09/10/2026 15:36 PROJETO DE LEI COMPLEMENTAR N.º 10/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "09/10/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13750/0"
-    },
-    {
-      "titulo": "09/10/2026 15:30 PROJETO DE LEI N.º 64/2026",
-      "descricao": "09/10/2026 15:30 PROJETO DE LEI N.º 64/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "09/10/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13749/0"
-    },
-    {
-      "titulo": "09/10/2026 10:11 PROJETO DE LEI N.º 63/2026",
-      "descricao": "09/10/2026 10:11 PROJETO DE LEI N.º 63/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "09/10/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13747/0"
-    },
-    {
-      "titulo": "09/10/2026 10:04 PROJETO DE LEI COMPLEMENTAR N.º 9/2026",
-      "descricao": "09/10/2026 10:04 PROJETO DE LEI COMPLEMENTAR N.º 9/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "09/10/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13746/0"
-    },
-    {
-      "titulo": "25/09/2026 16:39 PROJETO DE LEI N.º 62/2026",
-      "descricao": "25/09/2026 16:39 PROJETO DE LEI N.º 62/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "25/09/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/2/13730/0"
-    },
-    {
-      "titulo": "24/09/2026 14:51 INDICAÇÃO N.º 43/2026",
-      "descricao": "24/09/2026 14:51 INDICAÇÃO N.º 43/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "24/09/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13728/0"
-    },
-    {
-      "titulo": "22/09/2026 09:21 INDICAÇÃO N.º 42/2026",
-      "descricao": "22/09/2026 09:21 INDICAÇÃO N.º 42/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "22/09/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13724/0"
-    },
-    {
-      "titulo": "11/09/2026 14:23 PROJETO DE LEI COMPLEMENTAR N.º 8/2026",
-      "descricao": "11/09/2026 14:23 PROJETO DE LEI COMPLEMENTAR N.º 8/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "11/09/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13718/0"
-    },
-    {
-      "titulo": "31/08/2026 16:23 PROJETO DE LEI N.º 61/2026",
-      "descricao": "31/08/2026 16:23 PROJETO DE LEI N.º 61/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "31/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13705/0"
-    },
-    {
-      "titulo": "28/08/2026 17:51 PROJETO DE LEI N.º 60/2026",
-      "descricao": "28/08/2026 17:51 PROJETO DE LEI N.º 60/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "28/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13702/0"
-    },
-    {
-      "titulo": "28/08/2026 15:28 MOÇÃO N.º 11/2026",
-      "descricao": "28/08/2026 15:28 MOÇÃO N.º 11/2026",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "28/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13699/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS ÀS ESCOLAS DO MUNICIPIO DE ENGENHEIRO COELHO\" Autoria: Fernando Alves Martins ; Domingos Franco de Oliveira Neto Situação: 2",
-      "descricao": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS ÀS ESCOLAS DO MUNICIPIO DE ENGENHEIRO COELHO\" Autoria: Fernando Alves Martins ; Domingos Franco de Oliveira Neto Situação: 28/08/2026 15:28 - Apresentada (Redação Original)",
-      "autor": "Fernando Alves Martins ; Domingos Franco de Oliveira Neto",
-      "categoria": "Homenagens",
-      "data": "28/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13699/0"
-    },
-    {
-      "titulo": "28/08/2026 15:20 INDICAÇÃO N.º 41/2026",
-      "descricao": "28/08/2026 15:20 INDICAÇÃO N.º 41/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "28/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13697/0"
-    },
-    {
-      "titulo": "28/08/2026 14:44 EMENDA MODIFICATIVA N.º 01 AO PROJETO DE LEI COMPLEMENTAR Nº 07/2026",
-      "descricao": "28/08/2026 14:44 EMENDA MODIFICATIVA N.º 01 AO PROJETO DE LEI COMPLEMENTAR Nº 07/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "28/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13696/0"
-    },
-    {
-      "titulo": "28/08/2026 14:10 REQUERIMENTO N.º 5/2026",
-      "descricao": "28/08/2026 14:10 REQUERIMENTO N.º 5/2026",
-      "autor": "",
-      "categoria": "Perguntas e cobranças",
-      "data": "28/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13695/0"
-    },
-    {
-      "titulo": "\"REQUER INFORMAÇÕES DETALHADAS SOBRE O PROJETO DE LEI Nº 44/2026, QUE AUTORIZA A ABERTURA DE CRÉDITO ADICIONAL ESPECIAL, JÁ APROVADO PELA CASA LEGISLATIVA\" Auto",
-      "descricao": "\"REQUER INFORMAÇÕES DETALHADAS SOBRE O PROJETO DE LEI Nº 44/2026, QUE AUTORIZA A ABERTURA DE CRÉDITO ADICIONAL ESPECIAL, JÁ APROVADO PELA CASA LEGISLATIVA\" Autoria: Cirlei Martim Situação: 28/08/2026 14:10 - Apresentada (Redação Original)",
-      "autor": "Cirlei Martim",
-      "categoria": "Propostas de lei",
-      "data": "28/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13695/0"
-    },
-    {
-      "titulo": "28/08/2026 14:07 REQUERIMENTO N.º 4/2026",
-      "descricao": "28/08/2026 14:07 REQUERIMENTO N.º 4/2026",
-      "autor": "",
-      "categoria": "Perguntas e cobranças",
-      "data": "28/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13694/0"
-    },
-    {
-      "titulo": "\"REQUER INFORMAÇÕES SOBRE O PROJETO DE LEI Nº 43/2026\" Autoria: Cirlei Martim Situação: 28/08/2026 14:07 - Apresentada (Redação Original)",
-      "descricao": "\"REQUER INFORMAÇÕES SOBRE O PROJETO DE LEI Nº 43/2026\" Autoria: Cirlei Martim Situação: 28/08/2026 14:07 - Apresentada (Redação Original)",
-      "autor": "Cirlei Martim",
-      "categoria": "Propostas de lei",
-      "data": "28/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13694/0"
-    },
-    {
-      "titulo": "26/08/2026 13:21 INDICAÇÃO N.º 40/2026",
-      "descricao": "26/08/2026 13:21 INDICAÇÃO N.º 40/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "26/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13689/0"
-    },
-    {
-      "titulo": "26/08/2026 08:04 INDICAÇÃO N.º 39/2026",
-      "descricao": "26/08/2026 08:04 INDICAÇÃO N.º 39/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "26/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13688/0"
-    },
-    {
-      "titulo": "21/08/2026 15:33 INDICAÇÃO N.º 38/2026",
-      "descricao": "21/08/2026 15:33 INDICAÇÃO N.º 38/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "21/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13684/0"
-    },
-    {
-      "titulo": "21/08/2026 08:59 PROJETO DE LEI N.º 58/2026",
-      "descricao": "21/08/2026 08:59 PROJETO DE LEI N.º 58/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "21/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13683/0"
-    },
-    {
-      "titulo": "\"AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO ADICIONAL ESPECIAL PARA FAZER FRENTE A REPASSE DE RECURSO DO GOVERNO FEDERAL, POR MEIO DO FUNDO NACIONAL DA SAÚDE PA",
-      "descricao": "\"AUTORIZA O PODER EXECUTIVO A ABRIR CRÉDITO ADICIONAL ESPECIAL PARA FAZER FRENTE A REPASSE DE RECURSO DO GOVERNO FEDERAL, POR MEIO DO FUNDO NACIONAL DA SAÚDE PARA INCREMENTO PAP DA EMENDA PARLAMENTAR JONAS DONIZETTE E DÁ OUTRAS PROVIDÊNCIAS\" Autoria: Poder Executivo Situação: 19/11/2026 18:29 - Encaminhada para Sanção/Promulgação (AUTÓGRAFO N.º 63/2026)",
-      "autor": "Poder Executivo",
-      "categoria": "Propostas de lei",
-      "data": "19/11/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13683/0"
-    },
-    {
-      "titulo": "21/08/2026 08:57 PROJETO DE LEI N.º 57/2026",
-      "descricao": "21/08/2026 08:57 PROJETO DE LEI N.º 57/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "21/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13682/0"
-    },
-    {
-      "titulo": "21/08/2026 08:54 PROJETO DE LEI N.º 56/2026",
-      "descricao": "21/08/2026 08:54 PROJETO DE LEI N.º 56/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "21/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13681/0"
-    },
-    {
-      "titulo": "21/08/2026 08:52 PROJETO DE LEI N.º 55/2026",
-      "descricao": "21/08/2026 08:52 PROJETO DE LEI N.º 55/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "21/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13680/0"
-    },
-    {
-      "titulo": "21/08/2026 08:48 PROJETO DE LEI N.º 54/2026",
-      "descricao": "21/08/2026 08:48 PROJETO DE LEI N.º 54/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "21/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13679/0"
-    },
-    {
-      "titulo": "21/08/2026 08:46 PROJETO DE LEI N.º 53/2026",
-      "descricao": "21/08/2026 08:46 PROJETO DE LEI N.º 53/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "21/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13678/0"
-    },
-    {
-      "titulo": "21/08/2026 08:42 PROJETO DE LEI N.º 52/2026",
-      "descricao": "21/08/2026 08:42 PROJETO DE LEI N.º 52/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "21/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13677/0"
-    },
-    {
-      "titulo": "21/08/2026 08:38 PROJETO DE LEI N.º 51/2026",
-      "descricao": "21/08/2026 08:38 PROJETO DE LEI N.º 51/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "21/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13676/0"
-    },
-    {
-      "titulo": "21/08/2026 08:35 PROJETO DE LEI N.º 50/2026",
-      "descricao": "21/08/2026 08:35 PROJETO DE LEI N.º 50/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "21/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13675/0"
-    },
-    {
-      "titulo": "20/08/2026 16:43 PROJETO DE LEI N.º 48/2026",
-      "descricao": "20/08/2026 16:43 PROJETO DE LEI N.º 48/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "20/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13673/0"
-    },
-    {
-      "titulo": "14/08/2026 09:20 INDICAÇÃO N.º 37/2026",
-      "descricao": "14/08/2026 09:20 INDICAÇÃO N.º 37/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "14/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13666/0"
-    },
-    {
-      "titulo": "14/08/2026 09:17 INDICAÇÃO N.º 36/2026",
-      "descricao": "14/08/2026 09:17 INDICAÇÃO N.º 36/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "14/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/3/13665/0"
-    },
-    {
-      "titulo": "10/08/2026 15:10 COMUNICAÇÃO INTERNA N.º 7/2026",
-      "descricao": "10/08/2026 15:10 COMUNICAÇÃO INTERNA N.º 7/2026",
-      "autor": "",
-      "categoria": "Outros",
-      "data": "10/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13660/0"
-    },
-    {
-      "titulo": "07/08/2026 14:10 PROJETO DE LEI N.º 43/2026",
-      "descricao": "07/08/2026 14:10 PROJETO DE LEI N.º 43/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "07/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13650/0"
-    },
-    {
-      "titulo": "04/08/2026 16:49 REQUERIMENTO N.º 3/2026",
-      "descricao": "04/08/2026 16:49 REQUERIMENTO N.º 3/2026",
-      "autor": "",
-      "categoria": "Perguntas e cobranças",
-      "data": "04/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13645/0"
-    },
-    {
-      "titulo": "\"REQUER PROVIDÊNCIAS COM RELAÇÃO AO TRANSPORTE ESCOLAR DAS CRIANÇAS QUE RESIDEM NO RESIDENCIAL \"SONHO MEU\" EM ANEXO ABAIXO ASSINADO DOS MORADORES E APOIADORES\" ",
-      "descricao": "\"REQUER PROVIDÊNCIAS COM RELAÇÃO AO TRANSPORTE ESCOLAR DAS CRIANÇAS QUE RESIDEM NO RESIDENCIAL \"SONHO MEU\" EM ANEXO ABAIXO ASSINADO DOS MORADORES E APOIADORES\" Autoria: Cirlei Martim Situação: 31/08/2026 16:56 - Resposta ao Requerimento nº 03/2026, protocolada em 31 de agosto de 2026",
-      "autor": "Cirlei Martim",
-      "categoria": "Perguntas e cobranças",
-      "data": "31/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13645/0"
-    },
-    {
-      "titulo": "19/06/2026 19:08 MOÇÃO DE CONGRATULAÇÕES E LOUVOR N.º 10/2026",
-      "descricao": "19/06/2026 19:08 MOÇÃO DE CONGRATULAÇÕES E LOUVOR N.º 10/2026",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "19/06/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13597/0"
-    },
-    {
-      "titulo": "19/06/2026 12:41 PROJETO DE LEI N.º 40/2026",
-      "descricao": "19/06/2026 12:41 PROJETO DE LEI N.º 40/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "19/06/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13596/0"
-    },
-    {
-      "titulo": "12/06/2026 13:30 MOÇÃO N.º 9/2026",
-      "descricao": "12/06/2026 13:30 MOÇÃO N.º 9/2026",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "12/06/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13585/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AO SR. TIAGO SANTOS GOMES DE OLIVEIRA\" Autoria: Dedell Ferreira Situação: 12/06/2026 13:30 - Apresentada (Redação Original)",
-      "descricao": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AO SR. TIAGO SANTOS GOMES DE OLIVEIRA\" Autoria: Dedell Ferreira Situação: 12/06/2026 13:30 - Apresentada (Redação Original)",
-      "autor": "Dedell Ferreira",
-      "categoria": "Homenagens",
-      "data": "12/06/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13585/0"
-    },
-    {
-      "titulo": "12/06/2026 11:05 INDICAÇÃO N.º 35/2026",
-      "descricao": "12/06/2026 11:05 INDICAÇÃO N.º 35/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "12/06/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13583/0"
-    },
-    {
-      "titulo": "12/06/2026 11:02 INDICAÇÃO N.º 34/2026",
-      "descricao": "12/06/2026 11:02 INDICAÇÃO N.º 34/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "12/06/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13582/0"
-    },
-    {
-      "titulo": "08/06/2026 12:43 MOÇÃO N.º 8/2026",
-      "descricao": "08/06/2026 12:43 MOÇÃO N.º 8/2026",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "08/06/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13561/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS À TATIANE SILVA DE SOUZA\" Autoria: Domingos Franco de Oliveira Neto Situação: 08/06/2026 12:43 - Apresentada (Redação Origin",
-      "descricao": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS À TATIANE SILVA DE SOUZA\" Autoria: Domingos Franco de Oliveira Neto Situação: 08/06/2026 12:43 - Apresentada (Redação Original)",
-      "autor": "Domingos Franco de Oliveira Neto",
-      "categoria": "Homenagens",
-      "data": "08/06/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13561/0"
-    },
-    {
-      "titulo": "01/06/2026 14:59 INDICAÇÃO N.º 33/2026",
-      "descricao": "01/06/2026 14:59 INDICAÇÃO N.º 33/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "01/06/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13543/0"
-    },
-    {
-      "titulo": "01/06/2026 14:56 INDICAÇÃO N.º 32/2026",
-      "descricao": "01/06/2026 14:56 INDICAÇÃO N.º 32/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "01/06/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13542/0"
-    },
-    {
-      "titulo": "01/06/2026 14:54 INDICAÇÃO N.º 31/2026",
-      "descricao": "01/06/2026 14:54 INDICAÇÃO N.º 31/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "01/06/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13541/0"
-    },
-    {
-      "titulo": "08/05/2026 14:42 MOÇÃO N.º 7/2026",
-      "descricao": "08/05/2026 14:42 MOÇÃO N.º 7/2026",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "08/05/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13522/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AO SR. WILLIAN GREGÓRIO DA SILVA\" Autoria: Cirlei Martim Situação: 08/05/2026 14:42 - Apresentada (Redação Original)",
-      "descricao": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AO SR. WILLIAN GREGÓRIO DA SILVA\" Autoria: Cirlei Martim Situação: 08/05/2026 14:42 - Apresentada (Redação Original)",
-      "autor": "Cirlei Martim",
-      "categoria": "Homenagens",
-      "data": "08/05/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13522/0"
-    },
-    {
-      "titulo": "05/05/2026 16:47 COMUNICAÇÃO INTERNA N.º 4/2026",
-      "descricao": "05/05/2026 16:47 COMUNICAÇÃO INTERNA N.º 4/2026",
-      "autor": "",
-      "categoria": "Outros",
-      "data": "05/05/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13514/0"
-    },
-    {
-      "titulo": "05/05/2026 16:13 COMUNICAÇÃO INTERNA N.º 3/2026",
-      "descricao": "05/05/2026 16:13 COMUNICAÇÃO INTERNA N.º 3/2026",
-      "autor": "",
-      "categoria": "Outros",
-      "data": "05/05/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13513/0"
-    },
-    {
-      "titulo": "\"MARCOS HENRIQUE DE SOUZA, CONTADOR DESSA CÂMARA MUNICIPAL, ENCAMINHA COMUNICAÇÃO INTERNA QUE TRATA SOBRE O PAGAMENTO POR SUPRIMENTO DE FUNDOS DE NOTA - FORNECE",
-      "descricao": "\"MARCOS HENRIQUE DE SOUZA, CONTADOR DESSA CÂMARA MUNICIPAL, ENCAMINHA COMUNICAÇÃO INTERNA QUE TRATA SOBRE O PAGAMENTO POR SUPRIMENTO DE FUNDOS DE NOTA - FORNECEDOR DE GÁS BUZZO BUZZO COM. DE GÁS LTDA - REGULARIZAÇÃO DE DESPESA COM DATA DE EMISSÃO ANTERIOR AO EMPENHO - COMPROVAÇÃO DO ATRASO NO ENVIO DA NOTA\" Situação: 05/05/2026 16:26 - Documento entregue em mãos ao Agente de contratação Gustavo Tarossi",
-      "autor": "",
-      "categoria": "Outros",
-      "data": "05/05/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13513/0"
-    },
-    {
-      "titulo": "05/05/2026 13:23 REQUERIMENTO N.º 2/2026",
-      "descricao": "05/05/2026 13:23 REQUERIMENTO N.º 2/2026",
-      "autor": "",
-      "categoria": "Perguntas e cobranças",
-      "data": "05/05/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13512/0"
-    },
-    {
-      "titulo": "\"REQUER INFORMAÇÕES, BEM COMO SOLICITA A ELABORAÇÃO DE ESTUDO TÉCNICO SOBRE A VIABILIDADE E O IMPACTO ORÇAMENTÁRIO PARA A IMPLEMENTAÇÃO DO TRANSPORTE ESCOLAR GR",
-      "descricao": "\"REQUER INFORMAÇÕES, BEM COMO SOLICITA A ELABORAÇÃO DE ESTUDO TÉCNICO SOBRE A VIABILIDADE E O IMPACTO ORÇAMENTÁRIO PARA A IMPLEMENTAÇÃO DO TRANSPORTE ESCOLAR GRATUITO NO MUNICÍPIO\" Autoria: Cirlei Martim Situação: 31/08/2026 16:58 - Resposta ao Requerimento nº 02/2026, protocolada em 31 de agosto de 2026",
-      "autor": "Cirlei Martim",
-      "categoria": "Perguntas e cobranças",
-      "data": "31/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13512/0"
-    },
-    {
-      "titulo": "05/05/2026 13:20 INDICAÇÃO N.º 30/2026",
-      "descricao": "05/05/2026 13:20 INDICAÇÃO N.º 30/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "05/05/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13511/0"
-    },
-    {
-      "titulo": "04/05/2026 16:39 COMUNICAÇÃO INTERNA N.º 2/2026",
-      "descricao": "04/05/2026 16:39 COMUNICAÇÃO INTERNA N.º 2/2026",
-      "autor": "",
-      "categoria": "Outros",
-      "data": "04/05/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13495/0"
-    },
-    {
-      "titulo": "27/04/2026 16:05 INDICAÇÃO N.º 29/2026",
-      "descricao": "27/04/2026 16:05 INDICAÇÃO N.º 29/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "27/04/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13491/0"
-    },
-    {
-      "titulo": "24/04/2026 16:41 PROJETO DE LEI N.º 25/2026",
-      "descricao": "24/04/2026 16:41 PROJETO DE LEI N.º 25/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "24/04/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13488/0"
-    },
-    {
-      "titulo": "24/04/2026 16:29 PROJETO DE LEI N.º 22/2026",
-      "descricao": "24/04/2026 16:29 PROJETO DE LEI N.º 22/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "24/04/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13484/0"
-    },
-    {
-      "titulo": "24/04/2026 16:26 PROJETO DE LEI N.º 21/2026",
-      "descricao": "24/04/2026 16:26 PROJETO DE LEI N.º 21/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "24/04/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13483/0"
-    },
-    {
-      "titulo": "24/04/2026 15:01 INDICAÇÃO N.º 28/2026",
-      "descricao": "24/04/2026 15:01 INDICAÇÃO N.º 28/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "24/04/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13480/0"
-    },
-    {
-      "titulo": "10/04/2026 15:37 INDICAÇÃO N.º 27/2026",
-      "descricao": "10/04/2026 15:37 INDICAÇÃO N.º 27/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "10/04/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/4/13473/0"
-    },
-    {
-      "titulo": "10/04/2026 15:35 INDICAÇÃO N.º 26/2026",
-      "descricao": "10/04/2026 15:35 INDICAÇÃO N.º 26/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "10/04/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13472/0"
-    },
-    {
-      "titulo": "10/04/2026 15:23 MOÇÃO N.º 6/2026",
-      "descricao": "10/04/2026 15:23 MOÇÃO N.º 6/2026",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "10/04/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13471/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS À GUARDA MUNICIPAL SANDRIELI DOS SANTOS MACHADO\" Autoria: Fernando Alves Martins Situação: 10/04/2026 15:23 - Apresentada (R",
-      "descricao": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS À GUARDA MUNICIPAL SANDRIELI DOS SANTOS MACHADO\" Autoria: Fernando Alves Martins Situação: 10/04/2026 15:23 - Apresentada (Redação Original)",
-      "autor": "Fernando Alves Martins",
-      "categoria": "Homenagens",
-      "data": "10/04/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13471/0"
-    },
-    {
-      "titulo": "09/04/2026 16:13 INDICAÇÃO N.º 25/2026",
-      "descricao": "09/04/2026 16:13 INDICAÇÃO N.º 25/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "09/04/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13469/0"
-    },
-    {
-      "titulo": "09/04/2026 15:34 INDICAÇÃO N.º 24/2026",
-      "descricao": "09/04/2026 15:34 INDICAÇÃO N.º 24/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "09/04/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13468/0"
-    },
-    {
-      "titulo": "09/04/2026 14:17 INDICAÇÃO N.º 23/2026",
-      "descricao": "09/04/2026 14:17 INDICAÇÃO N.º 23/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "09/04/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13466/0"
-    },
-    {
-      "titulo": "27/03/2026 15:35 MOÇÃO N.º 5/2026",
-      "descricao": "27/03/2026 15:35 MOÇÃO N.º 5/2026",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "27/03/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13459/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AOS AGENTES DE SEGURANÇA PÚBLICA (POLICIAIS CIVIS)\" Autoria: Djenilson Romão dos Santos Situação: 27/03/2026 15:35 - Apresen",
-      "descricao": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AOS AGENTES DE SEGURANÇA PÚBLICA (POLICIAIS CIVIS)\" Autoria: Djenilson Romão dos Santos Situação: 27/03/2026 15:35 - Apresentada (Redação Original)",
-      "autor": "Djenilson Romão dos Santos",
-      "categoria": "Homenagens",
-      "data": "27/03/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13459/0"
-    },
-    {
-      "titulo": "26/03/2026 14:02 EMENDA ADITIVA N.º 2/2026",
-      "descricao": "26/03/2026 14:02 EMENDA ADITIVA N.º 2/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "26/03/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13456/0"
-    },
-    {
-      "titulo": "24/03/2026 16:52 VETO N.º 1/2026",
-      "descricao": "24/03/2026 16:52 VETO N.º 1/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "24/03/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13452/0"
-    },
-    {
-      "titulo": "\"O PODER EXECUTIVO DECIDI VETAR INTEGRALMENTE O PROJETO DE LEI Nº 14/2026, QUE 'DISPÕE SOBRE A PRIORIDADE NO ATENDIMENTO DE CONSULTAS, EXAMES E PROCEDIMENTOS CI",
-      "descricao": "\"O PODER EXECUTIVO DECIDI VETAR INTEGRALMENTE O PROJETO DE LEI Nº 14/2026, QUE 'DISPÕE SOBRE A PRIORIDADE NO ATENDIMENTO DE CONSULTAS, EXAMES E PROCEDIMENTOS CIRÚRGICOS CLASSIFICADOS COMO DE ALTA PRIORIDADE NO ÂMBITO DA REDE PÚBLICA MUNICIPAL DE SAÚDE, E DÁ OUTRAS PROVIDÊNCIAS\" Autoria: Poder Executivo Situação: 24/03/2026 16:52 - Apresentada (Redação Original)",
-      "autor": "Poder Executivo",
-      "categoria": "Propostas de lei",
-      "data": "24/03/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13452/0"
-    },
-    {
-      "titulo": "18/03/2026 16:31 INDICAÇÃO N.º 22/2026",
-      "descricao": "18/03/2026 16:31 INDICAÇÃO N.º 22/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "18/03/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13446/0"
-    },
-    {
-      "titulo": "17/03/2026 16:05 PROJETO DE LEI N.º 15/2026",
-      "descricao": "17/03/2026 16:05 PROJETO DE LEI N.º 15/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "17/03/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13436/0"
-    },
-    {
-      "titulo": "11/03/2026 15:01 INDICAÇÃO N.º 21/2026",
-      "descricao": "11/03/2026 15:01 INDICAÇÃO N.º 21/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "11/03/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13420/0"
-    },
-    {
-      "titulo": "10/03/2026 14:15 INDICAÇÃO N.º 20/2026",
-      "descricao": "10/03/2026 14:15 INDICAÇÃO N.º 20/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "10/03/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13419/0"
-    },
-    {
-      "titulo": "06/03/2026 15:41 INDICAÇÃO N.º 19/2026",
-      "descricao": "06/03/2026 15:41 INDICAÇÃO N.º 19/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "06/03/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13417/0"
-    },
-    {
-      "titulo": "06/03/2026 15:39 INDICAÇÃO N.º 18/2026",
-      "descricao": "06/03/2026 15:39 INDICAÇÃO N.º 18/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "06/03/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13416/0"
-    },
-    {
-      "titulo": "06/03/2026 15:36 MOÇÃO N.º 4/2026",
-      "descricao": "06/03/2026 15:36 MOÇÃO N.º 4/2026",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "06/03/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13415/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE CONGRATULAÇÕES E LOUVOR AO PROFESSOR RICARDO COELHO SANTANA\" Autoria: Washington Wagner Lopes Situação: 06/03/2026 15:36 - Apresentada (Redação Origin",
-      "descricao": "\"MOÇÃO DE CONGRATULAÇÕES E LOUVOR AO PROFESSOR RICARDO COELHO SANTANA\" Autoria: Washington Wagner Lopes Situação: 06/03/2026 15:36 - Apresentada (Redação Original)",
-      "autor": "Washington Wagner Lopes",
-      "categoria": "Homenagens",
-      "data": "06/03/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13415/0"
-    },
-    {
-      "titulo": "05/03/2026 15:28 INDICAÇÃO N.º 17/2026",
-      "descricao": "05/03/2026 15:28 INDICAÇÃO N.º 17/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "05/03/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13413/0"
-    },
-    {
-      "titulo": "04/03/2026 16:46 PROJETO DE LEI N.º 14/2026",
-      "descricao": "04/03/2026 16:46 PROJETO DE LEI N.º 14/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "04/03/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13402/0"
-    },
-    {
-      "titulo": "\"DISPÕE SOBRE A PRIORIDADE NO ATENDIMENTO DE CONSULTAS, EXAMES E PROCEDIMENTOS CIRÚRGICOS CLASSIFICADOS COMO DE ALTA PRIORIDADE NO ÂMBITO DA REDE PÚBLICA MUNICI",
-      "descricao": "\"DISPÕE SOBRE A PRIORIDADE NO ATENDIMENTO DE CONSULTAS, EXAMES E PROCEDIMENTOS CIRÚRGICOS CLASSIFICADOS COMO DE ALTA PRIORIDADE NO ÂMBITO DA REDE PÚBLICA MUNICIPAL DE SAÚDE, E DÁ OUTRAS PROVIDÊNCIAS\" Autoria: Cirlei Martim; Guilherme Machado ; Fernando Alves Martins ; Washington Wagner Lopes; Antônio Carlos Dias Pereira ; Djenilson Romão dos Santos Situação: 24/03/2026 16:52 - Apresentação de Veto (VETO N.º 1/2026)",
-      "autor": "Cirlei Martim; Guilherme Machado ; Fernando Alves Martins ; Washington Wagner Lopes; Antônio Carlos Dias Pereira ; Djenilson Romão dos Santos",
-      "categoria": "Propostas de lei",
-      "data": "24/03/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13402/0"
-    },
-    {
-      "titulo": "04/03/2026 10:22 INDICAÇÃO N.º 16/2026",
-      "descricao": "04/03/2026 10:22 INDICAÇÃO N.º 16/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "04/03/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13399/0"
-    },
-    {
-      "titulo": "02/03/2026 14:06 INDICAÇÃO N.º 15/2026",
-      "descricao": "02/03/2026 14:06 INDICAÇÃO N.º 15/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "02/03/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13397/0"
-    },
-    {
-      "titulo": "02/03/2026 14:04 INDICAÇÃO N.º 14/2026",
-      "descricao": "02/03/2026 14:04 INDICAÇÃO N.º 14/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "02/03/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13396/0"
-    },
-    {
-      "titulo": "02/03/2026 14:00 INDICAÇÃO N.º 13/2026",
-      "descricao": "02/03/2026 14:00 INDICAÇÃO N.º 13/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "02/03/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13395/0"
-    },
-    {
-      "titulo": "02/03/2026 13:56 INDICAÇÃO N.º 12/2026",
-      "descricao": "02/03/2026 13:56 INDICAÇÃO N.º 12/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "02/03/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13394/0"
-    },
-    {
-      "titulo": "26/02/2026 09:29 INDICAÇÃO N.º 11/2026",
-      "descricao": "26/02/2026 09:29 INDICAÇÃO N.º 11/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "26/02/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13393/0"
-    },
-    {
-      "titulo": "26/02/2026 09:22 INDICAÇÃO N.º 10/2026",
-      "descricao": "26/02/2026 09:22 INDICAÇÃO N.º 10/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "26/02/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13392/0"
-    },
-    {
-      "titulo": "20/02/2026 15:54 INDICAÇÃO N.º 9/2026",
-      "descricao": "20/02/2026 15:54 INDICAÇÃO N.º 9/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "20/02/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/5/13378/0"
-    },
-    {
-      "titulo": "20/02/2026 15:47 INDICAÇÃO N.º 8/2026",
-      "descricao": "20/02/2026 15:47 INDICAÇÃO N.º 8/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "20/02/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13377/0"
-    },
-    {
-      "titulo": "20/02/2026 14:04 INDICAÇÃO N.º 7/2026",
-      "descricao": "20/02/2026 14:04 INDICAÇÃO N.º 7/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "20/02/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13375/0"
-    },
-    {
-      "titulo": "20/02/2026 14:02 INDICAÇÃO N.º 6/2026",
-      "descricao": "20/02/2026 14:02 INDICAÇÃO N.º 6/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "20/02/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13374/0"
-    },
-    {
-      "titulo": "19/02/2026 16:30 PROJETO DE LEI N.º 10/2026",
-      "descricao": "19/02/2026 16:30 PROJETO DE LEI N.º 10/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "19/02/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13371/0"
-    },
-    {
-      "titulo": "09/02/2026 14:29 EMENDA ADITIVA N.º 1/2026",
-      "descricao": "09/02/2026 14:29 EMENDA ADITIVA N.º 1/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "09/02/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13361/0"
-    },
-    {
-      "titulo": "06/02/2026 18:27 MOÇÃO N.º 3/2026",
-      "descricao": "06/02/2026 18:27 MOÇÃO N.º 3/2026",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "06/02/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13355/0"
-    },
-    {
-      "titulo": "“MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AO SENHOR WAGNER ALEXANDRE NANTES Autoria: Guilherme Machado Situação: 06/02/2026 18:27 - Apresentada (Redação Original)",
-      "descricao": "“MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AO SENHOR WAGNER ALEXANDRE NANTES Autoria: Guilherme Machado Situação: 06/02/2026 18:27 - Apresentada (Redação Original)",
-      "autor": "Guilherme Machado",
-      "categoria": "Homenagens",
-      "data": "06/02/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13355/0"
-    },
-    {
-      "titulo": "06/02/2026 18:25 MOÇÃO DE PESAR N.º 2/2026",
-      "descricao": "06/02/2026 18:25 MOÇÃO DE PESAR N.º 2/2026",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "06/02/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13354/0"
-    },
-    {
-      "titulo": "“MOÇÃO DE PESAR PELO FALECIMENTO DO SENHOR FRANCISCO SIMÃO RIBEIRO MENDES” Autoria: Guilherme Machado ; Fernando Alves Martins ; Domingos Franco de Oliveira Net",
-      "descricao": "“MOÇÃO DE PESAR PELO FALECIMENTO DO SENHOR FRANCISCO SIMÃO RIBEIRO MENDES” Autoria: Guilherme Machado ; Fernando Alves Martins ; Domingos Franco de Oliveira Neto; Antônio Carlos Dias Pereira ; Bruna Campos; Djenilson Romão dos Santos ; Salvador Figueredo de Souza; Cirlei Martim; Toninho Caxeta; Washington Wagner Lopes; Dedell Ferreira Situação: 06/02/2026 18:25 - Apresentada (Redação Original)",
-      "autor": "Guilherme Machado ; Fernando Alves Martins ; Domingos Franco de Oliveira Neto; Antônio Carlos Dias Pereira ; Bruna Campos; Djenilson Romão dos Santos ; Salvador Figueredo de Souza; Cirlei Martim; Toninho Caxeta; Washington Wagner Lopes; Dedell Ferreira",
-      "categoria": "Homenagens",
-      "data": "06/02/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13354/0"
-    },
-    {
-      "titulo": "06/02/2026 17:03 MOÇÃO N.º 1/2026",
-      "descricao": "06/02/2026 17:03 MOÇÃO N.º 1/2026",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "06/02/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13352/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE CONGRATULAÇÕES E LOUVOR AO SENHOR JOSÉ CARLOS DO PRADO\" Autoria: Bruna Campos Situação: 06/02/2026 17:03 - Apresentada (Redação Original)",
-      "descricao": "\"MOÇÃO DE CONGRATULAÇÕES E LOUVOR AO SENHOR JOSÉ CARLOS DO PRADO\" Autoria: Bruna Campos Situação: 06/02/2026 17:03 - Apresentada (Redação Original)",
-      "autor": "Bruna Campos",
-      "categoria": "Homenagens",
-      "data": "06/02/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13352/0"
-    },
-    {
-      "titulo": "05/02/2026 15:55 INDICAÇÃO N.º 5/2026",
-      "descricao": "05/02/2026 15:55 INDICAÇÃO N.º 5/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "05/02/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13345/0"
-    },
-    {
-      "titulo": "05/02/2026 15:51 INDICAÇÃO N.º 4/2026",
-      "descricao": "05/02/2026 15:51 INDICAÇÃO N.º 4/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "05/02/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13344/0"
-    },
-    {
-      "titulo": "05/02/2026 15:48 INDICAÇÃO N.º 3/2026",
-      "descricao": "05/02/2026 15:48 INDICAÇÃO N.º 3/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "05/02/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13343/0"
-    },
-    {
-      "titulo": "05/02/2026 15:45 INDICAÇÃO N.º 2/2026",
-      "descricao": "05/02/2026 15:45 INDICAÇÃO N.º 2/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "05/02/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13342/0"
-    },
-    {
-      "titulo": "28/01/2026 10:31 INDICAÇÃO N.º 1/2026",
-      "descricao": "28/01/2026 10:31 INDICAÇÃO N.º 1/2026",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "28/01/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13329/0"
-    },
-    {
-      "titulo": "\"INDICA QUE O PODER EXECUTIVO ENVIE PROJETO DE LEI QUE TRATE SOBRE O DESCONGELAMENTO DO TEMPO CONFISCADO DOS SERVIDORES MUNICIPAIS, DURANTE O PERÍODO DA PANDEMI",
-      "descricao": "\"INDICA QUE O PODER EXECUTIVO ENVIE PROJETO DE LEI QUE TRATE SOBRE O DESCONGELAMENTO DO TEMPO CONFISCADO DOS SERVIDORES MUNICIPAIS, DURANTE O PERÍODO DA PANDEMIA DE COVID 19\" Autoria: Domingos Franco de Oliveira Neto Situação: 28/01/2026 10:31 - Apresentada (Redação Original)",
-      "autor": "Domingos Franco de Oliveira Neto",
-      "categoria": "Propostas de lei",
-      "data": "28/01/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13329/0"
-    },
-    {
-      "titulo": "27/01/2026 14:45 (URGÊNCIA) PROJETO DE LEI N.º 1/2026",
-      "descricao": "27/01/2026 14:45 (URGÊNCIA) PROJETO DE LEI N.º 1/2026",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "27/01/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13327/0"
-    },
-    {
-      "titulo": "14/01/2026 14:39 EMENDA IMPOSITIVA N.º 47 AO PL 47/2025",
-      "descricao": "14/01/2026 14:39 EMENDA IMPOSITIVA N.º 47 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "14/01/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13325/0"
-    },
-    {
-      "titulo": "14/01/2026 14:25 EMENDA IMPOSITIVA N.º 01 AO PL 47/2025",
-      "descricao": "14/01/2026 14:25 EMENDA IMPOSITIVA N.º 01 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "14/01/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13323/0"
-    },
-    {
-      "titulo": "18/12/2025 16:31 INDICAÇÃO N.º 169/2025",
-      "descricao": "18/12/2025 16:31 INDICAÇÃO N.º 169/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "18/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13289/0"
-    },
-    {
-      "titulo": "17/12/2025 10:49 INDICAÇÃO N.º 168/2025",
-      "descricao": "17/12/2025 10:49 INDICAÇÃO N.º 168/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "17/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13287/0"
-    },
-    {
-      "titulo": "17/12/2025 10:45 INDICAÇÃO N.º 167/2025",
-      "descricao": "17/12/2025 10:45 INDICAÇÃO N.º 167/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "17/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13286/0"
-    },
-    {
-      "titulo": "10/12/2025 16:55 INDICAÇÃO N.º 166/2025",
-      "descricao": "10/12/2025 16:55 INDICAÇÃO N.º 166/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "10/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13275/0"
-    },
-    {
-      "titulo": "08/12/2025 16:26 EMENDA IMPOSITIVA N.º 29 AO PL 47/2025",
-      "descricao": "08/12/2025 16:26 EMENDA IMPOSITIVA N.º 29 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "08/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13267/0"
-    },
-    {
-      "titulo": "08/12/2025 14:29 EMENDA IMPOSITIVA N.º 46 AO PL 47/2025",
-      "descricao": "08/12/2025 14:29 EMENDA IMPOSITIVA N.º 46 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "08/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13266/0"
-    },
-    {
-      "titulo": "08/12/2025 14:28 EMENDA IMPOSITIVA N.º 45 AO PL 47/2025",
-      "descricao": "08/12/2025 14:28 EMENDA IMPOSITIVA N.º 45 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "08/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13265/0"
-    },
-    {
-      "titulo": "08/12/2025 14:27 EMENDA IMPOSITIVA N.º 44 AO PL 47/2025",
-      "descricao": "08/12/2025 14:27 EMENDA IMPOSITIVA N.º 44 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "08/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13264/0"
-    },
-    {
-      "titulo": "08/12/2025 14:26 EMENDA IMPOSITIVA N.º 43 AO PL 47/2025",
-      "descricao": "08/12/2025 14:26 EMENDA IMPOSITIVA N.º 43 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "08/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/6/13263/0"
-    },
-    {
-      "titulo": "08/12/2025 14:25 EMENDA IMPOSITIVA N.º 42 AO PL 47/2025",
-      "descricao": "08/12/2025 14:25 EMENDA IMPOSITIVA N.º 42 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "08/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13262/0"
-    },
-    {
-      "titulo": "08/12/2025 14:24 EMENDA IMPOSITIVA N.º 41 AO PL 47/2025",
-      "descricao": "08/12/2025 14:24 EMENDA IMPOSITIVA N.º 41 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "08/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13261/0"
-    },
-    {
-      "titulo": "05/12/2025 14:22 MOÇÃO DE CONGRATULAÇÕES E LOUVOR N.º 19/2025",
-      "descricao": "05/12/2025 14:22 MOÇÃO DE CONGRATULAÇÕES E LOUVOR N.º 19/2025",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "05/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13259/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE CONGRATULAÇÕES E LOUVOR AOS SENHORES ALINE COSTA DO NASCIMENTO, DANIEL MAKAWETSKAS SILVA E MONICA FRANÇA FERREIRA MAKAWETSKAS\" Autoria: Bruna Campos S",
-      "descricao": "\"MOÇÃO DE CONGRATULAÇÕES E LOUVOR AOS SENHORES ALINE COSTA DO NASCIMENTO, DANIEL MAKAWETSKAS SILVA E MONICA FRANÇA FERREIRA MAKAWETSKAS\" Autoria: Bruna Campos Situação: 05/12/2025 14:22 - Apresentada (Redação Original)",
-      "autor": "Bruna Campos",
-      "categoria": "Homenagens",
-      "data": "05/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13259/0"
-    },
-    {
-      "titulo": "05/12/2025 14:16 INDICAÇÃO N.º 165/2025",
-      "descricao": "05/12/2025 14:16 INDICAÇÃO N.º 165/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "05/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13258/0"
-    },
-    {
-      "titulo": "05/12/2025 10:59 EMENDA IMPOSITIVA N.º 40 AO PL Nº 47/2025",
-      "descricao": "05/12/2025 10:59 EMENDA IMPOSITIVA N.º 40 AO PL Nº 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "05/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13254/0"
-    },
-    {
-      "titulo": "05/12/2025 10:57 EMENDA IMPOSITIVA N.º 37 AO PL Nº 47/2025",
-      "descricao": "05/12/2025 10:57 EMENDA IMPOSITIVA N.º 37 AO PL Nº 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "05/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13253/0"
-    },
-    {
-      "titulo": "05/12/2025 10:56 EMENDA IMPOSITIVA N.º 39 AO PL Nº 47/2025",
-      "descricao": "05/12/2025 10:56 EMENDA IMPOSITIVA N.º 39 AO PL Nº 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "05/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13252/0"
-    },
-    {
-      "titulo": "05/12/2025 10:55 EMENDA IMPOSITIVA N.º 38 AO PL Nº 47/2025",
-      "descricao": "05/12/2025 10:55 EMENDA IMPOSITIVA N.º 38 AO PL Nº 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "05/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13251/0"
-    },
-    {
-      "titulo": "05/12/2025 10:52 EMENDA IMPOSITIVA N.º 36 AO PL Nº 47/2025",
-      "descricao": "05/12/2025 10:52 EMENDA IMPOSITIVA N.º 36 AO PL Nº 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "05/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13250/0"
-    },
-    {
-      "titulo": "05/12/2025 10:49 EMENDA IMPOSITIVA N.º 35 AO PL Nº 47/2025",
-      "descricao": "05/12/2025 10:49 EMENDA IMPOSITIVA N.º 35 AO PL Nº 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "05/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13249/0"
-    },
-    {
-      "titulo": "05/12/2025 10:13 EMENDA DE REMANEJAMENTO N.º 01 AO PROJETO DE LEI Nº 47/2025",
-      "descricao": "05/12/2025 10:13 EMENDA DE REMANEJAMENTO N.º 01 AO PROJETO DE LEI Nº 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "05/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13247/0"
-    },
-    {
-      "titulo": "05/12/2025 10:08 EMENDA MODIFICATIVA N.º 01 AO PROJETO DE LEI COMPLEMENTAR Nº 23/2025",
-      "descricao": "05/12/2025 10:08 EMENDA MODIFICATIVA N.º 01 AO PROJETO DE LEI COMPLEMENTAR Nº 23/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "05/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13246/0"
-    },
-    {
-      "titulo": "05/12/2025 10:04 EMENDA MODIFICATIVA N.º 01 AO PROJETO DE LEI Nº 47/2025",
-      "descricao": "05/12/2025 10:04 EMENDA MODIFICATIVA N.º 01 AO PROJETO DE LEI Nº 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "05/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13245/0"
-    },
-    {
-      "titulo": "05/12/2025 08:26 EMENDA IMPOSITIVA N.º 25 AO PL Nº 47/2025",
-      "descricao": "05/12/2025 08:26 EMENDA IMPOSITIVA N.º 25 AO PL Nº 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "05/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13242/0"
-    },
-    {
-      "titulo": "05/12/2025 08:25 EMENDA IMPOSITIVA N.º 27 AO PL Nº 47/2025",
-      "descricao": "05/12/2025 08:25 EMENDA IMPOSITIVA N.º 27 AO PL Nº 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "05/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13241/0"
-    },
-    {
-      "titulo": "05/12/2025 08:23 EMENDA IMPOSITIVA N.º 28 AO PL Nº 47/2025",
-      "descricao": "05/12/2025 08:23 EMENDA IMPOSITIVA N.º 28 AO PL Nº 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "05/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13240/0"
-    },
-    {
-      "titulo": "05/12/2025 08:22 EMENDA IMPOSITIVA N.º 26 AO PL Nº 47/2025",
-      "descricao": "05/12/2025 08:22 EMENDA IMPOSITIVA N.º 26 AO PL Nº 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "05/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13239/0"
-    },
-    {
-      "titulo": "05/12/2025 08:20 EMENDA IMPOSITIVA N.º 30 AO PL Nº 47/2025",
-      "descricao": "05/12/2025 08:20 EMENDA IMPOSITIVA N.º 30 AO PL Nº 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "05/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13238/0"
-    },
-    {
-      "titulo": "05/12/2025 08:19 EMENDA IMPOSITIVA N.º 31 AO PL Nº 47/2025",
-      "descricao": "05/12/2025 08:19 EMENDA IMPOSITIVA N.º 31 AO PL Nº 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "05/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13237/0"
-    },
-    {
-      "titulo": "05/12/2025 08:17 EMENDA IMPOSITIVA N.º 33 AO PL Nº 47/2025",
-      "descricao": "05/12/2025 08:17 EMENDA IMPOSITIVA N.º 33 AO PL Nº 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "05/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13236/0"
-    },
-    {
-      "titulo": "05/12/2025 08:10 EMENDA IMPOSITIVA N.º 32 AO PL Nº 47/2025",
-      "descricao": "05/12/2025 08:10 EMENDA IMPOSITIVA N.º 32 AO PL Nº 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "05/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13235/0"
-    },
-    {
-      "titulo": "05/12/2025 08:08 EMENDA IMPOSITIVA N.º 34 AO PL Nº 47/2025",
-      "descricao": "05/12/2025 08:08 EMENDA IMPOSITIVA N.º 34 AO PL Nº 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "05/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13234/0"
-    },
-    {
-      "titulo": "04/12/2025 16:48 MOÇÃO DE CONGRATULAÇÕES E LOUVOR N.º 18/2025",
-      "descricao": "04/12/2025 16:48 MOÇÃO DE CONGRATULAÇÕES E LOUVOR N.º 18/2025",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "04/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13232/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE CONGRATULAÇÕES E LOUVOR AO MAESTRO JETRO MEIRA DE OLIVEIRA\" Autoria: Bruna Campos Situação: 04/12/2025 16:48 - Apresentada (Redação Original)",
-      "descricao": "\"MOÇÃO DE CONGRATULAÇÕES E LOUVOR AO MAESTRO JETRO MEIRA DE OLIVEIRA\" Autoria: Bruna Campos Situação: 04/12/2025 16:48 - Apresentada (Redação Original)",
-      "autor": "Bruna Campos",
-      "categoria": "Homenagens",
-      "data": "04/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13232/0"
-    },
-    {
-      "titulo": "04/12/2025 16:46 MOÇÃO DE CONGRATULAÇÕES E LOUVOR N.º 17/2025",
-      "descricao": "04/12/2025 16:46 MOÇÃO DE CONGRATULAÇÕES E LOUVOR N.º 17/2025",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "04/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13231/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE CONGRATULAÇÕES E LOUVOR AO CASAL RODRIGO E RECIELI GORSKI\" Autoria: Bruna Campos Situação: 04/12/2025 16:46 - Apresentada (Redação Original)",
-      "descricao": "\"MOÇÃO DE CONGRATULAÇÕES E LOUVOR AO CASAL RODRIGO E RECIELI GORSKI\" Autoria: Bruna Campos Situação: 04/12/2025 16:46 - Apresentada (Redação Original)",
-      "autor": "Bruna Campos",
-      "categoria": "Homenagens",
-      "data": "04/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13231/0"
-    },
-    {
-      "titulo": "04/12/2025 16:40 PROJETO DE LEI N.º 69/2025",
-      "descricao": "04/12/2025 16:40 PROJETO DE LEI N.º 69/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "04/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/7/13230/0"
-    },
-    {
-      "titulo": "04/12/2025 10:49 EMENDA IMPOSITIVA N.º 05 AO PL 47/2025",
-      "descricao": "04/12/2025 10:49 EMENDA IMPOSITIVA N.º 05 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "04/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13224/0"
-    },
-    {
-      "titulo": "04/12/2025 10:47 EMENDA IMPOSITIVA N.º 04 AO PL 47/2025",
-      "descricao": "04/12/2025 10:47 EMENDA IMPOSITIVA N.º 04 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "04/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13223/0"
-    },
-    {
-      "titulo": "04/12/2025 10:45 EMENDA IMPOSITIVA N.º 03 AO PL 47/2025",
-      "descricao": "04/12/2025 10:45 EMENDA IMPOSITIVA N.º 03 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "04/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13222/0"
-    },
-    {
-      "titulo": "03/12/2025 15:42 EMENDA IMPOSITIVA N.º 07 AO PL 47/2025",
-      "descricao": "03/12/2025 15:42 EMENDA IMPOSITIVA N.º 07 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "03/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13221/0"
-    },
-    {
-      "titulo": "03/12/2025 15:40 EMENDA IMPOSITIVA N.º 06 AO PL 47/2025",
-      "descricao": "03/12/2025 15:40 EMENDA IMPOSITIVA N.º 06 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "03/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13220/0"
-    },
-    {
-      "titulo": "03/12/2025 15:19 EMENDA IMPOSITIVA N.º 02 AO PL 47/2025",
-      "descricao": "03/12/2025 15:19 EMENDA IMPOSITIVA N.º 02 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "03/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13219/0"
-    },
-    {
-      "titulo": "03/12/2025 13:30 EMENDA IMPOSITIVA N.º 24 AO PL 47/2025",
-      "descricao": "03/12/2025 13:30 EMENDA IMPOSITIVA N.º 24 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "03/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13218/0"
-    },
-    {
-      "titulo": "03/12/2025 13:28 EMENDA IMPOSITIVA N.º 23 AO PL 47/2025",
-      "descricao": "03/12/2025 13:28 EMENDA IMPOSITIVA N.º 23 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "03/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13217/0"
-    },
-    {
-      "titulo": "03/12/2025 13:25 EMENDA IMPOSITIVA N.º 22 AO PL 47/2025",
-      "descricao": "03/12/2025 13:25 EMENDA IMPOSITIVA N.º 22 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "03/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13216/0"
-    },
-    {
-      "titulo": "03/12/2025 13:24 EMENDA IMPOSITIVA N.º 21 AO PL 47/2025",
-      "descricao": "03/12/2025 13:24 EMENDA IMPOSITIVA N.º 21 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "03/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13215/0"
-    },
-    {
-      "titulo": "03/12/2025 13:23 EMENDA IMPOSITIVA N.º 20 AO PL 47/2025",
-      "descricao": "03/12/2025 13:23 EMENDA IMPOSITIVA N.º 20 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "03/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13214/0"
-    },
-    {
-      "titulo": "03/12/2025 13:21 EMENDA IMPOSITIVA N.º 19 AO PL 47/2025",
-      "descricao": "03/12/2025 13:21 EMENDA IMPOSITIVA N.º 19 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "03/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13213/0"
-    },
-    {
-      "titulo": "03/12/2025 13:20 EMENDA IMPOSITIVA N.º 18 AO PL 47/2025",
-      "descricao": "03/12/2025 13:20 EMENDA IMPOSITIVA N.º 18 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "03/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13212/0"
-    },
-    {
-      "titulo": "03/12/2025 13:18 EMENDA IMPOSITIVA N.º 17 AO PL 47/2025",
-      "descricao": "03/12/2025 13:18 EMENDA IMPOSITIVA N.º 17 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "03/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13211/0"
-    },
-    {
-      "titulo": "03/12/2025 13:17 EMENDA IMPOSITIVA N.º 16 AO PL 47/2025",
-      "descricao": "03/12/2025 13:17 EMENDA IMPOSITIVA N.º 16 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "03/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13210/0"
-    },
-    {
-      "titulo": "03/12/2025 13:14 EMENDA IMPOSITIVA N.º 15 AO PL 47/2025",
-      "descricao": "03/12/2025 13:14 EMENDA IMPOSITIVA N.º 15 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "03/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13209/0"
-    },
-    {
-      "titulo": "03/12/2025 13:13 EMENDA IMPOSITIVA N.º 14 AO PL 47/2025",
-      "descricao": "03/12/2025 13:13 EMENDA IMPOSITIVA N.º 14 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "03/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13208/0"
-    },
-    {
-      "titulo": "03/12/2025 13:12 EMENDA IMPOSITIVA N.º 13 AO PL 47/2025",
-      "descricao": "03/12/2025 13:12 EMENDA IMPOSITIVA N.º 13 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "03/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13207/0"
-    },
-    {
-      "titulo": "03/12/2025 13:10 EMENDA IMPOSITIVA N.º 12 AO PL 47/2025",
-      "descricao": "03/12/2025 13:10 EMENDA IMPOSITIVA N.º 12 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "03/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13206/0"
-    },
-    {
-      "titulo": "03/12/2025 13:09 EMENDA IMPOSITIVA N.º 11 AO PL 47/2025",
-      "descricao": "03/12/2025 13:09 EMENDA IMPOSITIVA N.º 11 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "03/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13205/0"
-    },
-    {
-      "titulo": "03/12/2025 13:07 EMENDA IMPOSITIVA N.º 10 AO PL 47/2025",
-      "descricao": "03/12/2025 13:07 EMENDA IMPOSITIVA N.º 10 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "03/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13204/0"
-    },
-    {
-      "titulo": "03/12/2025 13:05 EMENDA IMPOSITIVA N.º 09 AO PL 47/2025",
-      "descricao": "03/12/2025 13:05 EMENDA IMPOSITIVA N.º 09 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "03/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13203/0"
-    },
-    {
-      "titulo": "03/12/2025 13:03 EMENDA IMPOSITIVA N.º 08 AO PL 47/2025",
-      "descricao": "03/12/2025 13:03 EMENDA IMPOSITIVA N.º 08 AO PL 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "03/12/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13202/0"
-    },
-    {
-      "titulo": "25/11/2025 16:22 INDICAÇÃO N.º 164/2025",
-      "descricao": "25/11/2025 16:22 INDICAÇÃO N.º 164/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "25/11/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13178/0"
-    },
-    {
-      "titulo": "25/11/2025 16:18 INDICAÇÃO N.º 163/2025",
-      "descricao": "25/11/2025 16:18 INDICAÇÃO N.º 163/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "25/11/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/8/13177/0"
-    },
-    {
-      "titulo": "19/11/2025 16:11 INDICAÇÃO N.º 162/2025",
-      "descricao": "19/11/2025 16:11 INDICAÇÃO N.º 162/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "19/11/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13174/0"
-    },
-    {
-      "titulo": "19/11/2025 15:56 INDICAÇÃO N.º 161/2025",
-      "descricao": "19/11/2025 15:56 INDICAÇÃO N.º 161/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "19/11/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13172/0"
-    },
-    {
-      "titulo": "18/11/2025 15:39 INDICAÇÃO N.º 160/2025",
-      "descricao": "18/11/2025 15:39 INDICAÇÃO N.º 160/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "18/11/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13171/0"
-    },
-    {
-      "titulo": "12/11/2025 16:51 EMENDA MODIFICATIVA N.º 01 AO PL 65/2025",
-      "descricao": "12/11/2025 16:51 EMENDA MODIFICATIVA N.º 01 AO PL 65/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "12/11/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13148/0"
-    },
-    {
-      "titulo": "07/11/2025 16:04 INDICAÇÃO N.º 156/2025",
-      "descricao": "07/11/2025 16:04 INDICAÇÃO N.º 156/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "07/11/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13141/0"
-    },
-    {
-      "titulo": "07/11/2025 13:51 INDICAÇÃO N.º 158/2025",
-      "descricao": "07/11/2025 13:51 INDICAÇÃO N.º 158/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "07/11/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13138/0"
-    },
-    {
-      "titulo": "07/11/2025 13:48 INDICAÇÃO N.º 157/2025",
-      "descricao": "07/11/2025 13:48 INDICAÇÃO N.º 157/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "07/11/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13137/0"
-    },
-    {
-      "titulo": "07/11/2025 13:45 INDICAÇÃO N.º 159/2025",
-      "descricao": "07/11/2025 13:45 INDICAÇÃO N.º 159/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "07/11/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13136/0"
-    },
-    {
-      "titulo": "07/11/2025 13:42 MOÇÃO N.º 16/2025",
-      "descricao": "07/11/2025 13:42 MOÇÃO N.º 16/2025",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "07/11/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13135/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AO PASTOR HERBER MAGDIEL SILVEIRA KALBERMATTER, SRA. EDIMA BARROS ROCHA COL, SR. BERNARDO ALCÂNTARA VIANA A FRENTE DO NUCLEO",
-      "descricao": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AO PASTOR HERBER MAGDIEL SILVEIRA KALBERMATTER, SRA. EDIMA BARROS ROCHA COL, SR. BERNARDO ALCÂNTARA VIANA A FRENTE DO NUCLEO ADRA DE ENGENHEIRO COELHO\" Autoria: Guilherme Machado Situação: 07/11/2025 13:42 - Apresentada (Redação Original)",
-      "autor": "Guilherme Machado",
-      "categoria": "Homenagens",
-      "data": "07/11/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13135/0"
-    },
-    {
-      "titulo": "31/10/2025 15:43 MOÇÃO N.º 15/2025",
-      "descricao": "31/10/2025 15:43 MOÇÃO N.º 15/2025",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "31/10/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13115/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS À GUARDA MUNICIPAL CRISTIANE PINHEIRO SAMPAIO\" Autoria: Fernando Alves Martins Situação: 31/10/2025 15:43 - Apresentada (Red",
-      "descricao": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS À GUARDA MUNICIPAL CRISTIANE PINHEIRO SAMPAIO\" Autoria: Fernando Alves Martins Situação: 31/10/2025 15:43 - Apresentada (Redação Original)",
-      "autor": "Fernando Alves Martins",
-      "categoria": "Homenagens",
-      "data": "31/10/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13115/0"
-    },
-    {
-      "titulo": "30/10/2025 09:15 REQUERIMENTO N.º 18/2025",
-      "descricao": "30/10/2025 09:15 REQUERIMENTO N.º 18/2025",
-      "autor": "",
-      "categoria": "Perguntas e cobranças",
-      "data": "30/10/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13113/0"
-    },
-    {
-      "titulo": "\"REQUER INFORMAÇÕES SOBRE A CONCORRÊNCIA ELETRÔNICA DE Nº 01/2025, PROCESSO ADMINISTRATIVO Nº 599/2025. \"CONTRATAÇÃO DE EMPRESA DE ENGENHARIA CIVIL PARA EXECUÇÃ",
-      "descricao": "\"REQUER INFORMAÇÕES SOBRE A CONCORRÊNCIA ELETRÔNICA DE Nº 01/2025, PROCESSO ADMINISTRATIVO Nº 599/2025. \"CONTRATAÇÃO DE EMPRESA DE ENGENHARIA CIVIL PARA EXECUÇÃO DE OBRA DE CONSTRUÇÃO DE UBS - UNIDADE BÁSICA DE SAÚDE - PORTE 1 DO MUNICÍPIO DE ENGENHEIRO COELHO, PROVENIENTE DE CONVÊNIO COM O GOVERNO FEDERAL, POR MEIO DO FUNDO NACIONAL DE SAÚDE PARA CONSTRUÇÃO DE UBS\" Autoria: Cirlei Martim Situação: 31/08/2026 16:51 - Resposta ao Requerimento nº 18/2025, protocolada em 31 de agosto de 2026",
-      "autor": "Cirlei Martim",
-      "categoria": "Perguntas e cobranças",
-      "data": "31/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13113/0"
-    },
-    {
-      "titulo": "29/10/2025 15:52 REQUERIMENTO N.º 17/2025",
-      "descricao": "29/10/2025 15:52 REQUERIMENTO N.º 17/2025",
-      "autor": "",
-      "categoria": "Perguntas e cobranças",
-      "data": "29/10/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13109/0"
-    },
-    {
-      "titulo": "29/10/2025 15:50 REQUERIMENTO N.º 16/2025",
-      "descricao": "29/10/2025 15:50 REQUERIMENTO N.º 16/2025",
-      "autor": "",
-      "categoria": "Perguntas e cobranças",
-      "data": "29/10/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13108/0"
-    },
-    {
-      "titulo": "\"REQUER INFORMAÇÕES SOBRE O PREGÃO PRESENCIAL Nº 05/2025 - PROCESSO ADM 444/2025, REFERENTE A AQUISIÇÃO DE 01 (UM) VEÍCULO VAN ZERO KM, DESTINADO A DIRETORIA MU",
-      "descricao": "\"REQUER INFORMAÇÕES SOBRE O PREGÃO PRESENCIAL Nº 05/2025 - PROCESSO ADM 444/2025, REFERENTE A AQUISIÇÃO DE 01 (UM) VEÍCULO VAN ZERO KM, DESTINADO A DIRETORIA MUNICIPAL DE DESENVOLVIMENTO SOCIAL E CIDADANIA NO MUNICÍPIO DE ENGENHEIRO COELHO, PROVENIENTE DE RECURSO JUNTO AO GOVERNO FEDERAL POR MEIO DO MINISTÉRIO DA CIDADANIA - SECRETARIA NACIONAL DE ASSISTÊNCIA SOCIAL - SIGTV, ATRAVÉS DO GABINETE DA SENADORA MARA GABRILLI\" Autoria: Cirlei Martim Situação: 31/08/2026 16:53 - Resposta ao Requerimento nº 16/2025, protocolada em 31 de agosto de 2026",
-      "autor": "Cirlei Martim",
-      "categoria": "Perguntas e cobranças",
-      "data": "31/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13108/0"
-    },
-    {
-      "titulo": "29/10/2025 15:42 REQUERIMENTO N.º 14/2025",
-      "descricao": "29/10/2025 15:42 REQUERIMENTO N.º 14/2025",
-      "autor": "",
-      "categoria": "Perguntas e cobranças",
-      "data": "29/10/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13106/0"
-    },
-    {
-      "titulo": "24/10/2025 16:59 INDICAÇÃO N.º 155/2025",
-      "descricao": "24/10/2025 16:59 INDICAÇÃO N.º 155/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "24/10/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13104/0"
-    },
-    {
-      "titulo": "23/10/2025 15:17 REQUERIMENTO N.º 12/2025",
-      "descricao": "23/10/2025 15:17 REQUERIMENTO N.º 12/2025",
-      "autor": "",
-      "categoria": "Perguntas e cobranças",
-      "data": "23/10/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13100/0"
-    },
-    {
-      "titulo": "\"REQUER INFORMAÇÕES E PROVIDÊNCIAS URGENTES QUANTO À MANUTENÇÃO ESTRUTURAL DA ESCOLA MUNICIPAL ELIZA FRANCO\" Autoria: Cirlei Martim; Washington Wagner Lopes Sit",
-      "descricao": "\"REQUER INFORMAÇÕES E PROVIDÊNCIAS URGENTES QUANTO À MANUTENÇÃO ESTRUTURAL DA ESCOLA MUNICIPAL ELIZA FRANCO\" Autoria: Cirlei Martim; Washington Wagner Lopes Situação: 31/08/2026 16:50 - Resposta ao Requerimento nº 12/2025, protocolada em 31 de agosto de 2026",
-      "autor": "Cirlei Martim; Washington Wagner Lopes",
-      "categoria": "Perguntas e cobranças",
-      "data": "31/08/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13100/0"
-    },
-    {
-      "titulo": "15/10/2025 16:13 PROJETO DE LEI N.º 47/2025",
-      "descricao": "15/10/2025 16:13 PROJETO DE LEI N.º 47/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "15/10/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13090/0"
-    },
-    {
-      "titulo": "\"ESTIMA A RECEITA E FIXA A DESPESA PARA O EXERCÍCIO FINANCEIRO DE 2026\" MATÉRIA POSSUI 49 EMENDA(S)/SUBSTITUTIVO(S) Autoria: Poder Executivo Situação: 03/02/202",
-      "descricao": "\"ESTIMA A RECEITA E FIXA A DESPESA PARA O EXERCÍCIO FINANCEIRO DE 2026\" MATÉRIA POSSUI 49 EMENDA(S)/SUBSTITUTIVO(S) Autoria: Poder Executivo Situação: 03/02/2026 09:17 - Encaminhada para Sanção/Promulgação (AUTÓGRAFO N.º 81/2025)",
-      "autor": "Poder Executivo",
-      "categoria": "Propostas de lei",
-      "data": "03/02/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13090/0"
-    },
-    {
-      "titulo": "10/10/2025 16:31 INDICAÇÃO N.º 154/2025",
-      "descricao": "10/10/2025 16:31 INDICAÇÃO N.º 154/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "10/10/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13086/0"
-    },
-    {
-      "titulo": "10/10/2025 16:28 INDICAÇÃO N.º 153/2025",
-      "descricao": "10/10/2025 16:28 INDICAÇÃO N.º 153/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "10/10/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13085/0"
-    },
-    {
-      "titulo": "10/10/2025 16:25 INDICAÇÃO N.º 152/2025",
-      "descricao": "10/10/2025 16:25 INDICAÇÃO N.º 152/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "10/10/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13084/0"
-    },
-    {
-      "titulo": "10/10/2025 15:35 INDICAÇÃO N.º 151/2025",
-      "descricao": "10/10/2025 15:35 INDICAÇÃO N.º 151/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "10/10/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13082/0"
-    },
-    {
-      "titulo": "10/10/2025 15:32 INDICAÇÃO N.º 150/2025",
-      "descricao": "10/10/2025 15:32 INDICAÇÃO N.º 150/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "10/10/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13081/0"
-    },
-    {
-      "titulo": "01/10/2025 14:45 INDICAÇÃO N.º 149/2025",
-      "descricao": "01/10/2025 14:45 INDICAÇÃO N.º 149/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "01/10/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13067/0"
-    },
-    {
-      "titulo": "01/10/2025 14:23 INDICAÇÃO N.º 148/2025",
-      "descricao": "01/10/2025 14:23 INDICAÇÃO N.º 148/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "01/10/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13065/0"
-    },
-    {
-      "titulo": "01/10/2025 14:19 INDICAÇÃO N.º 147/2025",
-      "descricao": "01/10/2025 14:19 INDICAÇÃO N.º 147/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "01/10/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/9/13064/0"
-    },
-    {
-      "titulo": "29/09/2025 19:50 EMENDA MODIFICATIVA N.º 01 AO ARTIGO 1º DO PL 16/2025",
-      "descricao": "29/09/2025 19:50 EMENDA MODIFICATIVA N.º 01 AO ARTIGO 1º DO PL 16/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "29/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/13362/0"
-    },
-    {
-      "titulo": "26/09/2025 17:56 MOÇÃO N.º 14/2025",
-      "descricao": "26/09/2025 17:56 MOÇÃO N.º 14/2025",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "26/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/13062/0"
-    },
-    {
-      "titulo": "“MOÇÃO DE CONGRATULAÇÕES E APLAUSOS SRA. ELISABETH AP. POMMER COSTA Autoria: Guilherme Machado Situação: 26/09/2025 17:56 - Apresentada (Redação Original)",
-      "descricao": "“MOÇÃO DE CONGRATULAÇÕES E APLAUSOS SRA. ELISABETH AP. POMMER COSTA Autoria: Guilherme Machado Situação: 26/09/2025 17:56 - Apresentada (Redação Original)",
-      "autor": "Guilherme Machado",
-      "categoria": "Homenagens",
-      "data": "26/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/13062/0"
-    },
-    {
-      "titulo": "26/09/2025 15:52 INDICAÇÃO N.º 146/2025",
-      "descricao": "26/09/2025 15:52 INDICAÇÃO N.º 146/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "26/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/13060/0"
-    },
-    {
-      "titulo": "26/09/2025 15:44 INDICAÇÃO N.º 145/2025",
-      "descricao": "26/09/2025 15:44 INDICAÇÃO N.º 145/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "26/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/13059/0"
-    },
-    {
-      "titulo": "26/09/2025 15:41 INDICAÇÃO N.º 144/2025",
-      "descricao": "26/09/2025 15:41 INDICAÇÃO N.º 144/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "26/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/13058/0"
-    },
-    {
-      "titulo": "26/09/2025 15:39 MOÇÃO N.º 13/2025",
-      "descricao": "26/09/2025 15:39 MOÇÃO N.º 13/2025",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "26/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/13057/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AOS DESBRAVADORES JASPE\" Autoria: Guilherme Machado Situação: 26/09/2025 15:39 - Apresentada (Redação Original)",
-      "descricao": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AOS DESBRAVADORES JASPE\" Autoria: Guilherme Machado Situação: 26/09/2025 15:39 - Apresentada (Redação Original)",
-      "autor": "Guilherme Machado",
-      "categoria": "Homenagens",
-      "data": "26/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/13057/0"
-    },
-    {
-      "titulo": "26/09/2025 15:38 MOÇÃO N.º 12/2025",
-      "descricao": "26/09/2025 15:38 MOÇÃO N.º 12/2025",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "26/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/13056/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS SR. JONES DOS SANTOS SILVA MESTRE EM CAPOEIRA\" Autoria: Guilherme Machado Situação: 26/09/2025 15:38 - Apresentada (Redação ",
-      "descricao": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS SR. JONES DOS SANTOS SILVA MESTRE EM CAPOEIRA\" Autoria: Guilherme Machado Situação: 26/09/2025 15:38 - Apresentada (Redação Original)",
-      "autor": "Guilherme Machado",
-      "categoria": "Homenagens",
-      "data": "26/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/13056/0"
-    },
-    {
-      "titulo": "25/09/2025 10:35 INDICAÇÃO N.º 143/2025",
-      "descricao": "25/09/2025 10:35 INDICAÇÃO N.º 143/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "25/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/13046/0"
-    },
-    {
-      "titulo": "25/09/2025 10:33 INDICAÇÃO N.º 142/2025",
-      "descricao": "25/09/2025 10:33 INDICAÇÃO N.º 142/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "25/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/13045/0"
-    },
-    {
-      "titulo": "25/09/2025 10:31 INDICAÇÃO N.º 141/2025",
-      "descricao": "25/09/2025 10:31 INDICAÇÃO N.º 141/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "25/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/13044/0"
-    },
-    {
-      "titulo": "25/09/2025 10:27 INDICAÇÃO N.º 140/2025",
-      "descricao": "25/09/2025 10:27 INDICAÇÃO N.º 140/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "25/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/13043/0"
-    },
-    {
-      "titulo": "25/09/2025 10:22 INDICAÇÃO N.º 139/2025",
-      "descricao": "25/09/2025 10:22 INDICAÇÃO N.º 139/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "25/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/13042/0"
-    },
-    {
-      "titulo": "25/09/2025 10:19 INDICAÇÃO N.º 138/2025",
-      "descricao": "25/09/2025 10:19 INDICAÇÃO N.º 138/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "25/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/13041/0"
-    },
-    {
-      "titulo": "25/09/2025 10:16 INDICAÇÃO N.º 137/2025",
-      "descricao": "25/09/2025 10:16 INDICAÇÃO N.º 137/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "25/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/13040/0"
-    },
-    {
-      "titulo": "19/09/2025 14:00 INDICAÇÃO N.º 136/2025",
-      "descricao": "19/09/2025 14:00 INDICAÇÃO N.º 136/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "19/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/13014/0"
-    },
-    {
-      "titulo": "16/09/2025 16:30 INDICAÇÃO N.º 135/2025",
-      "descricao": "16/09/2025 16:30 INDICAÇÃO N.º 135/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "16/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/13005/0"
-    },
-    {
-      "titulo": "16/09/2025 16:28 INDICAÇÃO N.º 134/2025",
-      "descricao": "16/09/2025 16:28 INDICAÇÃO N.º 134/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "16/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/13004/0"
-    },
-    {
-      "titulo": "16/09/2025 11:26 INDICAÇÃO N.º 133/2025",
-      "descricao": "16/09/2025 11:26 INDICAÇÃO N.º 133/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "16/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/13003/0"
-    },
-    {
-      "titulo": "16/09/2025 11:24 INDICAÇÃO N.º 132/2025",
-      "descricao": "16/09/2025 11:24 INDICAÇÃO N.º 132/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "16/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/13002/0"
-    },
-    {
-      "titulo": "12/09/2025 14:58 INDICAÇÃO N.º 131/2025",
-      "descricao": "12/09/2025 14:58 INDICAÇÃO N.º 131/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "12/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/12997/0"
-    },
-    {
-      "titulo": "12/09/2025 14:56 INDICAÇÃO N.º 130/2025",
-      "descricao": "12/09/2025 14:56 INDICAÇÃO N.º 130/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "12/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/12996/0"
-    },
-    {
-      "titulo": "12/09/2025 14:53 INDICAÇÃO N.º 129/2025",
-      "descricao": "12/09/2025 14:53 INDICAÇÃO N.º 129/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "12/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/12995/0"
-    },
-    {
-      "titulo": "10/09/2025 16:01 INDICAÇÃO N.º 128/2025",
-      "descricao": "10/09/2025 16:01 INDICAÇÃO N.º 128/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "10/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/12994/0"
-    },
-    {
-      "titulo": "05/09/2025 18:03 INDICAÇÃO N.º 127/2025",
-      "descricao": "05/09/2025 18:03 INDICAÇÃO N.º 127/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "05/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/12977/0"
-    },
-    {
-      "titulo": "05/09/2025 18:02 INDICAÇÃO N.º 126/2025",
-      "descricao": "05/09/2025 18:02 INDICAÇÃO N.º 126/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "05/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/10/12976/0"
-    },
-    {
-      "titulo": "05/09/2025 17:27 INDICAÇÃO N.º 125/2025",
-      "descricao": "05/09/2025 17:27 INDICAÇÃO N.º 125/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "05/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12975/0"
-    },
-    {
-      "titulo": "05/09/2025 17:24 INDICAÇÃO N.º 124/2025",
-      "descricao": "05/09/2025 17:24 INDICAÇÃO N.º 124/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "05/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12974/0"
-    },
-    {
-      "titulo": "05/09/2025 16:44 MOÇÃO DE PESAR N.º 11/2025",
-      "descricao": "05/09/2025 16:44 MOÇÃO DE PESAR N.º 11/2025",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "05/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12973/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE PESAR PELO FALECIMENTO DA SENHORA NATALINA ADORNO DE OLIVEIRA\" Autoria: Fernando Alves Martins Situação: 05/09/2025 16:44 - Apresentada (Redação Origi",
-      "descricao": "\"MOÇÃO DE PESAR PELO FALECIMENTO DA SENHORA NATALINA ADORNO DE OLIVEIRA\" Autoria: Fernando Alves Martins Situação: 05/09/2025 16:44 - Apresentada (Redação Original)",
-      "autor": "Fernando Alves Martins",
-      "categoria": "Homenagens",
-      "data": "05/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12973/0"
-    },
-    {
-      "titulo": "05/09/2025 15:31 PROJETO DE DECRETO LEGISLATIVO N.º 5/2025",
-      "descricao": "05/09/2025 15:31 PROJETO DE DECRETO LEGISLATIVO N.º 5/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "05/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12970/0"
-    },
-    {
-      "titulo": "05/09/2025 15:29 INDICAÇÃO N.º 123/2025",
-      "descricao": "05/09/2025 15:29 INDICAÇÃO N.º 123/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "05/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12969/0"
-    },
-    {
-      "titulo": "05/09/2025 15:12 INDICAÇÃO N.º 122/2025",
-      "descricao": "05/09/2025 15:12 INDICAÇÃO N.º 122/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "05/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12968/0"
-    },
-    {
-      "titulo": "05/09/2025 14:31 INDICAÇÃO N.º 121/2025",
-      "descricao": "05/09/2025 14:31 INDICAÇÃO N.º 121/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "05/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12967/0"
-    },
-    {
-      "titulo": "05/09/2025 14:26 INDICAÇÃO N.º 120/2025",
-      "descricao": "05/09/2025 14:26 INDICAÇÃO N.º 120/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "05/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12966/0"
-    },
-    {
-      "titulo": "03/09/2025 14:43 INDICAÇÃO N.º 119/2025",
-      "descricao": "03/09/2025 14:43 INDICAÇÃO N.º 119/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "03/09/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12963/0"
-    },
-    {
-      "titulo": "26/08/2025 15:06 INDICAÇÃO N.º 118/2025",
-      "descricao": "26/08/2025 15:06 INDICAÇÃO N.º 118/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "26/08/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12957/0"
-    },
-    {
-      "titulo": "22/08/2025 17:00 INDICAÇÃO N.º 117/2025",
-      "descricao": "22/08/2025 17:00 INDICAÇÃO N.º 117/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "22/08/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12956/0"
-    },
-    {
-      "titulo": "22/08/2025 15:48 INDICAÇÃO N.º 116/2025",
-      "descricao": "22/08/2025 15:48 INDICAÇÃO N.º 116/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "22/08/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12955/0"
-    },
-    {
-      "titulo": "22/08/2025 15:44 INDICAÇÃO N.º 115/2025",
-      "descricao": "22/08/2025 15:44 INDICAÇÃO N.º 115/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "22/08/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12954/0"
-    },
-    {
-      "titulo": "22/08/2025 14:15 INDICAÇÃO N.º 114/2025",
-      "descricao": "22/08/2025 14:15 INDICAÇÃO N.º 114/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "22/08/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12953/0"
-    },
-    {
-      "titulo": "22/08/2025 14:00 INDICAÇÃO N.º 113/2025",
-      "descricao": "22/08/2025 14:00 INDICAÇÃO N.º 113/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "22/08/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12952/0"
-    },
-    {
-      "titulo": "18/08/2025 15:49 INDICAÇÃO N.º 112/2025",
-      "descricao": "18/08/2025 15:49 INDICAÇÃO N.º 112/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "18/08/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12936/0"
-    },
-    {
-      "titulo": "18/08/2025 15:46 INDICAÇÃO N.º 111/2025",
-      "descricao": "18/08/2025 15:46 INDICAÇÃO N.º 111/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "18/08/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12935/0"
-    },
-    {
-      "titulo": "15/08/2025 16:24 MOÇÃO DE PESAR N.º 10/2025",
-      "descricao": "15/08/2025 16:24 MOÇÃO DE PESAR N.º 10/2025",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "15/08/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12934/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE PESAR PELO FALECIMENTO DO SENHOR JOSÉ JORGE DOS SANTOS\" Autoria: Câmara Municipal Situação: 15/08/2025 16:24 - Apresentada (Redação Original)",
-      "descricao": "\"MOÇÃO DE PESAR PELO FALECIMENTO DO SENHOR JOSÉ JORGE DOS SANTOS\" Autoria: Câmara Municipal Situação: 15/08/2025 16:24 - Apresentada (Redação Original)",
-      "autor": "Câmara Municipal",
-      "categoria": "Homenagens",
-      "data": "15/08/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12934/0"
-    },
-    {
-      "titulo": "15/08/2025 15:17 INDICAÇÃO N.º 110/2025",
-      "descricao": "15/08/2025 15:17 INDICAÇÃO N.º 110/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "15/08/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12933/0"
-    },
-    {
-      "titulo": "15/08/2025 15:12 INDICAÇÃO N.º 109/2025",
-      "descricao": "15/08/2025 15:12 INDICAÇÃO N.º 109/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "15/08/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12932/0"
-    },
-    {
-      "titulo": "15/08/2025 15:08 INDICAÇÃO N.º 108/2025",
-      "descricao": "15/08/2025 15:08 INDICAÇÃO N.º 108/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "15/08/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12931/0"
-    },
-    {
-      "titulo": "15/08/2025 15:05 INDICAÇÃO N.º 107/2025",
-      "descricao": "15/08/2025 15:05 INDICAÇÃO N.º 107/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "15/08/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12930/0"
-    },
-    {
-      "titulo": "15/08/2025 15:01 INDICAÇÃO N.º 106/2025",
-      "descricao": "15/08/2025 15:01 INDICAÇÃO N.º 106/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "15/08/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12929/0"
-    },
-    {
-      "titulo": "15/08/2025 14:30 INDICAÇÃO N.º 105/2025",
-      "descricao": "15/08/2025 14:30 INDICAÇÃO N.º 105/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "15/08/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12928/0"
-    },
-    {
-      "titulo": "15/08/2025 14:26 INDICAÇÃO N.º 104/2025",
-      "descricao": "15/08/2025 14:26 INDICAÇÃO N.º 104/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "15/08/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/11/12927/0"
-    },
-    {
-      "titulo": "15/08/2025 14:23 INDICAÇÃO N.º 103/2025",
-      "descricao": "15/08/2025 14:23 INDICAÇÃO N.º 103/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "15/08/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12926/0"
-    },
-    {
-      "titulo": "15/08/2025 14:08 INDICAÇÃO N.º 102/2025",
-      "descricao": "15/08/2025 14:08 INDICAÇÃO N.º 102/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "15/08/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12940/0"
-    },
-    {
-      "titulo": "06/08/2025 16:36 INDICAÇÃO N.º 101/2025",
-      "descricao": "06/08/2025 16:36 INDICAÇÃO N.º 101/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "06/08/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12895/0"
-    },
-    {
-      "titulo": "04/08/2025 13:45 INDICAÇÃO N.º 100/2025",
-      "descricao": "04/08/2025 13:45 INDICAÇÃO N.º 100/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "04/08/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12893/0"
-    },
-    {
-      "titulo": "25/07/2025 14:44 INDICAÇÃO N.º 99/2025",
-      "descricao": "25/07/2025 14:44 INDICAÇÃO N.º 99/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "25/07/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12889/0"
-    },
-    {
-      "titulo": "25/07/2025 14:40 INDICAÇÃO N.º 98/2025",
-      "descricao": "25/07/2025 14:40 INDICAÇÃO N.º 98/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "25/07/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12888/0"
-    },
-    {
-      "titulo": "01/07/2025 15:45 REQUERIMENTO N.º 7/2025",
-      "descricao": "01/07/2025 15:45 REQUERIMENTO N.º 7/2025",
-      "autor": "",
-      "categoria": "Perguntas e cobranças",
-      "data": "01/07/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12862/0"
-    },
-    {
-      "titulo": "Requerimento ao Sr. Diretor Presidente da ARTESP Autoria: Fernando Alves Martins Situação: 01/07/2025 15:45 - Apresentada (Redação Original)",
-      "descricao": "Requerimento ao Sr. Diretor Presidente da ARTESP Autoria: Fernando Alves Martins Situação: 01/07/2025 15:45 - Apresentada (Redação Original)",
-      "autor": "Fernando Alves Martins",
-      "categoria": "Perguntas e cobranças",
-      "data": "01/07/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12862/0"
-    },
-    {
-      "titulo": "27/06/2025 16:33 INDICAÇÃO N.º 97/2025",
-      "descricao": "27/06/2025 16:33 INDICAÇÃO N.º 97/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "27/06/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12858/0"
-    },
-    {
-      "titulo": "27/06/2025 16:30 INDICAÇÃO N.º 96/2025",
-      "descricao": "27/06/2025 16:30 INDICAÇÃO N.º 96/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "27/06/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12857/0"
-    },
-    {
-      "titulo": "27/06/2025 16:27 INDICAÇÃO N.º 95/2025",
-      "descricao": "27/06/2025 16:27 INDICAÇÃO N.º 95/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "27/06/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12856/0"
-    },
-    {
-      "titulo": "27/06/2025 16:25 INDICAÇÃO N.º 94/2025",
-      "descricao": "27/06/2025 16:25 INDICAÇÃO N.º 94/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "27/06/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12855/0"
-    },
-    {
-      "titulo": "27/06/2025 16:22 INDICAÇÃO N.º 93/2025",
-      "descricao": "27/06/2025 16:22 INDICAÇÃO N.º 93/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "27/06/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12854/0"
-    },
-    {
-      "titulo": "27/06/2025 15:19 INDICAÇÃO N.º 92/2025",
-      "descricao": "27/06/2025 15:19 INDICAÇÃO N.º 92/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "27/06/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12853/0"
-    },
-    {
-      "titulo": "09/06/2025 08:23 MOÇÃO DE CONGRATULAÇÕES E APLAUSOS N.º 9/2025",
-      "descricao": "09/06/2025 08:23 MOÇÃO DE CONGRATULAÇÕES E APLAUSOS N.º 9/2025",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "09/06/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12815/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AO 'GRUPO CALEBE' DA IGREJA ADVENTISTA DO SÉTIMO DIA DO MUNICÍPIO DE ENGENHEIRO COELHO-SP\" Autoria: Domingos Franco de Olive",
-      "descricao": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AO 'GRUPO CALEBE' DA IGREJA ADVENTISTA DO SÉTIMO DIA DO MUNICÍPIO DE ENGENHEIRO COELHO-SP\" Autoria: Domingos Franco de Oliveira Neto Situação: 09/06/2025 08:23 - Apresentada (Redação Original)",
-      "autor": "Domingos Franco de Oliveira Neto",
-      "categoria": "Homenagens",
-      "data": "09/06/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12815/0"
-    },
-    {
-      "titulo": "06/06/2025 16:42 MOÇÃO DE CONGRATULAÇÕES E APLAUSOS N.º 8/2025",
-      "descricao": "06/06/2025 16:42 MOÇÃO DE CONGRATULAÇÕES E APLAUSOS N.º 8/2025",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "06/06/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12813/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AO PASTOR VINICIUS GARCIA METZKER\" Autoria: Domingos Franco de Oliveira Neto Situação: 06/06/2025 16:42 - Apresentada (Redaç",
-      "descricao": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AO PASTOR VINICIUS GARCIA METZKER\" Autoria: Domingos Franco de Oliveira Neto Situação: 06/06/2025 16:42 - Apresentada (Redação Original)",
-      "autor": "Domingos Franco de Oliveira Neto",
-      "categoria": "Homenagens",
-      "data": "06/06/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12813/0"
-    },
-    {
-      "titulo": "06/06/2025 16:36 INDICAÇÃO N.º 91/2025",
-      "descricao": "06/06/2025 16:36 INDICAÇÃO N.º 91/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "06/06/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12812/0"
-    },
-    {
-      "titulo": "06/06/2025 16:34 INDICAÇÃO N.º 90/2025",
-      "descricao": "06/06/2025 16:34 INDICAÇÃO N.º 90/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "06/06/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12811/0"
-    },
-    {
-      "titulo": "06/06/2025 15:19 INDICAÇÃO N.º 89/2025",
-      "descricao": "06/06/2025 15:19 INDICAÇÃO N.º 89/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "06/06/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12810/0"
-    },
-    {
-      "titulo": "06/06/2025 14:20 INDICAÇÃO N.º 88/2025",
-      "descricao": "06/06/2025 14:20 INDICAÇÃO N.º 88/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "06/06/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12807/0"
-    },
-    {
-      "titulo": "06/06/2025 14:17 INDICAÇÃO N.º 87/2025",
-      "descricao": "06/06/2025 14:17 INDICAÇÃO N.º 87/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "06/06/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12806/0"
-    },
-    {
-      "titulo": "06/06/2025 14:02 REQUERIMENTO N.º 6/2025",
-      "descricao": "06/06/2025 14:02 REQUERIMENTO N.º 6/2025",
-      "autor": "",
-      "categoria": "Perguntas e cobranças",
-      "data": "06/06/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12805/0"
-    },
-    {
-      "titulo": "30/05/2025 15:15 INDICAÇÃO N.º 86/2025",
-      "descricao": "30/05/2025 15:15 INDICAÇÃO N.º 86/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "30/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12795/0"
-    },
-    {
-      "titulo": "27/05/2025 13:51 MOÇÃO N.º 7/2025",
-      "descricao": "27/05/2025 13:51 MOÇÃO N.º 7/2025",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "27/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12792/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE CONGRATULAÇÕES E LOUVOR AOS TIMES DE FUTEBOL PRIMAVERA E PORTUGUESA\" Autoria: Câmara Municipal Situação: 27/05/2025 13:51 - Apresentada (Redação Origi",
-      "descricao": "\"MOÇÃO DE CONGRATULAÇÕES E LOUVOR AOS TIMES DE FUTEBOL PRIMAVERA E PORTUGUESA\" Autoria: Câmara Municipal Situação: 27/05/2025 13:51 - Apresentada (Redação Original)",
-      "autor": "Câmara Municipal",
-      "categoria": "Homenagens",
-      "data": "27/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12792/0"
-    },
-    {
-      "titulo": "23/05/2025 17:08 INDICAÇÃO N.º 85/2025",
-      "descricao": "23/05/2025 17:08 INDICAÇÃO N.º 85/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "23/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12788/0"
-    },
-    {
-      "titulo": "23/05/2025 17:06 INDICAÇÃO N.º 84/2025",
-      "descricao": "23/05/2025 17:06 INDICAÇÃO N.º 84/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "23/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/12/12787/0"
-    },
-    {
-      "titulo": "23/05/2025 17:04 INDICAÇÃO N.º 83/2025",
-      "descricao": "23/05/2025 17:04 INDICAÇÃO N.º 83/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "23/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12786/0"
-    },
-    {
-      "titulo": "23/05/2025 17:01 INDICAÇÃO N.º 82/2025",
-      "descricao": "23/05/2025 17:01 INDICAÇÃO N.º 82/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "23/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12785/0"
-    },
-    {
-      "titulo": "23/05/2025 16:58 INDICAÇÃO N.º 81/2025",
-      "descricao": "23/05/2025 16:58 INDICAÇÃO N.º 81/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "23/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12784/0"
-    },
-    {
-      "titulo": "23/05/2025 15:18 MOÇÃO DE CONGRATULAÇÃO E APLAUSOS N.º 06/2025",
-      "descricao": "23/05/2025 15:18 MOÇÃO DE CONGRATULAÇÃO E APLAUSOS N.º 06/2025",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "23/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12878/0"
-    },
-    {
-      "titulo": "“MOÇÃO DE CONGRATULAÇÕES E LOUVOR AOS MÉDICOS COORDENADORES DO PROGRAMA: MÉDICOS EM MISSÃO.” Situação: 23/05/2025 15:18 - Apresentada (Redação Original)",
-      "descricao": "“MOÇÃO DE CONGRATULAÇÕES E LOUVOR AOS MÉDICOS COORDENADORES DO PROGRAMA: MÉDICOS EM MISSÃO.” Situação: 23/05/2025 15:18 - Apresentada (Redação Original)",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "23/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12878/0"
-    },
-    {
-      "titulo": "23/05/2025 14:30 INDICAÇÃO N.º 80/2025",
-      "descricao": "23/05/2025 14:30 INDICAÇÃO N.º 80/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "23/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12782/0"
-    },
-    {
-      "titulo": "23/05/2025 14:20 INDICAÇÃO N.º 79/2025",
-      "descricao": "23/05/2025 14:20 INDICAÇÃO N.º 79/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "23/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12781/0"
-    },
-    {
-      "titulo": "23/05/2025 14:16 INDICAÇÃO N.º 78/2025",
-      "descricao": "23/05/2025 14:16 INDICAÇÃO N.º 78/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "23/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12780/0"
-    },
-    {
-      "titulo": "22/05/2025 07:58 INDICAÇÃO N.º 77/2025",
-      "descricao": "22/05/2025 07:58 INDICAÇÃO N.º 77/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "22/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12778/0"
-    },
-    {
-      "titulo": "15/05/2025 13:38 INDICAÇÃO N.º 76/2025",
-      "descricao": "15/05/2025 13:38 INDICAÇÃO N.º 76/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "15/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12777/0"
-    },
-    {
-      "titulo": "15/05/2025 13:35 INDICAÇÃO N.º 75/2025",
-      "descricao": "15/05/2025 13:35 INDICAÇÃO N.º 75/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "15/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12776/0"
-    },
-    {
-      "titulo": "13/05/2025 10:30 MOÇÃO N.º 5/2025",
-      "descricao": "13/05/2025 10:30 MOÇÃO N.º 5/2025",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "13/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12772/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE CONGRATULAÇÕES E LOUVOR AOS TIMES DE FUTEBOL COLORADO E ZENIT\" Autoria: Câmara Municipal Situação: 13/05/2025 10:30 - Apresentada (Redação Original)",
-      "descricao": "\"MOÇÃO DE CONGRATULAÇÕES E LOUVOR AOS TIMES DE FUTEBOL COLORADO E ZENIT\" Autoria: Câmara Municipal Situação: 13/05/2025 10:30 - Apresentada (Redação Original)",
-      "autor": "Câmara Municipal",
-      "categoria": "Homenagens",
-      "data": "13/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12772/0"
-    },
-    {
-      "titulo": "13/05/2025 10:28 MOÇÃO N.º 4/2025",
-      "descricao": "13/05/2025 10:28 MOÇÃO N.º 4/2025",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "13/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12771/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE CONGRATULAÇÕES E LOUVOR AOS ALUNOS VICTOR ALEXANDRE PRASERES E ANABEL SOARES COSTA, PELOS SEUS MÉRITOS ACADÊMICOS E DEDICAÇÃO\" Autoria: Bruna Campos S",
-      "descricao": "\"MOÇÃO DE CONGRATULAÇÕES E LOUVOR AOS ALUNOS VICTOR ALEXANDRE PRASERES E ANABEL SOARES COSTA, PELOS SEUS MÉRITOS ACADÊMICOS E DEDICAÇÃO\" Autoria: Bruna Campos Situação: 13/05/2025 10:28 - Apresentada (Redação Original)",
-      "autor": "Bruna Campos",
-      "categoria": "Homenagens",
-      "data": "13/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12771/0"
-    },
-    {
-      "titulo": "09/05/2025 17:16 INDICAÇÃO N.º 74/2025",
-      "descricao": "09/05/2025 17:16 INDICAÇÃO N.º 74/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "09/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12770/0"
-    },
-    {
-      "titulo": "09/05/2025 17:06 INDICAÇÃO N.º 73/2025",
-      "descricao": "09/05/2025 17:06 INDICAÇÃO N.º 73/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "09/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12769/0"
-    },
-    {
-      "titulo": "09/05/2025 17:00 INDICAÇÃO N.º 72/2025",
-      "descricao": "09/05/2025 17:00 INDICAÇÃO N.º 72/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "09/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12768/0"
-    },
-    {
-      "titulo": "09/05/2025 16:57 INDICAÇÃO N.º 71/2025",
-      "descricao": "09/05/2025 16:57 INDICAÇÃO N.º 71/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "09/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12767/0"
-    },
-    {
-      "titulo": "09/05/2025 16:55 INDICAÇÃO N.º 70/2025",
-      "descricao": "09/05/2025 16:55 INDICAÇÃO N.º 70/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "09/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12766/0"
-    },
-    {
-      "titulo": "09/05/2025 16:53 INDICAÇÃO N.º 69/2025",
-      "descricao": "09/05/2025 16:53 INDICAÇÃO N.º 69/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "09/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12765/0"
-    },
-    {
-      "titulo": "09/05/2025 16:49 REQUERIMENTO N.º 5/2025",
-      "descricao": "09/05/2025 16:49 REQUERIMENTO N.º 5/2025",
-      "autor": "",
-      "categoria": "Perguntas e cobranças",
-      "data": "09/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12764/0"
-    },
-    {
-      "titulo": "09/05/2025 16:15 INDICAÇÃO N.º 68/2025",
-      "descricao": "09/05/2025 16:15 INDICAÇÃO N.º 68/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "09/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12761/0"
-    },
-    {
-      "titulo": "07/05/2025 16:47 PROJETO DE LEI N.º 12/2025",
-      "descricao": "07/05/2025 16:47 PROJETO DE LEI N.º 12/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "07/05/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12743/0"
-    },
-    {
-      "titulo": "25/04/2025 17:40 INDICAÇÃO N.º 67/2025",
-      "descricao": "25/04/2025 17:40 INDICAÇÃO N.º 67/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "25/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12731/0"
-    },
-    {
-      "titulo": "25/04/2025 16:46 INDICAÇÃO N.º 66/2025",
-      "descricao": "25/04/2025 16:46 INDICAÇÃO N.º 66/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "25/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12730/0"
-    },
-    {
-      "titulo": "25/04/2025 15:56 INDICAÇÃO N.º 65/2025",
-      "descricao": "25/04/2025 15:56 INDICAÇÃO N.º 65/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "25/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12729/0"
-    },
-    {
-      "titulo": "25/04/2025 15:53 INDICAÇÃO N.º 64/2025",
-      "descricao": "25/04/2025 15:53 INDICAÇÃO N.º 64/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "25/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/13/12728/0"
-    },
-    {
-      "titulo": "25/04/2025 15:01 INDICAÇÃO N.º 63/2025",
-      "descricao": "25/04/2025 15:01 INDICAÇÃO N.º 63/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "25/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12727/0"
-    },
-    {
-      "titulo": "25/04/2025 14:58 INDICAÇÃO N.º 62/2025",
-      "descricao": "25/04/2025 14:58 INDICAÇÃO N.º 62/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "25/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12726/0"
-    },
-    {
-      "titulo": "25/04/2025 13:34 INDICAÇÃO N.º 61/2025",
-      "descricao": "25/04/2025 13:34 INDICAÇÃO N.º 61/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "25/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12724/0"
-    },
-    {
-      "titulo": "25/04/2025 13:31 INDICAÇÃO N.º 60/2025",
-      "descricao": "25/04/2025 13:31 INDICAÇÃO N.º 60/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "25/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12723/0"
-    },
-    {
-      "titulo": "25/04/2025 13:28 INDICAÇÃO N.º 59/2025",
-      "descricao": "25/04/2025 13:28 INDICAÇÃO N.º 59/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "25/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12722/0"
-    },
-    {
-      "titulo": "25/04/2025 13:26 INDICAÇÃO N.º 58/2025",
-      "descricao": "25/04/2025 13:26 INDICAÇÃO N.º 58/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "25/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12721/0"
-    },
-    {
-      "titulo": "25/04/2025 13:22 INDICAÇÃO N.º 57/2025",
-      "descricao": "25/04/2025 13:22 INDICAÇÃO N.º 57/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "25/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12720/0"
-    },
-    {
-      "titulo": "11/04/2025 15:25 INDICAÇÃO N.º 56/2025",
-      "descricao": "11/04/2025 15:25 INDICAÇÃO N.º 56/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "11/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12707/0"
-    },
-    {
-      "titulo": "11/04/2025 15:20 INDICAÇÃO N.º 55/2025",
-      "descricao": "11/04/2025 15:20 INDICAÇÃO N.º 55/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "11/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12706/0"
-    },
-    {
-      "titulo": "11/04/2025 15:19 INDICAÇÃO N.º 54/2025",
-      "descricao": "11/04/2025 15:19 INDICAÇÃO N.º 54/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "11/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12705/0"
-    },
-    {
-      "titulo": "11/04/2025 15:17 INDICAÇÃO N.º 53/2025",
-      "descricao": "11/04/2025 15:17 INDICAÇÃO N.º 53/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "11/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12704/0"
-    },
-    {
-      "titulo": "10/04/2025 13:02 INDICAÇÃO N.º 52/2025",
-      "descricao": "10/04/2025 13:02 INDICAÇÃO N.º 52/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "10/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12701/0"
-    },
-    {
-      "titulo": "09/04/2025 13:50 INDICAÇÃO N.º 51/2025",
-      "descricao": "09/04/2025 13:50 INDICAÇÃO N.º 51/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "09/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12700/0"
-    },
-    {
-      "titulo": "08/04/2025 16:05 EMENDA MODIFICATIVA N.º 01 AO PLC 06/2025",
-      "descricao": "08/04/2025 16:05 EMENDA MODIFICATIVA N.º 01 AO PLC 06/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "08/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12697/0"
-    },
-    {
-      "titulo": "04/04/2025 08:58 INDICAÇÃO N.º 50/2025",
-      "descricao": "04/04/2025 08:58 INDICAÇÃO N.º 50/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "04/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12681/0"
-    },
-    {
-      "titulo": "04/04/2025 08:47 INDICAÇÃO N.º 49/2025",
-      "descricao": "04/04/2025 08:47 INDICAÇÃO N.º 49/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "04/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12680/0"
-    },
-    {
-      "titulo": "04/04/2025 08:42 INDICAÇÃO N.º 48/2025",
-      "descricao": "04/04/2025 08:42 INDICAÇÃO N.º 48/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "04/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12679/0"
-    },
-    {
-      "titulo": "04/04/2025 08:37 INDICAÇÃO N.º 47/2025",
-      "descricao": "04/04/2025 08:37 INDICAÇÃO N.º 47/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "04/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12678/0"
-    },
-    {
-      "titulo": "04/04/2025 08:32 INDICAÇÃO N.º 46/2025",
-      "descricao": "04/04/2025 08:32 INDICAÇÃO N.º 46/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "04/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12677/0"
-    },
-    {
-      "titulo": "04/04/2025 08:21 INDICAÇÃO N.º 45/2025",
-      "descricao": "04/04/2025 08:21 INDICAÇÃO N.º 45/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "04/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12676/0"
-    },
-    {
-      "titulo": "04/04/2025 08:13 EMENDA MODIFICATIVA N.º 01 AO PL 03/2025",
-      "descricao": "04/04/2025 08:13 EMENDA MODIFICATIVA N.º 01 AO PL 03/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "04/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12675/0"
-    },
-    {
-      "titulo": "02/04/2025 09:21 INDICAÇÃO N.º 44/2025",
-      "descricao": "02/04/2025 09:21 INDICAÇÃO N.º 44/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "02/04/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12670/0"
-    },
-    {
-      "titulo": "25/03/2025 16:57 MOÇÃO DE APOIO N.º 3/2025",
-      "descricao": "25/03/2025 16:57 MOÇÃO DE APOIO N.º 3/2025",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "25/03/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12663/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE APOIO AO PROJETO DE DECRETO LEGISLATIVO Nº 03/2025, QUE SUSTA OS EFEITOS DA RESOLUÇÃO Nº 258, DE 23 DE DEZEMBRO DE 2024, DO CONSELHO NACIONAL DOS DIRE",
-      "descricao": "\"MOÇÃO DE APOIO AO PROJETO DE DECRETO LEGISLATIVO Nº 03/2025, QUE SUSTA OS EFEITOS DA RESOLUÇÃO Nº 258, DE 23 DE DEZEMBRO DE 2024, DO CONSELHO NACIONAL DOS DIREITOS DA CRIANÇA E DO ADOLESCENTE (CONANDA), E AO PROJETO DE LEI Nº 1904/2024, QUE VISA IMPEDIR QUE O ABORTO SEJA RECONHECIDO COM DIREITO, SEM PREVISÃO DE LIMITE GESTACIONAL, INCLUSIVE NOS ÚLTIMOS MESES DE GESTAÇÃO, ATÉ O MOMENTO DO PARTO\" Autoria: José Jorge dos Santos; Washington Wagner Lopes Situação: 25/03/2025 16:57 - Apresentada (Redação Original)",
-      "autor": "José Jorge dos Santos; Washington Wagner Lopes",
-      "categoria": "Homenagens",
-      "data": "25/03/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12663/0"
-    },
-    {
-      "titulo": "20/03/2025 09:28 INDICAÇÃO N.º 43/2025",
-      "descricao": "20/03/2025 09:28 INDICAÇÃO N.º 43/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "20/03/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12660/0"
-    },
-    {
-      "titulo": "18/03/2025 10:44 MOÇÃO N.º 2/2025",
-      "descricao": "18/03/2025 10:44 MOÇÃO N.º 2/2025",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "18/03/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12655/0"
-    },
-    {
-      "titulo": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AO FREI GILSON\" Autoria: Adauri Donizete da Silva Situação: 18/03/2025 10:44 - Apresentada (Redação Original)",
-      "descricao": "\"MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AO FREI GILSON\" Autoria: Adauri Donizete da Silva Situação: 18/03/2025 10:44 - Apresentada (Redação Original)",
-      "autor": "Adauri Donizete da Silva",
-      "categoria": "Homenagens",
-      "data": "18/03/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/14/12655/0"
-    },
-    {
-      "titulo": "17/03/2025 14:00 INDICAÇÃO N.º 42/2025",
-      "descricao": "17/03/2025 14:00 INDICAÇÃO N.º 42/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "17/03/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12653/0"
-    },
-    {
-      "titulo": "17/03/2025 13:57 INDICAÇÃO N.º 41/2025",
-      "descricao": "17/03/2025 13:57 INDICAÇÃO N.º 41/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "17/03/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12652/0"
-    },
-    {
-      "titulo": "17/03/2025 13:54 INDICAÇÃO N.º 40/2025",
-      "descricao": "17/03/2025 13:54 INDICAÇÃO N.º 40/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "17/03/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12651/0"
-    },
-    {
-      "titulo": "14/03/2025 17:27 INDICAÇÃO N.º 39/2025",
-      "descricao": "14/03/2025 17:27 INDICAÇÃO N.º 39/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "14/03/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12649/0"
-    },
-    {
-      "titulo": "14/03/2025 17:03 INDICAÇÃO N.º 38/2025",
-      "descricao": "14/03/2025 17:03 INDICAÇÃO N.º 38/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "14/03/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12647/0"
-    },
-    {
-      "titulo": "11/03/2025 13:39 COMUNICAÇÃO INTERNA N.º 2/2025",
-      "descricao": "11/03/2025 13:39 COMUNICAÇÃO INTERNA N.º 2/2025",
-      "autor": "",
-      "categoria": "Outros",
-      "data": "11/03/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12637/0"
-    },
-    {
-      "titulo": "07/03/2025 17:05 REQUERIMENTO N.º 4/2025",
-      "descricao": "07/03/2025 17:05 REQUERIMENTO N.º 4/2025",
-      "autor": "",
-      "categoria": "Perguntas e cobranças",
-      "data": "07/03/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12635/0"
-    },
-    {
-      "titulo": "07/03/2025 17:03 REQUERIMENTO N.º 3/2025",
-      "descricao": "07/03/2025 17:03 REQUERIMENTO N.º 3/2025",
-      "autor": "",
-      "categoria": "Perguntas e cobranças",
-      "data": "07/03/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12634/0"
-    },
-    {
-      "titulo": "07/03/2025 16:59 REQUERIMENTO N.º 2/2025",
-      "descricao": "07/03/2025 16:59 REQUERIMENTO N.º 2/2025",
-      "autor": "",
-      "categoria": "Perguntas e cobranças",
-      "data": "07/03/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12633/0"
-    },
-    {
-      "titulo": "07/03/2025 16:57 REQUERIMENTO N.º 1/2025",
-      "descricao": "07/03/2025 16:57 REQUERIMENTO N.º 1/2025",
-      "autor": "",
-      "categoria": "Perguntas e cobranças",
-      "data": "07/03/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12632/0"
-    },
-    {
-      "titulo": "07/03/2025 09:39 INDICAÇÃO N.º 37/2025",
-      "descricao": "07/03/2025 09:39 INDICAÇÃO N.º 37/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "07/03/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12626/0"
-    },
-    {
-      "titulo": "06/03/2025 16:37 INDICAÇÃO N.º 36/2025",
-      "descricao": "06/03/2025 16:37 INDICAÇÃO N.º 36/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "06/03/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12625/0"
-    },
-    {
-      "titulo": "06/03/2025 12:27 INDICAÇÃO N.º 35/2025",
-      "descricao": "06/03/2025 12:27 INDICAÇÃO N.º 35/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "06/03/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12622/0"
-    },
-    {
-      "titulo": "06/03/2025 12:14 INDICAÇÃO N.º 34/2025",
-      "descricao": "06/03/2025 12:14 INDICAÇÃO N.º 34/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "06/03/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12621/0"
-    },
-    {
-      "titulo": "06/03/2025 11:24 INDICAÇÃO N.º 33/2025",
-      "descricao": "06/03/2025 11:24 INDICAÇÃO N.º 33/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "06/03/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12620/0"
-    },
-    {
-      "titulo": "28/02/2025 16:41 INDICAÇÃO N.º 32/2025",
-      "descricao": "28/02/2025 16:41 INDICAÇÃO N.º 32/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "28/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12614/0"
-    },
-    {
-      "titulo": "21/02/2025 17:00 INDICAÇÃO N.º 31/2025",
-      "descricao": "21/02/2025 17:00 INDICAÇÃO N.º 31/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "21/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12612/0"
-    },
-    {
-      "titulo": "20/02/2025 18:29 INDICAÇÃO N.º 30/2025",
-      "descricao": "20/02/2025 18:29 INDICAÇÃO N.º 30/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "20/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12610/0"
-    },
-    {
-      "titulo": "20/02/2025 18:28 INDICAÇÃO N.º 29/2025",
-      "descricao": "20/02/2025 18:28 INDICAÇÃO N.º 29/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "20/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12609/0"
-    },
-    {
-      "titulo": "20/02/2025 18:28 INDICAÇÃO N.º 28/2025",
-      "descricao": "20/02/2025 18:28 INDICAÇÃO N.º 28/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "20/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12608/0"
-    },
-    {
-      "titulo": "20/02/2025 18:27 INDICAÇÃO N.º 27/2025",
-      "descricao": "20/02/2025 18:27 INDICAÇÃO N.º 27/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "20/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12607/0"
-    },
-    {
-      "titulo": "20/02/2025 18:26 INDICAÇÃO N.º 26/2025",
-      "descricao": "20/02/2025 18:26 INDICAÇÃO N.º 26/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "20/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12606/0"
-    },
-    {
-      "titulo": "20/02/2025 18:25 INDICAÇÃO N.º 25/2025",
-      "descricao": "20/02/2025 18:25 INDICAÇÃO N.º 25/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "20/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12605/0"
-    },
-    {
-      "titulo": "20/02/2025 16:10 INDICAÇÃO N.º 24/2025",
-      "descricao": "20/02/2025 16:10 INDICAÇÃO N.º 24/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "20/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12604/0"
-    },
-    {
-      "titulo": "10/02/2025 14:38 INDICAÇÃO N.º 23/2025",
-      "descricao": "10/02/2025 14:38 INDICAÇÃO N.º 23/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "10/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/15/12598/0"
-    },
-    {
-      "titulo": "10/02/2025 14:34 INDICAÇÃO N.º 22/2025",
-      "descricao": "10/02/2025 14:34 INDICAÇÃO N.º 22/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "10/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12597/0"
-    },
-    {
-      "titulo": "10/02/2025 14:30 INDICAÇÃO N.º 21/2025",
-      "descricao": "10/02/2025 14:30 INDICAÇÃO N.º 21/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "10/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12596/0"
-    },
-    {
-      "titulo": "10/02/2025 14:28 INDICAÇÃO N.º 20/2025",
-      "descricao": "10/02/2025 14:28 INDICAÇÃO N.º 20/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "10/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12595/0"
-    },
-    {
-      "titulo": "10/02/2025 14:26 INDICAÇÃO N.º 19/2025",
-      "descricao": "10/02/2025 14:26 INDICAÇÃO N.º 19/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "10/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12594/0"
-    },
-    {
-      "titulo": "10/02/2025 14:23 INDICAÇÃO N.º 18/2025",
-      "descricao": "10/02/2025 14:23 INDICAÇÃO N.º 18/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "10/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12593/0"
-    },
-    {
-      "titulo": "07/02/2025 17:09 INDICAÇÃO N.º 17/2025",
-      "descricao": "07/02/2025 17:09 INDICAÇÃO N.º 17/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "07/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12591/0"
-    },
-    {
-      "titulo": "07/02/2025 17:07 INDICAÇÃO N.º 16/2025",
-      "descricao": "07/02/2025 17:07 INDICAÇÃO N.º 16/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "07/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12590/0"
-    },
-    {
-      "titulo": "07/02/2025 17:04 INDICAÇÃO N.º 15/2025",
-      "descricao": "07/02/2025 17:04 INDICAÇÃO N.º 15/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "07/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12589/0"
-    },
-    {
-      "titulo": "07/02/2025 17:01 INDICAÇÃO N.º 14/2025",
-      "descricao": "07/02/2025 17:01 INDICAÇÃO N.º 14/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "07/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12588/0"
-    },
-    {
-      "titulo": "07/02/2025 16:58 INDICAÇÃO N.º 13/2025",
-      "descricao": "07/02/2025 16:58 INDICAÇÃO N.º 13/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "07/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12587/0"
-    },
-    {
-      "titulo": "07/02/2025 16:52 INDICAÇÃO N.º 12/2025",
-      "descricao": "07/02/2025 16:52 INDICAÇÃO N.º 12/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "07/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12586/0"
-    },
-    {
-      "titulo": "07/02/2025 16:07 INDICAÇÃO N.º 11/2025",
-      "descricao": "07/02/2025 16:07 INDICAÇÃO N.º 11/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "07/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12585/0"
-    },
-    {
-      "titulo": "07/02/2025 16:04 INDICAÇÃO N.º 10/2025",
-      "descricao": "07/02/2025 16:04 INDICAÇÃO N.º 10/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "07/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12584/0"
-    },
-    {
-      "titulo": "07/02/2025 16:02 INDICAÇÃO N.º 9/2025",
-      "descricao": "07/02/2025 16:02 INDICAÇÃO N.º 9/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "07/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12583/0"
-    },
-    {
-      "titulo": "07/02/2025 14:30 INDICAÇÃO N.º 8/2025",
-      "descricao": "07/02/2025 14:30 INDICAÇÃO N.º 8/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "07/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12581/0"
-    },
-    {
-      "titulo": "06/02/2025 13:53 COMUNICAÇÃO INTERNA N.º 1/2025",
-      "descricao": "06/02/2025 13:53 COMUNICAÇÃO INTERNA N.º 1/2025",
-      "autor": "",
-      "categoria": "Outros",
-      "data": "06/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12580/0"
-    },
-    {
-      "titulo": "04/02/2025 18:12 INDICAÇÃO N.º 7/2025",
-      "descricao": "04/02/2025 18:12 INDICAÇÃO N.º 7/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "04/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12572/0"
-    },
-    {
-      "titulo": "04/02/2025 18:01 INDICAÇÃO N.º 6/2025",
-      "descricao": "04/02/2025 18:01 INDICAÇÃO N.º 6/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "04/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12571/0"
-    },
-    {
-      "titulo": "04/02/2025 17:59 INDICAÇÃO N.º 5/2025",
-      "descricao": "04/02/2025 17:59 INDICAÇÃO N.º 5/2025",
+      "data": "",
       "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "04/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12570/0"
-    },
-    {
-      "titulo": "04/02/2025 11:17 INDICAÇÃO N.º 4/2025",
-      "descricao": "04/02/2025 11:17 INDICAÇÃO N.º 4/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "04/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12568/0"
-    },
-    {
-      "titulo": "A presente indicação tem por objetivo o atendimento às solicitações feitas por servidores pais de filhos dependentes com deficiência, bem como a adequação do mu",
-      "descricao": "A presente indicação tem por objetivo o atendimento às solicitações feitas por servidores pais de filhos dependentes com deficiência, bem como a adequação do município ao entendimento atual do STF favorável à redução da jornada de trabalho sem redução de salário e necessidade de compensação. Autoria: Domingos Franco de Oliveira Neto Situação: 06/03/2025 09:11 - Encaminhada via Ofício (OF. PC. N.º 5/2025)",
-      "autor": "Domingos Franco de Oliveira Neto",
-      "categoria": "Pedidos de melhoria",
-      "data": "06/03/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12568/0"
-    },
-    {
-      "titulo": "31/01/2025 13:27 EMENDA MODIFICATIVA N.º 02 AO ARTIGO 16 DO SUBSTITUTIVO AO PLC 01/2025",
-      "descricao": "31/01/2025 13:27 EMENDA MODIFICATIVA N.º 02 AO ARTIGO 16 DO SUBSTITUTIVO AO PLC 01/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "31/01/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12559/0"
-    },
-    {
-      "titulo": "31/01/2025 13:23 EMENDA MODIFICATIVA N.º 01 AO PLC 04/2025",
-      "descricao": "31/01/2025 13:23 EMENDA MODIFICATIVA N.º 01 AO PLC 04/2025",
-      "autor": "",
-      "categoria": "Propostas de lei",
-      "data": "31/01/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12558/0"
-    },
-    {
-      "titulo": "20/01/2025 08:08 MOÇÃO N.º 1/2025",
-      "descricao": "20/01/2025 08:08 MOÇÃO N.º 1/2025",
-      "autor": "",
-      "categoria": "Homenagens",
-      "data": "20/01/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12545/0"
-    },
-    {
-      "titulo": "“MOÇÃO DE CONGRATULAÇÕES E LOUVOR AO ATLETA E EMPREENDEDOR TIAGO SANTOS GOMES DE OLIVEIRA” Autoria: Domingos Franco de Oliveira Neto Situação: 10/02/2025 19:00 ",
-      "descricao": "“MOÇÃO DE CONGRATULAÇÕES E LOUVOR AO ATLETA E EMPREENDEDOR TIAGO SANTOS GOMES DE OLIVEIRA” Autoria: Domingos Franco de Oliveira Neto Situação: 10/02/2025 19:00 - Votação (Única - aprovado por unanimidade)",
-      "autor": "Domingos Franco de Oliveira Neto",
-      "categoria": "Homenagens",
-      "data": "10/02/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12545/0"
-    },
-    {
-      "titulo": "15/01/2025 15:05 INDICAÇÃO N.º 3/2025",
-      "descricao": "15/01/2025 15:05 INDICAÇÃO N.º 3/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "15/01/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12544/0"
-    },
-    {
-      "titulo": "15/01/2025 15:03 INDICAÇÃO N.º 2/2025",
-      "descricao": "15/01/2025 15:03 INDICAÇÃO N.º 2/2025",
-      "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "15/01/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/16/12543/0"
-    },
-    {
-      "titulo": "Você está aqui: Página Inicial > Matérias em Tramitação > 17ª Página Matérias em Tramitação 15/01/2025 15:01 INDICAÇÃO N.º 1/2025 \"INDICA A REALIZAÇÃO DE SERVIÇ",
-      "descricao": "Você está aqui: Página Inicial > Matérias em Tramitação > 17ª Página Matérias em Tramitação 15/01/2025 15:01 INDICAÇÃO N.º 1/2025 \"INDICA A REALIZAÇÃO DE SERVIÇO DE RECAPEAMENTO ASFÁLTICO NA RUA PEDRO FORNER\" Autoria: Domingos Franco de Oliveira Neto Situação: 06/03/2025 09:11 - Encaminhada via Ofício (OF. PC. N.º 5/2025) « 11 12 13 14 15 16 17 » 400 - 425 de 401 Banco de Ideias Legislativas Sugestões - Orçamento 2027 Matérias em Tramitação Pautas TV Câmara Diário Oficial Licitações WebMail Acesso Contratos Servidor E-Sic Resultados das Sessões Concursos Publicos Perguntas Frequentes Cotações em andamento Plano Anual de Contratações 2026 Assembléia Legislativa do Estado de São Paulo Governo Federal Portal da Câmara Federal Portal do Governo do Estado de São Paulo Prefeitura Municipal Tribunal de Contas do Estado Tribunal de Justiça de São Paulo Telefones Atendimento Horário de Atendimento: De segunda a sexta-feira Das 09:00 às 12:00 E das 13:00 às 17:00 Horário das Sessões: Toda segunda e última segunda-feira do mês A partir das 19:00 Telefone: (19) 3857-9505",
-      "autor": "Domingos Franco de Oliveira Neto",
-      "categoria": "Pedidos de melhoria",
-      "data": "15/01/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/"
+      "descricao": "« — 1 2 3 4 5 6 7 » 0 - 25 de 401",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/0/0"
     },
     {
-      "titulo": "Matérias em Tramitação 15/01/2025 15:01 INDICAÇÃO N.º 1/2025 \"INDICA A REALIZAÇÃO DE SERVIÇO DE RECAPEAMENTO ASFÁLTICO NA RUA PEDRO FORNER\" Autoria: Domingos Fr",
-      "descricao": "Matérias em Tramitação 15/01/2025 15:01 INDICAÇÃO N.º 1/2025 \"INDICA A REALIZAÇÃO DE SERVIÇO DE RECAPEAMENTO ASFÁLTICO NA RUA PEDRO FORNER\" Autoria: Domingos Franco de Oliveira Neto Situação: 06/03/2025 09:11 - Encaminhada via Ofício (OF. PC. N.º 5/2025) « 11 12 13 14 15 16 17 » 400 - 425 de 401 Banco de Ideias Legislativas Sugestões - Orçamento 2027 Matérias em Tramitação Pautas TV Câmara Diário Oficial Licitações WebMail Acesso Contratos Servidor E-Sic Resultados das Sessões Concursos Publicos Perguntas Frequentes Cotações em andamento Plano Anual de Contratações 2026 Assembléia Legislativa do Estado de São Paulo Governo Federal Portal da Câmara Federal Portal do Governo do Estado de São Paulo Prefeitura Municipal Tribunal de Contas do Estado Tribunal de Justiça de São Paulo Telefones Atendimento Horário de Atendimento: De segunda a sexta-feira Das 09:00 às 12:00 E das 13:00 às 17:00 Horário das Sessões: Toda segunda e última segunda-feira do mês A partir das 19:00 Telefone: (19) 3857-9505",
-      "autor": "Domingos Franco de Oliveira Neto",
+      "titulo": "INDICAÇÃO N.º 1/2025",
       "categoria": "Pedidos de melhoria",
-      "data": "15/01/2025",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/17/12542/0"
-    },
-    {
-      "titulo": "15/01/2025 15:01 INDICAÇÃO N.º 1/2025",
-      "descricao": "15/01/2025 15:01 INDICAÇÃO N.º 1/2025",
+      "data": "",
       "autor": "",
-      "categoria": "Pedidos de melhoria",
-      "data": "15/01/2025",
+      "descricao": "INDICAÇÃO N.º 1/2025",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/17/12542/0"
     }
   ]
