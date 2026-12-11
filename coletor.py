@@ -5,7 +5,7 @@ from urllib.parse import urljoin
 from bs4 import BeautifulSoup
 from playwright.sync_api import sync_playwright
 
-BASE_URL = "https://camaraengenheirocoelho.sp.gov.br"
+BASE_URL = "https://www.camaraengenheirocoelho.sp.gov.br"
 PARTIDOS_REGEX = r"\b(MDB|PL|PP|PSD|PSDB|PT|PODEMOS|Podemos|Republicanos|REPUBLICANOS|PMB|UNIÃO|União|PDT|PSB|PV|CIDADANIA|SOLIDARIEDADE|AVANTE|PRD)\b"
 
 def classificar_proposta(texto: str) -> str:
@@ -57,9 +57,9 @@ def extrair_propostas(html: str, page_url: str, vistos: set):
 
     for bloco in soup.find_all(["div", "article", "li", "tr"]):
         texto = " ".join(bloco.get_text(" ", strip=True).split())
-        if len(texto) < 35 or len(texto) > 1600:
+        if len(texto) < 30 or len(texto) > 1600:
             continue
-        if not any(k in texto.lower() for k in ["indicação", "requerimento", "moção", "projeto de lei", "projeto de decreto", "projeto de resolução", "emenda", "plc"]):
+        if not any(k in texto.lower() for k in ["indicação", "requerimento", "moção", "projeto de lei", "projeto de decreto", "projeto de resolução", "emenda", "plc", "comunicação", "veto"]):
             continue
 
         data_match = re.search(r"\b(\d{2}/\d{2}/\d{4})\b", texto)
@@ -103,33 +103,34 @@ def main():
         )
         page = context.new_page()
 
+        # 1. Coleta Vereadores
         url_ver = f"{BASE_URL}/camara/membros/exercicio/0"
         page.goto(url_ver, wait_until="networkidle", timeout=60000)
-        page.wait_for_timeout(3000)
+        page.wait_for_timeout(2500)
         vereadores = extrair_vereadores(page.content(), url_ver)
 
-        url_tram = f"{BASE_URL}/tramitacoes"
-        page.goto(url_tram, wait_until="networkidle", timeout=60000)
-        page.wait_for_timeout(3000)
-        propostas.extend(extrair_propostas(page.content(), url_tram, vistos))
-
-        # Visita a página individual de cada vereador para puxar o histórico dele
-        for v in vereadores:
-            if v["url"] and v["url"] != url_ver:
-                try:
-                    page.goto(v["url"], wait_until="networkidle", timeout=30000)
-                    page.wait_for_timeout(2000)
-                    novas_v = extrair_propostas(page.content(), v["url"], vistos)
-                    for item in novas_v:
-                        if not item["autor"]:
-                            item["autor"] = v["nome"]
-                    propostas.extend(novas_v)
-                except Exception:
-                    continue
+        # 2. Percorre todas as páginas de tramitações (de 25 em 25 até offset 425)
+        paginas_vazias_seguidas = 0
+        for offset in range(0, 450, 25):
+            url_tram = f"{BASE_URL}/tramitacoes" if offset == 0 else f"{BASE_URL}/tramitacoes/0/0/{offset}"
+            try:
+                page.goto(url_tram, wait_until="networkidle", timeout=45000)
+                page.wait_for_timeout(1500)
+                novas = extrair_propostas(page.content(), url_tram, vistos)
+                propostas.extend(novas)
+                print(f"Offset {offset}: +{len(novas)} itens (Total: {len(propostas)})")
+                if len(novas) == 0:
+                    paginas_vazias_seguidas += 1
+                    if paginas_vazias_seguidas >= 2:
+                        break
+                else:
+                    paginas_vazias_seguidas = 0
+            except Exception as e:
+                print(f"Erro no offset {offset}: {e}")
+                continue
 
         browser.close()
 
-    # Trava de segurança do Passo 6: não sobrescreve dados.json se vier vazio
     if len(vereadores) == 0 and len(propostas) == 0:
         print("Coleta vazia ignorada para proteger dados existentes.")
         return
@@ -155,7 +156,7 @@ def main():
     with open("dados.json", "w", encoding="utf-8") as f:
         json.dump(saida, f, ensure_ascii=False, indent=2)
 
-    print(f"Coleta concluída: {len(vereadores)} vereadores e {len(propostas)} propostas.")
+    print(f"Coleta finalizada: {len(vereadores)} vereadores e {len(propostas)} propostas.")
 
 if __name__ == "__main__":
     main()
