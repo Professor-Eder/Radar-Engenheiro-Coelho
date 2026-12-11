@@ -185,3 +185,111 @@
         var kpis = [
           { n: totalProp, l: "Propostas analisadas", r: true },
           { n: c["Pedidos de melhoria"] || 0, l: "Pedidos de melhoria" },
+                    { n: c["Perguntas e cobranças"] || 0, l: "Perguntas e cobranças" },
+          { n: c["Propostas de lei"] || 0, l: "Propostas de lei" },
+          { n: c["Homenagens"] || 0, l: "Homenagens" },
+          { n: totais.vereadores || (d.vereadores ? d.vereadores.length : 0), l: "Vereadores ativos" }
+        ];
+        document.getElementById("kpis").innerHTML = kpis.map(function(k) {
+          return "<div class='card " + (k.r ? "destaque" : "") + "'><div class='num " + (k.r ? "red" : "") + "'>" + k.n + "</div><div class='lbl'>" + k.l + "</div></div>";
+        }).join("");
+
+        var catBars = [
+          { nome: "Pedidos de melhoria", val: c["Pedidos de melhoria"] || 0, cor: "#d97706" },
+          { nome: "Perguntas e cobranças", val: c["Perguntas e cobranças"] || 0, cor: "#dc2626" },
+          { nome: "Propostas de lei", val: c["Propostas de lei"] || 0, cor: "#2563eb" },
+          { nome: "Homenagens", val: c["Homenagens"] || 0, cor: "#7e22ce" }
+        ];
+        var maxCat = Math.max.apply(null, catBars.map(function(b) { return b.val; }).concat([1]));
+        document.getElementById("chart-cats").innerHTML = "<div class='chart-title'>Comparativo por tipo de atuação</div>" +
+          catBars.map(function(b) {
+            var pct = Math.round((b.val / maxCat) * 100);
+            return "<div class='bar-row'><div class='bar-meta'><span>" + b.nome + "</span><span>" + b.val + "</span></div><div class='bar-track'><div class='bar-fill' style='width:" + pct + "%;background:" + b.cor + "'></div></div></div>";
+          }).join("");
+
+        itens = d.propostas || [];
+
+        var mapa = {};
+        var rx = /\b(Rua|Avenida|Av\.|Jardim|Jd\.|Parque|Vila|Bairro)\s+[A-ZÁÉÍÓÚÂÊÔÃÕÇ][a-zà-úA-ZÁÉÍÓÚÂÊÔÃÕÇ0-9\s]{3,30}/g;
+        itens.forEach(function(p) {
+          var m = (p.descricao || "").match(rx) || [];
+          var unicos = {};
+          m.forEach(function(x) {
+            var limpo = x.split(/[,.;\-]/)[0].trim();
+            if (limpo.length > 5) unicos[limpo] = true;
+          });
+          Object.keys(unicos).forEach(function(loc) { mapa[loc] = (mapa[loc] || 0) + 1; });
+        });
+        var rep = Object.keys(mapa)
+          .filter(function(k) { return mapa[k] >= 2; })
+          .sort(function(a, b) { return mapa[b] - mapa[a]; })
+          .slice(0, 6);
+
+        document.getElementById("rep").innerHTML = rep.length
+          ? rep.map(function(k) {
+              var safe = k.replace(/'/g, "\\'");
+              return "<button type='button' class='rep-card' onclick=\"filtrarLocal('" + safe + "')\">" +
+                "<span class='rep-badge'>" + mapa[k] + "x citado</span>" +
+                "<div class='rep-name'>" + k + "</div>" +
+                "<div class='rep-hint'>Toque para ver os pedidos</div>" +
+              "</button>";
+            }).join("")
+          : "<div class='box'>Nenhum endereço repetido detectado nesta amostra.</div>";
+
+        var prodVer = {};
+        itens.forEach(function(p) {
+          if (p.autor) prodVer[p.autor] = (prodVer[p.autor] || 0) + 1;
+        });
+
+        var listaVers = d.vereadores || [];
+        document.getElementById("vers").innerHTML = listaVers.map(function(v) {
+          var nome = v.nome || "Vereador";
+          var fallback = "https://ui-avatars.com" + encodeURIComponent(nome);
+          var foto = v.foto || fallback;
+          var qtd = prodVer[nome] || v.propostas || 0;
+          return "<a class='ver' href='" + (v.url || "#") + "' target='_blank' rel='noopener'>" +
+            "<img src='" + foto + "' onerror=\"this.src='" + fallback + "'\" alt='" + nome + "'>" +
+            "<div class='ver-n'>" + nome + "</div>" +
+            "<div class='ver-p'>" + (v.partido || "S/P") + "</div>" +
+            "<div class='ver-c'>" + qtd + " proposta(s)</div>" +
+          "</a>";
+        }).join("");
+
+        var verRanks = listaVers.map(function(v) {
+          var nome = v.nome || "Vereador";
+          return { nome: nome, val: prodVer[nome] || v.propostas || 0 };
+        }).sort(function(a, b) { return b.val - a.val; });
+        var maxVer = Math.max.apply(null, verRanks.map(function(x) { return x.val; }).concat([1]));
+        if (verRanks.length) {
+          document.getElementById("chart-vers").innerHTML = "<div class='chart-title'>Propostas registradas por vereador</div>" +
+            verRanks.map(function(v) {
+              var pct = Math.round((v.val / maxVer) * 100);
+              return "<div class='bar-row'><div class='bar-meta'><span>" + v.nome + "</span><span>" + v.val + "</span></div><div class='bar-track'><div class='bar-fill' style='width:" + pct + "%;background:#1e40af'></div></div></div>";
+            }).join("");
+        }
+
+        var cats = ["Todas", "Pedidos de melhoria", "Perguntas e cobranças", "Propostas de lei", "Homenagens", "Outros"];
+        document.getElementById("tabs").innerHTML = cats.map(function(cat) {
+          return "<button type='button' class='tab " + (cat === "Todas" ? "on" : "") + "' data-c='" + cat + "'>" + cat + "</button>";
+        }).join("");
+        document.querySelectorAll(".tab").forEach(function(b) {
+          b.onclick = function() {
+            document.querySelectorAll(".tab").forEach(function(x) { x.classList.remove("on"); });
+            b.classList.add("on");
+            catAtual = b.getAttribute("data-c");
+            desenhar();
+          };
+        });
+
+        document.getElementById("q").oninput = desenhar;
+        desenhar();
+      })
+      .catch(function(err) {
+        var st = document.getElementById("st");
+        st.classList.add("erro");
+        st.textContent = "Erro ao carregar: " + err.message;
+      });
+  </script>
+</body>
+</html>
+
