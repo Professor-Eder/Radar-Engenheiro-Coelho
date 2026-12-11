@@ -1,12 +1,31 @@
 import json
 import re
+import time
 from datetime import datetime
 from urllib.parse import urljoin
 from bs4 import BeautifulSoup
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, TimeoutError as PWTimeout
 
 BASE_URL = "https://camaraengenheirocoelho.sp.gov.br"
 PARTIDOS_REGEX = r"\b(MDB|PL|PP|PSD|PSDB|PT|PODEMOS|Podemos|Republicanos|REPUBLICANOS|PMB|UNIÃO|União|PDT|PSB|PV|CIDADANIA|SOLIDARIEDADE|AVANTE|PRD)\b"
+
+MAX_PAGINAS = 100          # trava de segurança
+TOTAL_ESPERADO = 389       # apenas informativo (aviso no final)
+
+# Seletores do botão "Próxima", do mais específico ao mais genérico
+SELETORES_PROXIMA = [
+    "a[rel='next']",
+    "li.next:not(.disabled) a",
+    ".pagination li.next:not(.disabled) a",
+    "a:has-text('Próxima')",
+    "a:has-text('Próximo')",
+    "button:has-text('Próxima')",
+    "button:has-text('Próximo')",
+    "a:has-text('›')",
+    "a:has-text('»')",
+    "a:has-text('>')",
+]
+
 
 def classificar_proposta(texto: str) -> str:
     t = texto.lower()
@@ -19,6 +38,7 @@ def classificar_proposta(texto: str) -> str:
     if any(p in t for p in ["projeto de lei", "projeto de decreto", "projeto de resolução", "emenda", "plc", "subemenda", "veto"]):
         return "Propostas de lei"
     return "Outros"
+
 
 def extrair_vereadores(html: str, page_url: str):
     soup = BeautifulSoup(html, "html.parser")
@@ -50,6 +70,7 @@ def extrair_vereadores(html: str, page_url: str):
                         "url": href,
                     })
     return vereadores
+
 
 def extrair_propostas(html: str, page_url: str, vistos: set):
     soup = BeautifulSoup(html, "html.parser")
@@ -91,11 +112,118 @@ def extrair_propostas(html: str, page_url: str, vistos: set):
         })
     return novas
 
-def main():
-    vereadores = []
-    propostas = []
-    vistos = set()
 
+# ---------------------------------------------------------------------------
+# Paginação por clique
+# ---------------------------------------------------------------------------
+
+def achar_botao_proxima(page):
+    """Retorna o locator do botão 'Próxima' visível e habilitado, ou None."""
+    for sel in SELETORES_PROXIMA:
+        try:
+            candidatos = page.locator(sel)
+            for i in range(candidatos.count()):
+                el = candidatos.nth(i)
+                if not el.is_visible():
+                    continue
+                if not el.is_enabled():
+                    continue
+                # ignora botões marcados como desabilitados via classe/aria
+                desabilitado = el.evaluate(
+                    """e => {
+                        const bad = /disabled|inactive/i;
+                        return e.getAttribute('aria-disabled') === 'true'
+                            || bad.test(e.className || '')
+                            || (e.parentElement && bad.test(e.parentElement.className || ''));
+                    }"""
+                )
+                if desabilitado:
+                    continue
+                return el
+        except Exception:
+            continue
+    return None
+
+
+def achar_link_numero(page, numero: int):
+    """Fallback: procura o link numerado da próxima página (ex.: '2', '3'...)."""
+    for sel in [".pagination a", "ul.pager a", "nav a", "a"]:
+        try:
+            loc = page.locator(sel).filter(has_text=re.compile(rf"^\s*{numero}\s*$"))
+            for i in range(loc.count()):
+                el = loc.nth(i)
+                if el.is_visible() and el.is_enabled():
+                    return el
+        except Exception:
+            continue
+    return None
+
+
+def esperar_novas(page, vistos, tentativas=8, intervalo_ms=1000):
+    """Espera o conteúdo mudar após o clique (funciona com AJAX ou navegação)."""
+    for _ in range(tentativas):
+        page.wait_for_timeout(intervalo_ms)
+        try:
+            novas = extrair_propostas(page.content(), page.url, vistos)
+        except Exception:
+            # página no meio de uma navegação
+            continue
+        if novas:
+            return novas
+    return []
+
+
+def coletar_tramitacoes(page):
+    url_tram = f"{BASE_URL}/tramitacoes"
+    page.goto(url_tram, wait_until="networkidle", timeout=60000)
+    page.wait_for_timeout(2500)
+
+    vistos = set()
+    propostas = []
+
+    # Página 1
+    novas = extrair_propostas(page.content(), page.url, vistos)
+    propostas.extend(novas)
+    print(f"Página 1: {len(novas)} itens (total {len(propostas)})")
+
+    for numero in range(2, MAX_PAGINAS + 1):
+        botao = achar_botao_proxima(page)
+        if botao is None:
+            botao = achar_link_numero(page, numero)
+        if botao is None:
+            print("Botão de próxima página não encontrado — fim da paginação.")
+            break
+
+        try:
+            botao.scroll_into_view_if_needed()
+            botao.click(timeout=10000)
+        except PWTimeout:
+            print("Não foi possível clicar na paginação — encerrando.")
+            break
+
+        try:
+            page.wait_for_load_state("networkidle", timeout=15000)
+        except PWTimeout:
+            pass
+
+        novas = esperar_novas(page, vistos)
+        if not novas:
+            print(f"Página {numero}: nenhum item novo — fim da paginação.")
+            break
+
+        propostas.extend(novas)
+        print(f"Página {numero}: {len(novas)} itens (total {len(propostas)})")
+
+        if TOTAL_ESPERADO and len(propostas) >= TOTAL_ESPERADO:
+            break
+
+    if TOTAL_ESPERADO and len(propostas) != TOTAL_ESPERADO:
+        print(f"Aviso: esperados {TOTAL_ESPERADO} itens, coletados {len(propostas)}.")
+
+    return propostas
+
+
+def main():
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         context = browser.new_context(
@@ -110,16 +238,8 @@ def main():
         page.wait_for_timeout(3000)
         vereadores = extrair_vereadores(page.content(), url_ver)
 
-        # 2. Coleta Tramitações (primeiras 6 páginas)
-        for pagina in range(6):
-            offset = pagina * 25
-            url_tram = f"{BASE_URL}/tramitacoes" if offset == 0 else f"{BASE_URL}/tramitacoes/0/0/{offset}"
-            page.goto(url_tram, wait_until="networkidle", timeout=60000)
-            page.wait_for_timeout(2500)
-            novas = extrair_propostas(page.content(), url_tram, vistos)
-            propostas.extend(novas)
-            if not novas:
-                break
+        # 2. Coleta Tramitações (clicando na paginação até o fim)
+        propostas = coletar_tramitacoes(page)
 
         browser.close()
 
@@ -145,6 +265,7 @@ def main():
         json.dump(saida, f, ensure_ascii=False, indent=2)
 
     print(f"Coleta Playwright concluída: {len(vereadores)} vereadores e {len(propostas)} propostas.")
+
 
 if __name__ == "__main__":
     main()
