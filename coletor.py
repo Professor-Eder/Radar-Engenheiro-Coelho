@@ -90,6 +90,38 @@ def extrair_propostas(html: str, page_url: str, vistos: set):
         })
     return novas
 
+def clicar_proxima_pagina(page, num_proxima: int) -> bool:
+    page.evaluate("window.scrollTo(0, document.body.scrollHeight)")
+    page.wait_for_timeout(800)
+
+    # Procura dentro de qualquer elemento de paginação que contenha '«' ou '»'
+    candidatos = [
+        f"nav a:text-is('{num_proxima}')",
+        f".pagination a:text-is('{num_proxima}')",
+        f"ul a:text-is('{num_proxima}')",
+        f"div a:text-is('{num_proxima}')",
+        "a:text-is('»')",
+        "a:text-is('›')",
+        "button:text-is('»')",
+    ]
+    for sel in candidatos:
+        els = page.locator(sel)
+        total = els.count()
+        for idx in range(total):
+            el = els.nth(idx)
+            try:
+                if el.is_visible():
+                    # Garante que está na metade inferior da página (onde fica a paginação)
+                    box = el.bounding_box()
+                    if box and box["y"] > 300:
+                        el.click(timeout=5000)
+                        page.wait_for_load_state("networkidle", timeout=15000)
+                        page.wait_for_timeout(1800)
+                        return True
+            except Exception:
+                continue
+    return False
+
 def main():
     vereadores = []
     propostas = []
@@ -109,25 +141,20 @@ def main():
         page.wait_for_timeout(2500)
         vereadores = extrair_vereadores(page.content(), url_ver)
 
-        # 2. Percorre todas as páginas de tramitações (de 25 em 25 até offset 425)
-        paginas_vazias_seguidas = 0
-        for offset in range(0, 450, 25):
-            url_tram = f"{BASE_URL}/tramitacoes" if offset == 0 else f"{BASE_URL}/tramitacoes/0/0/{offset}"
-            try:
-                page.goto(url_tram, wait_until="networkidle", timeout=45000)
-                page.wait_for_timeout(1500)
-                novas = extrair_propostas(page.content(), url_tram, vistos)
-                propostas.extend(novas)
-                print(f"Offset {offset}: +{len(novas)} itens (Total: {len(propostas)})")
-                if len(novas) == 0:
-                    paginas_vazias_seguidas += 1
-                    if paginas_vazias_seguidas >= 2:
-                        break
-                else:
-                    paginas_vazias_seguidas = 0
-            except Exception as e:
-                print(f"Erro no offset {offset}: {e}")
-                continue
+        # 2. Abre /tramitacoes e avança clicando na barra « 1 2 3 4 5 6 7 »
+        url_tram = f"{BASE_URL}/tramitacoes"
+        page.goto(url_tram, wait_until="networkidle", timeout=60000)
+        page.wait_for_timeout(2500)
+
+        for pag in range(1, 20):
+            novas = extrair_propostas(page.content(), page.url, vistos)
+            propostas.extend(novas)
+            print(f"Página {pag} ({page.url}): +{len(novas)} itens (Total: {len(propostas)})")
+            if pag > 1 and len(novas) == 0:
+                break
+            if not clicar_proxima_pagina(page, pag + 1):
+                print("Fim da paginação encontrado.")
+                break
 
         browser.close()
 
