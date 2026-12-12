@@ -1,14 +1,14 @@
 {
-  "atualizado_em": "11/12/2026 às 14:44",
+  "atualizado_em": "12/12/2026 às 07:08",
   "totais": {
-    "propostas": 27,
+    "propostas": 34,
     "vereadores": 58,
     "por_categoria": {
-      "Pedidos de melhoria": 3,
+      "Pedidos de melhoria": 6,
       "Perguntas e cobranças": 1,
-      "Propostas de lei": 16,
-      "Homenagens": 5,
-      "Outros": 2
+      "Propostas de lei": 20,
+      "Homenagens": 6,
+      "Outros": 1
     }
   },
   "vereadores": [
@@ -363,12 +363,68 @@
   ],
   "propostas": [
     {
+      "titulo": "Moção de Congratulação e Aplausos ao Padre Eduardo da Silva Luiz pelos 15 anos de sacerdócio",
+      "categoria": "Homenagens",
+      "data": "11/12/2026",
+      "autor": "Adauri Donizete da Silva",
+      "descricao": "Moção de Congratulação e Aplausos ao Padre Eduardo da Silva Luiz pelos 15 anos de sacerdócio — Autoria: Adauri Donizete da Silva Situação: 11/12/2026 18:40 - Apresentada (Redação Original)",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13883/0"
+    },
+    {
+      "titulo": "MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AO REVERENDÍSSIMO PADRE REYNALDO FERREIRA DE MELO",
+      "categoria": "Homenagens",
+      "data": "11/12/2026",
+      "autor": "Adauri Donizete da Silva",
+      "descricao": "MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AO REVERENDÍSSIMO PADRE REYNALDO FERREIRA DE MELO — Autoria: Adauri Donizete da Silva Situação: 11/12/2026 17:39 - Apresentada (Redação Original)",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13882/0"
+    },
+    {
+      "titulo": "PROJETO DE LEI COMPLEMENTAR N.º 12/2026",
+      "categoria": "Propostas de lei",
+      "data": "",
+      "autor": "",
+      "descricao": "PROJETO DE LEI COMPLEMENTAR N.º 12/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13881/0"
+    },
+    {
+      "titulo": "PROJETO DE LEI N.º 72/2026",
+      "categoria": "Propostas de lei",
+      "data": "",
+      "autor": "",
+      "descricao": "PROJETO DE LEI N.º 72/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13879/0"
+    },
+    {
+      "titulo": "PROJETO DE LEI N.º 71/2026",
+      "categoria": "Propostas de lei",
+      "data": "",
+      "autor": "",
+      "descricao": "PROJETO DE LEI N.º 71/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13878/0"
+    },
+    {
+      "titulo": "PROJETO DE LEI N.º 70/2026",
+      "categoria": "Propostas de lei",
+      "data": "",
+      "autor": "",
+      "descricao": "PROJETO DE LEI N.º 70/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13877/0"
+    },
+    {
       "titulo": "PROJETO DE LEI N.º 69/2026",
       "categoria": "Propostas de lei",
       "data": "",
       "autor": "",
       "descricao": "PROJETO DE LEI N.º 69/2026",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13872/0"
+    },
+    {
+      "titulo": "EMENDA MODIFICATIVA N.º 01/2026",
+      "categoria": "Propostas de lei",
+      "data": "",
+      "autor": "",
+      "descricao": "EMENDA MODIFICATIVA N.º 01/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13876/0"
     },
     {
       "titulo": "EMENDA IMPOSITIVA N.º 11/2026",
@@ -507,68 +563,68 @@
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13844/0"
     },
     {
-      "titulo": "Moção de aplausos à Sra. Tainá Santos Lima, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Universitária.",
-      "categoria": "Homenagens",
-      "data": "27/11/2026",
-      "autor": "Bruna Campos",
-      "descricao": "Moção de aplausos à Sra. Tainá Santos Lima, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Universitária. — Autoria: Bruna Campos Situação: 27/11/2026 16:14 - Apresentada (Redação Original)",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13843/0"
-    },
-    {
-      "titulo": "Moção de aplausos ao Sr. Gabriel Oliveira Santos, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Universitária.",
-      "categoria": "Homenagens",
-      "data": "27/11/2026",
-      "autor": "Bruna Campos",
-      "descricao": "Moção de aplausos ao Sr. Gabriel Oliveira Santos, pela liderança da ação comunitária de revitalização da Praça dos Universitários, no bairro Cidade Universitária. — Autoria: Bruna Campos Situação: 27/11/2026 16:12 - Apresentada (Redação Original)",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13842/0"
-    },
-    {
-      "titulo": "INDICAÇÃO N.º 51/2026",
-      "categoria": "Pedidos de melhoria",
-      "data": "",
-      "autor": "",
-      "descricao": "INDICAÇÃO N.º 51/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13840/0"
-    },
-    {
-      "titulo": "PROJETO DE LEI N.º 68/2026",
-      "categoria": "Propostas de lei",
-      "data": "",
-      "autor": "",
-      "descricao": "PROJETO DE LEI N.º 68/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13837/0"
-    },
-    {
-      "titulo": "COMUNICAÇÃO INTERNA N.º 18/2026",
-      "categoria": "Outros",
-      "data": "",
-      "autor": "",
-      "descricao": "COMUNICAÇÃO INTERNA N.º 18/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13836/0"
-    },
-    {
-      "titulo": "PROJETO DE LEI COMPLEMENTAR N.º 11/2026",
-      "categoria": "Propostas de lei",
-      "data": "",
-      "autor": "",
-      "descricao": "PROJETO DE LEI COMPLEMENTAR N.º 11/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13803/0"
-    },
-    {
-      "titulo": "PROJETO DE LEI N.º 67/2026",
-      "categoria": "Propostas de lei",
-      "data": "",
-      "autor": "",
-      "descricao": "PROJETO DE LEI N.º 67/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13797/0"
-    },
-    {
       "titulo": "«",
       "categoria": "Outros",
       "data": "",
       "autor": "",
-      "descricao": "« — 1 2 3 4 5 6 7 » 0 - 25 de 401",
+      "descricao": "« — 1 2 3 4 5 6 7 » 0 - 25 de 408",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/0/0"
+    },
+    {
+      "titulo": "INDICAÇÃO N.º 5/2025",
+      "categoria": "Pedidos de melhoria",
+      "data": "",
+      "autor": "",
+      "descricao": "INDICAÇÃO N.º 5/2025",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/17/12570/0"
+    },
+    {
+      "titulo": "INDICAÇÃO N.º 4/2025",
+      "categoria": "Pedidos de melhoria",
+      "data": "",
+      "autor": "",
+      "descricao": "INDICAÇÃO N.º 4/2025",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/17/12568/0"
+    },
+    {
+      "titulo": "EMENDA MODIFICATIVA N.º 02 AO ARTIGO 16 DO SUBSTITUTIVO AO PLC 01/2025",
+      "categoria": "Propostas de lei",
+      "data": "",
+      "autor": "",
+      "descricao": "EMENDA MODIFICATIVA N.º 02 AO ARTIGO 16 DO SUBSTITUTIVO AO PLC 01/2025",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/17/12559/0"
+    },
+    {
+      "titulo": "EMENDA MODIFICATIVA N.º 01 AO PLC 04/2025",
+      "categoria": "Propostas de lei",
+      "data": "",
+      "autor": "",
+      "descricao": "EMENDA MODIFICATIVA N.º 01 AO PLC 04/2025",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/17/12558/0"
+    },
+    {
+      "titulo": "“MOÇÃO DE CONGRATULAÇÕES E LOUVOR AO ATLETA E EMPREENDEDOR TIAGO SANTOS GOMES DE OLIVEIRA”",
+      "categoria": "Homenagens",
+      "data": "10/02/2025",
+      "autor": "Domingos Franco de Oliveira Neto",
+      "descricao": "“MOÇÃO DE CONGRATULAÇÕES E LOUVOR AO ATLETA E EMPREENDEDOR TIAGO SANTOS GOMES DE OLIVEIRA” — Autoria: Domingos Franco de Oliveira Neto Situação: 10/02/2025 19:00 - Votação (Única - aprovado por unanimidade)",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/17/12545/0"
+    },
+    {
+      "titulo": "INDICAÇÃO N.º 3/2025",
+      "categoria": "Pedidos de melhoria",
+      "data": "",
+      "autor": "",
+      "descricao": "INDICAÇÃO N.º 3/2025",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/17/12544/0"
+    },
+    {
+      "titulo": "INDICAÇÃO N.º 2/2025",
+      "categoria": "Pedidos de melhoria",
+      "data": "",
+      "autor": "",
+      "descricao": "INDICAÇÃO N.º 2/2025",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/17/12543/0"
     },
     {
       "titulo": "INDICAÇÃO N.º 1/2025",
