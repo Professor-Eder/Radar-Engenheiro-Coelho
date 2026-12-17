@@ -1,8 +1,8 @@
 {
-  "atualizado_em": "16/12/2026 às 06:41",
+  "atualizado_em": "17/12/2026 às 06:36",
   "totais": {
     "propostas": 36,
-    "vereadores": 58,
+    "vereadores": 57,
     "por_categoria": {
       "Pedidos de melhoria": 8,
       "Perguntas e cobranças": 1,
@@ -13,69 +13,69 @@
   },
   "vereadores": [
     {
+      "nome": "Adauri Donizete da Silva Republicanos",
+      "partido": "REPUBLICANOS",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/50"
+    },
+    {
       "nome": "Antônio Carlos Dias Pereira Republicanos",
       "partido": "REPUBLICANOS",
-      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021748091735850889f52230_thumb.jpg",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/59"
     },
     {
       "nome": "Bruna Campos PL",
       "partido": "REPUBLICANOS",
-      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021748091735850889f52230_thumb.jpg",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/60"
     },
     {
       "nome": "Cirlei Martim Podemos",
       "partido": "REPUBLICANOS",
-      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021748091735850889f52230_thumb.jpg",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/65"
     },
     {
       "nome": "Dedell Ferreira PP",
       "partido": "REPUBLICANOS",
-      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021748091735850889f52230_thumb.jpg",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/66"
     },
     {
       "nome": "Djenilson Romão dos Santos PMB",
       "partido": "REPUBLICANOS",
-      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021748091735850889f52230_thumb.jpg",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/62"
     },
     {
       "nome": "Domingos Franco de Oliveira Neto MDB",
       "partido": "REPUBLICANOS",
-      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021748091735850889f52230_thumb.jpg",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/13"
     },
     {
       "nome": "Fernando Alves Martins MDB",
       "partido": "REPUBLICANOS",
-      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021748091735850889f52230_thumb.jpg",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/63"
     },
     {
       "nome": "Guilherme Machado PMB",
       "partido": "REPUBLICANOS",
-      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021748091735850889f52230_thumb.jpg",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/61"
     },
     {
       "nome": "Salvador Figueredo de Souza PP",
       "partido": "REPUBLICANOS",
-      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021748091735850889f52230_thumb.jpg",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/43"
-    },
-    {
-      "nome": "Toninho Caxeta Republicanos",
-      "partido": "REPUBLICANOS",
-      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021748091735850889f52230_thumb.jpg",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/64"
     },
     {
       "nome": "Washington Wagner Lopes PODEMOS",
       "partido": "REPUBLICANOS",
-      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2025/01/202501021748091735850889f52230_thumb.jpg",
+      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/49"
     },
     {
@@ -83,12 +83,6 @@
       "partido": "S/P",
       "foto": "",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/comissoes/0/2025"
-    },
-    {
-      "nome": "Adauri Donizete da Silva Republicanos",
-      "partido": "REPUBLICANOS",
-      "foto": "https://www.camaraengenheirocoelho.sp.gov.br/news/2022/07/20220726160606165886236673b310_thumb.jpeg",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/camara/membros/show/50"
     },
     {
       "nome": "Cristiano Wagner Gomes PSD",
