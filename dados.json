@@ -1,13 +1,13 @@
 {
-  "atualizado_em": "17/12/2026 às 06:36",
+  "atualizado_em": "18/12/2026 às 06:36",
   "totais": {
-    "propostas": 36,
+    "propostas": 37,
     "vereadores": 57,
     "por_categoria": {
-      "Pedidos de melhoria": 8,
+      "Pedidos de melhoria": 7,
       "Perguntas e cobranças": 1,
-      "Propostas de lei": 20,
-      "Homenagens": 5,
+      "Propostas de lei": 21,
+      "Homenagens": 6,
       "Outros": 2
     }
   },
@@ -357,6 +357,22 @@
   ],
   "propostas": [
     {
+      "titulo": "MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AO DR. LELIO MAXIMINO LELLIS",
+      "categoria": "Homenagens",
+      "data": "17/12/2026",
+      "autor": "Guilherme Machado",
+      "descricao": "MOÇÃO DE CONGRATULAÇÕES E APLAUSOS AO DR. LELIO MAXIMINO LELLIS — Autoria: Guilherme Machado Situação: 17/12/2026 15:30 - Apresentada (Redação Original)",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13903/0"
+    },
+    {
+      "titulo": "PROJETO DE DECRETO LEGISLATIVO N.º 7/2026",
+      "categoria": "Propostas de lei",
+      "data": "",
+      "autor": "",
+      "descricao": "PROJETO DE DECRETO LEGISLATIVO N.º 7/2026",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13902/0"
+    },
+    {
       "titulo": "EMENDA MODIFICATIVA N.º 1/2026 ao PL 70/2026",
       "categoria": "Propostas de lei",
       "data": "",
@@ -541,28 +557,20 @@
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13854/0"
     },
     {
-      "titulo": "INDICAÇÃO N.º 52/2026",
-      "categoria": "Pedidos de melhoria",
-      "data": "",
-      "autor": "",
-      "descricao": "INDICAÇÃO N.º 52/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13853/0"
-    },
-    {
-      "titulo": "COMUNICAÇÃO INTERNA N.º 19/2026",
-      "categoria": "Outros",
-      "data": "",
-      "autor": "",
-      "descricao": "COMUNICAÇÃO INTERNA N.º 19/2026",
-      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/13886/0"
-    },
-    {
       "titulo": "«",
       "categoria": "Outros",
       "data": "",
       "autor": "",
-      "descricao": "« — 1 2 3 4 5 6 7 » 0 - 25 de 410",
+      "descricao": "« — 1 2 3 4 5 6 7 » 0 - 25 de 411",
       "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/1/0/0"
+    },
+    {
+      "titulo": "COMUNICAÇÃO INTERNA N.º 1/2025",
+      "categoria": "Outros",
+      "data": "",
+      "autor": "",
+      "descricao": "COMUNICAÇÃO INTERNA N.º 1/2025",
+      "url": "https://www.camaraengenheirocoelho.sp.gov.br/tramitacoes/17/12580/0"
     },
     {
       "titulo": "INDICAÇÃO N.º 7/2025",
